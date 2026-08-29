@@ -270,73 +270,72 @@ var PRIME = [
     se:'Multi-Vitamin, Multi-Mineral with Probiotics — Capsule-in-Capsule technology',st:'ப்ரோபயோடிக்ஸுடன் மல்டி-வைட்டமின் — கேப்சூல்-இன்-கேப்சூல் தொழில்நுட்பம்',
     de:'One capsule a day after meals',dt:'உணவுக்குப் பிறகு ஒரு நாளைக்கு ஒரு கேப்சூல்',
     be:['Fulfils essential nutritional requirements','Maintains good digestive order','Optimum cognitive health','Improves overall health'],
-    bt:['அத்தியாவசிய ஊட்டச்சத்து தேவைகளை பூர்த்தி','நல்ல செரிமான ஒழுங்கை பராமரிக்கும்','சிறந்த அறிவாற்றல் ஆரோக்கியம்','ஒட்டுமொத்த ஆரோக்கியத்தை மேம்படுத்தும்']},
+    bt:['அத்தியாவசிய ஊட்டச்சத்து தேவைகளை பூர்த்தி செய்யும்','நல்ல செரிமான ஒழுங்கை பராமரிக்கும்','சிறந்த அறிவாற்றல் ஆரோக்கியம்','ஒட்டுமொத்த ஆரோக்கியத்தை மேம்படுத்தும்']},
   {tag:'capsule',en:'Krill Oil',ta:'க்ரில் ஆயில்',
     se:'Phospholipid Omega-3 with Astaxanthin — MSO extraction',st:'அஸ்டாக்ஸாந்தினுடன் பாஸ்போலிபிட் ஓமேகா-3',
     de:'1-2 softgels daily with food',dt:'உணவுடன் தினமும் 1-2 சாஃப்ட்ஜெல்',
     be:['Keeps heart healthy','Reduces harmful triglycerides','Reduces bad cholesterol','Improves Omega-3 levels'],
-    bt:['இதயத்தை ஆரோக்கியமாக வைக்கும்','தீங்கு விளைவிக்கும் ட்ரைகிளிசரைட்களை குறைக்கும்','கெட்ட கொலஸ்ட்ராலை குறைக்கும்','ஓமேகா-3 அளவை மட்டங்களை மேம்படுத்தும்']},
+    bt:['இதயத்தை ஆரோக்கியமாக வைக்கும்','தீங்கு விளைவிக்கும் ட்ரைகிளிசரைட்களை குறைக்கும்','கெட்ட கொலஸ்ட்ராலை குறைக்கும்','ஓமேகா-3 அளவை மேம்படுத்தும்']},
   {tag:'capsule',en:'Sea Buckthorn',ta:'சீ பக்தார்ன்',
     se:'Hippophae Rhamnoides — richest source of Omega-7',st:'ஒமேகா-7 கொழுப்பு அமிலங்களின் சிறந்த ஆதாரம்',
     de:'One capsule twice a day after meals',dt:'உணவுக்குப் பிறகு ஒரு நாளைக்கு இரண்டு கேப்சூல்',
     be:['High energy levels','Builds stamina','Improves immune system','Reduces wrinkles & premature ageing','Relieves GERD / heartburn'],
-    bt:['அதிக ஆற்றல் மட்டங்கள்','ஸ்டாமினா கட்டும்','நோய் எதிர்ப்பு அமைப்ப்பை மேம்படுத்தும்','ரிங்கிள்கள் & முன்கூட்டிய முதுமையை குறைக்கும்','GERD / இதய எரிவை தணிக்கும்']},
+    bt:['அதிக ஆற்றல் மட்டங்கள்','ஸ்டாமினாவை அதிகரிக்கும்','நோய் எதிர்ப்பு அமைப்பை மேம்படுத்தும்','சுருக்கங்கள் & முன்கூட்டிய முதுமையை குறைக்கும்','GERD / நெஞ்சு எரிச்சலை தணிக்கும்']},
   {tag:'gummy',en:'Multi Vita+Min Gummies',ta:'மல்டி வைட்டா+மின் கம்மீஸ்',
     se:'10 essential Vitamins & Minerals — Gluten free, no added sugar',st:'10 அத்தியாவசிய வைட்டமின்கள் — குளூட்டன் இலவசம்',
     de:'Adults: 2 gummies/day. Kids (5+): 1 gummy/day',dt:'பெரியவர்: 2 கம்மி/நாள். குழந்தைகள் (5+): 1 கம்மி/நாள்',
     be:['Boosts immunity, metabolism & energy','B12, Mg, Zn, Vit C, D, A, E, Folate, Iodine','Natural flavours & colours','No bad taste after eating'],
-    bt:['நோய் எதிர்ப்பு, வளர்சிதை மாற்ற்றும் & ஆற்றலை மேம்படுத்தும்','பி12, மெக்னீசியம், ஜிங்க், வைட்டமின் சி, டி, ஏ, இ, ஃபோலேட், அயோடியோடின்','இயல்பான சுவை மற்றும் நிறங்கள்','சாப்பிட்ட்ட பிறகு மோசமான சுவை இல்லை']},
+    bt:['நோய் எதிர்ப்பு, வளர்சிதை மாற்றம் & ஆற்றலை மேம்படுத்தும்','பி12, மெக்னீசியம், ஜிங்க், வைட்டமின் சி, டி, ஏ, இ, ஃபோலேட், அயோடின்','இயற்கையான சுவை மற்றும் நிறங்கள்','சாப்பிட்ட பிறகு மோசமான சுவை இல்லை']},
   {tag:'spray',en:'Absorvit B12 Spray',ta:'அப்ஸார்விட் பி12 ஸ்ப்ரே',
     se:'Sublingual spray — up to 90% faster absorption',st:'கீழ்நாக்கு ஸ்ப்ரே — 90% வேகமான உறிஞ்சுதல்',
     de:'One spray shot (0.2ml) per day under tongue',dt:'ஒரு நாளைக்கு ஒரு ஸ்ப்ரே நாக்கின் கீழே',
     be:['Converts food into cellular energy','Maintains healthy energy levels','Supports nerve health','Supports red blood cell formation'],
-    bt:['உணவையை செல் ஆற்றலாக மாற்றும்','ஆரோக்கியமான ஆற்றல் மட்டங்களை பராமரிக்கும்','நரம்பு ஆரோக்கியத்தை ஆதரிக்கும்','சிவப்பு இரத்த அணுக்குகள் உருவாக்கும்']},
+    bt:['உணவை செல் ஆற்றலாக மாற்றும்','ஆரோக்கியமான ஆற்றல் மட்டங்களை பராமரிக்கும்','நரம்பு ஆரோக்கியத்தை ஆதரிக்கும்','சிவப்பு இரத்த அணுக்கள் உருவாக உதவும்']},
   {tag:'spray',en:'Absorvit Vitamin C Spray',ta:'அப்ஸார்விட் வைட்டமின் சி ஸ்ப்ரே',
-    se:'Sublingual antioxidant spray — faster absorption',st:'கீழ்நாக்கு ஆக்ஸிஜனேற்ற்றி ஸ்ப்ரே',
+    se:'Sublingual antioxidant spray — faster absorption',st:'கீழ்நாக்கு ஆக்ஸிஜனேற்ற ஸ்ப்ரே',
     de:'Three spray shots (0.6ml) per day under tongue',dt:'ஒரு நாளைக்கு மூன்று ஸ்ப்ரே நாக்கின் கீழே',
     be:['Antioxidant — prevents cell damage','Maintains immunity','Healthy skin, blood vessels, bones & cartilage'],
-    bt:['ஆக்ஸிஜனேற்ற்றி — செல் சேததத்தைத் தடுக்கும்','நோய் எதிர்ப்பை பராமரிக்கும் — சளி & இருமலிலிருந்து பாதுகாக்கும்','ஆரோக்கியமான தோல், இரத்த நாளங்கள், எலும்புகள்']},
+    bt:['ஆக்ஸிஜனேற்றி — செல் சேதத்தைத் தடுக்கும்','நோய் எதிர்ப்பை பராமரிக்கும்','ஆரோக்கியமான தோல், இரத்த நாளங்கள், எலும்புகள்']},
   {tag:'spray',en:'Absorvit Vitamin D Spray',ta:'அப்ஸார்விட் வைட்டமின் டி ஸ்ப்ரே',
     se:'Sublingual spray for bone health & immune function',st:'எலும்பு ஆரோக்கியம் & நோய் எதிர்ப்புக்கான ஸ்ப்ரே',
     de:'One spray shot (0.2ml) per day under tongue',dt:'ஒரு நாளைக்கு ஒரு ஸ்ப்ரே நாக்கின் கீழே',
     be:['Supports immune function','Absorption & regulation of calcium and phosphorus','Maintains good bone health','Anti-inflammatory properties'],
-    bt:['நோய் எதிர்ப்பு செயல்பாட்ட்டை ஆதரிக்கும்','கால்சியம் & பாஸ்பரஸ்பரஸ் உறிஞ்சுதல் & ஒழுங்குமுறை',
-    'நல்ல்ல எலும்பு ஆரோக்கியத்தை பராமரிக்கும்','அழற்சி எதிர்ப்பு எதிர்ப்பு பண்புகள்']},
+    bt:['நோய் எதிர்ப்பு செயல்பாட்டை ஆதரிக்கும்','கால்சியம் & பாஸ்பரஸ் உறிஞ்சுதல் மற்றும் ஒழுங்குமுறை','நல்ல எலும்பு ஆரோக்கியத்தை பராமரிக்கும்','அழற்சி எதிர்ப்பு பண்புகள்']},
   {tag:'spray',en:'Absorvit Biotin Spray',ta:'அப்ஸார்விட் பயோட்டின் ஸ்ப்ரே',
-    se:'Sublingual spray — promotes hair growth & radiant skin',st:'கீழ்நாக்கு ஸ்ப்ரே — முடி வளர்ச்ச்சி & ஒளிரும் தோலுக்கு',
+    se:'Sublingual spray — promotes hair growth & radiant skin',st:'கீழ்நாக்கு ஸ்ப்ரே — முடி வளர்ச்சி & ஒளிரும் தோலுக்கு',
     de:'One spray shot (0.2ml) per day under tongue',dt:'ஒரு நாளைக்கு ஒரு ஸ்ப்ரே நாக்கின் கீழே',
     be:['Improves hair growth','Controls brittle hair','Supports radiant skin','Increases keratin production'],
-    bt:['முடி வளர்ச்ச்சியை மேம்படுத்தும்','உடையக்கூடிய முடியை கட்டுப்படுத்தும்','ஒளிரும் தோலை ஆதரிக்கும்','கெராட்டின் புரதத உற்பத்தியை அதிகரிக்கும்']},
+    bt:['முடி வளர்ச்சியை மேம்படுத்தும்','உடையக்கூடிய முடியைக் கட்டுப்படுத்தும்','ஒளிரும் தோலை ஆதரிக்கும்','கெராட்டின் உற்பத்தியை அதிகரிக்கும்']},
   {tag:'spray',en:'Absorvit Melatonin Spray',ta:'அப்ஸார்விட் மெலடோனின் ஸ்ப்ரே',
-    se:'Non-addictive sublingual spray — induces natural sleep',st:'பழக்கப்படாதது கீழ்நாக்கு ஸ்ப்ரே — இயல்பான தூக்கத்தை தூண்டும்',
+    se:'Non-addictive sublingual spray — induces natural sleep',st:'பழக்கத்தை ஏற்படுத்தாத கீழ்நாக்கு ஸ்ப்ரே — இயல்பான தூக்கத்தை தூண்டும்',
     de:'One spray shot before bed',dt:'தூங்குவதற்கு முன் ஒரு ஸ்ப்ரே',
     be:['Induces uninterrupted sleep','Improves sleep quality','Helps overcome jetlag','Non-addictive — wake up refreshed'],
-    bt:['தொடர்ச்சியான தூக்கத்தை தூண்டும்','தூக்க தரத்ததின் தரத்தை மேம்படுத்தும்','ஜெட்லேக்கை சமாளிக்க உதவும்','புத்துணர்வுடன் எழும்']},
+    bt:['தொடர்ச்சியான தூக்கத்தைத் தூண்டும்','தூக்கத்தின் தரத்தை மேம்படுத்தும்','ஜெட்லாகைச் சமாளிக்க உதவும்','புத்துணர்வுடன் எழச் செய்யும்']},
   {tag:'ayur',en:'Energy Booster',ta:'எனர்ஜி பூஸ்டர்',
     se:'Ashwagandha + Sarpagandha + Terminalia blend — for men only',st:'அஷ்வகந்தா + சர்பகந்தா கலவை — ஆண்களுக்கு மட்டும்',
     de:'One capsule per day with lukewarm milk or water',dt:'சூடான பால் அல்லது தண்ணீருடன் ஒரு நாளைக்கு ஒரு கேப்சூல்',
     be:['Reduces stress & anxiety','Reduces serum cortisol','Boosts testosterone','Boosts energy & stamina','Improves cognitive functions'],
-    bt:['மன அழுத்தம் & பதட்ட்டத்தை குறைக்கும்','சீரம் கார்டிசால் அளவை குறைக்கும்','டெஸ்டோஸ்டிரோனை அதிகரிக்கும்','ஆற்றல் & ஸ்டாமினா ஆற்றல் செயல்பாட்டும்']},
+    bt:['மன அழுத்தம் & பதட்டத்தைக் குறைக்கும்','கார்டிசால் அளவைக் குறைக்கும்','டெஸ்டோஸ்டிரோனை அதிகரிக்கும்','ஆற்றல் & ஸ்டாமினாவை அதிகரிக்கும்','அறிவாற்றல் செயல்பாடுகளை மேம்படுத்தும்']},
   {tag:'drops',en:'Concentrated Mineral Drops',ta:'செறிவூட்டப்பட்ட தாது துளிகள்',
     se:'84 trace minerals from Great Salt Lake, Utah',st:'யூட்டாவின் பெரிய உப்பு ஏரியிலிருந்து 84 தாதுக்கள்',
-    de:'7 drops (0.45ml) in 1 litre water, three times a day',dt:'1 லிட்டர் தண்ணீரில் 7 துளிகள், ஒரு நாளைக்கு மூன்ற்று முறை',
+    de:'7 drops (0.45ml) in 1 litre water, three times a day',dt:'1 லிட்டர் தண்ணீரில் 7 துளிகள், ஒரு நாளைக்கு மூன்று முறை',
     be:['Healthy cellular nourishment','Boosts metabolism','Keeps skin healthy','Detoxification','Smooths muscle functioning','Strengthens immune system'],
-    bt:['ஆரோக்கியமான செல் ஊட்டம்','வளர்சிதை மாற்ற்று','தோலை ஆரோக்கியமாக வைக்கும்','நச்சுநீக்கம்','நோய் எதிர்ப்பு அமைப்பை வலுப்படுத்தும்']},
+    bt:['ஆரோக்கியமான செல் ஊட்டம்','வளர்சிதை மாற்றத்தை அதிகரிக்கும்','தோலை ஆரோக்கியமாக வைக்கும்','நச்சு நீக்கம்','தசை செயல்பாட்டை மேம்படுத்தும்','நோய் எதிர்ப்பு அமைப்பை வலுப்படுத்தும்']},
   {tag:'ayur',en:'Amla Capsules',ta:'ஆம்லா கேப்சூல்கள்',
-    se:'Indian Gooseberry — natural Vitamin C, antioxidant',st:'இந்திய கூவல்மாம்பழம் — இயல்பான வைட்டமின் சி',
+    se:'Indian Gooseberry — natural Vitamin C, antioxidant',st:'இந்திய நெல்லிக்காய் — இயற்கையான வைட்டமின் சி',
     de:'1-2 capsules twice a day or as directed',dt:'ஒரு நாளைக்கு இரண்டு முறை 1-2 கேப்சூல்',
     be:['Improves immune system','Essential for collagen synthesis','Good for digestion — helps absorb Iron','Reduces hyperacidity, strengthens liver'],
-    bt:['நோய் எதிர்ப்பு அமைப்ப்பை மேம்படுத்தும் — சக்திவாய்ந்த ஆக்ஸிஜனேற்ற்றி','கொலாஜன் தொகுப்புக்கு அவசிய அவசியம்','அமிலத்தன்மையை குறைவு, கல்லீரலைலிருந்து வலுப்படுத்தும்']},
+    bt:['நோய் எதிர்ப்பு அமைப்பை மேம்படுத்தும்','கொலாஜன் உற்பத்திக்கு அவசியமானது','செரிமானத்திற்கு நல்லது — இரும்புச்சத்து உறிஞ்ச உதவும்','அமிலத்தன்மையை குறைத்து, கல்லீரலை பலப்படுத்தும்']},
   {tag:'ayur',en:'Noni Capsules',ta:'நோனி கேப்சூல்கள்',
     se:'Morinda citrifolia — contains Xeronine for cellular absorption',st:'மோரிண்டா சிட்ரிஃபோலியா — செல் உறிஞ்சுதலுக்கான ஜெரோனின்',
     de:'1-2 capsules twice a day or as directed',dt:'ஒரு நாளைக்கு இரண்டு முறை 1-2 கேப்சூல்',
     be:['Supports immune system','Superior antioxidant','Increases energy levels','Beneficial for respiratory infections'],
-    bt:['நோய் எதிர்ப்பு அமைப்ப்பை ஆதரிக்கும்','சிறந்த ஆக்ஸிஜனேற்ற்றி — கட்டற்ற ராடிக்கல்களை நீக்கும்','ஆற்றல் மட்டங்களை அதிகரிக்கும்','சுவாச தொற்றுகளுக்கு பயனுள்ளது']},
+    bt:['நோய் எதிர்ப்பு அமைப்பை ஆதரிக்கும்','சிறந்த ஆக்ஸிஜனேற்றி','ஆற்றல் மட்டங்களை அதிகரிக்கும்','சுவாச தொற்றுகளுக்கு பயனுள்ளது']},
   {tag:'ayur',en:'Colostrum Capsules',ta:'கொலோஸ்ட்ரம் கேப்சூல்கள்',
     se:'Bovine Colostrum (Gau Piyush) — 0-6 hours collection',st:'பசு கொலோஸ்ட்ரம் — 0-6 மணிநேரத்தில் சேகரிக்கப்பட்டது',
-    de:'Two capsules twice daily',dt:'தினமும் இரண்டு இரண்டு இரண்டு கேப்சூல்',
+    de:'Two capsules twice daily',dt:'தினமும் இருமுறை இரண்டு கேப்சூல்',
     be:['Maintenance of cellular tissues','Strengthens immune system','Provides energy','May restore skin elasticity','Promotes good health & longevity'],
-    bt:['செல் திசுக்களை பராமரிக்கும்','நோய் எதிர்ப்பு அமைப்ப்பை வலுப்படுத்தும்','உடலுக்கு ஆற்றல் அளிக்கும்','நல்ல ஆரோக்கியத்தை ஊக்குவு']},
+    bt:['செல் திசுக்களை பராமரிக்கும்','நோய் எதிர்ப்பு அமைப்பை வலுப்படுத்தும்','உடலுக்கு ஆற்றல் அளிக்கும்','நல்ல ஆரோக்கியத்தை ஊக்குவிக்கும்']},
 ];
 
 var DEFIC = [
@@ -349,17 +348,17 @@ var DEFIC = [
     {en:'Pallor, spoon shape, curved ends, excessive dryness',ta:'வெளிர்ப்பு, கரண்டி வடிவம், வளைந்த முனைகள்',defs:['Iron','Vitamin B12','Protein','Biotin','B-Complex','Vitamin A','Zinc']}
   ]},
   {region:'Head / Hair',regionTa:'தலை / முடி',icon:'fa-head-side',syms:[
-    {en:'Dull hair, alopecia, grey hair, flaky/dry scalp',ta:'மங்கலான முடி, முடி உதிர்வு, சாம்பல் முடி',defs:['Protein','Biotin','Copper','Essential fatty acids']}
+    {en:'Dull hair, alopecia, grey hair, flaky/dry scalp',ta:'மங்கலான முடி, முடி உதிர்வு, நரை முடி',defs:['Protein','Biotin','Copper','Essential fatty acids']}
   ]},
   {region:'Eyes',regionTa:'கண்கள்',icon:'fa-eye',syms:[
-    {en:'Poor vision, dryness, itching, inflammation',ta:'பார்வை குறைவு, உலர்வு, கரிசல், அழற்சி',defs:['Vitamin A','Niacin','Riboflavin']}
+    {en:'Poor vision, dryness, itching, inflammation',ta:'பார்வை குறைவு, உலர்வு, அரிப்பு, அழற்சி',defs:['Vitamin A','Niacin','Riboflavin']}
   ]},
   {region:'Mouth',regionTa:'வாய்',icon:'fa-lips',syms:[
-    {en:'Angular cheilitis, cracked lips',ta:'வாய் மூலை வீக்கம், இதழ்களில் வெடிப்ப்பு',defs:['B-Complex Vitamins']},
+    {en:'Angular cheilitis, cracked lips',ta:'வாய் மூலை வீக்கம், இதழ்களில் வெடிப்பு',defs:['B-Complex Vitamins']},
     {en:'Bleeding gums, poor dentition',ta:'இரத்தம் வடியும் ஈறுகள், பல் பலவீனம்',defs:['Vitamin C']}
   ]},
   {region:'Neck / Chest',regionTa:'கழுத்து / மார்பு',icon:'fa-lungs',syms:[
-    {en:'Distended neck veins, enlarged thyroid',ta:'விரிந்த கழுத்து நரம்புகள், விரிந்த தைராய்டு',defs:['Fluid overload','Iodine']}
+    {en:'Distended neck veins, enlarged thyroid',ta:'விரிந்த கழுத்து நரம்புகள், தைராய்டு வீக்கம்',defs:['Fluid overload','Iodine']}
   ]},
   {region:'Hormonal',regionTa:'இயக்குநீர்',icon:'fa-venus-mars',syms:[
     {en:'Irritability, irregular cycles, skin problems',ta:'எரிச்சல், ஒழுங்கற்ற மாதவிடாய், தோல் பிரச்சனைகள்',defs:['Magnesium','Manganese','Zinc']}
@@ -415,13 +414,15 @@ function togP() {
 
 function doLogin(e) {
   e.preventDefault();
-  var u = document.getElementById('lU');
-  var p = document.getElementById('lP');
+  var uEl = document.getElementById('lU');
+  var pEl = document.getElementById('lP');
   var er = document.getElementById('lcerr');
   var et = document.getElementById('lcerrT');
-  if (!u || !p || !er || !et) return false;
-  u = u.trim();
-  p = p.value;
+  if (!uEl || !pEl || !er || !et) return false;
+  
+  var u = uEl.value.trim();
+  var p = pEl.value;
+
   if (u === CREDS.user && p === CREDS.pass) {
     er.classList.remove('show');
     document.getElementById('hdrU').textContent = u;
@@ -442,6 +443,8 @@ function doOut() {
   document.getElementById('bnav').classList.remove('show');
   var lp = document.getElementById('lP');
   if (lp) lp.value = '';
+  var lu = document.getElementById('lU');
+  if (lu) lu.value = '';
   var er = document.getElementById('lcerr');
   if (er) er.classList.remove('show');
 }
@@ -490,7 +493,7 @@ function setL(l) {
     atT:  {en:'Dr. Makarand & Aditee Desai\'s guide + Vestige E-Catalogue August 2026', ta:'டாக்டர் மகரந்த் & அதிதி தேசாய் வழிகாட்டி + வெஸ்டிஜ் ஆகஸ்ட் 2026'},
     bD:   {en:'Desai Chart', ta:'தேசாய் அட்டவணை'},
     bV:   {en:'Vestige Aug 2026', ta:'வெஸ்டிஜ் ஆகஸ்ட் 2026'},
-    ttT:  {en:'When to Take Supplements', ta:'ஊட்டச்சத்து எப்போது எடுக்கிறைது'},
+    ttT:  {en:'When to Take Supplements', ta:'ஊட்டச்சத்து எப்போது எடுத்துக்கொள்வது'},
     t1l:  {en:'1st Set — Empty Stomach', ta:'1வது — வெறும் வயிற்றில்'},
     t1w:  {en:'Right after waking up, before food', ta:'எழுந்தவுடன், உணவுக்கு முன்'},
     t2l:  {en:'2nd Set — Before Meals', ta:'2வது — உணவுக்கு முன்'},
@@ -499,17 +502,17 @@ function setL(l) {
     t3w:  {en:'30 min to 1 hour after food', ta:'உணவுக்குப் பிறகு 30 நிமிடம் முதல் 1 மணி நேரம்'},
     cTi:  {en:'Browse by Category', ta:'வகைப்படி உலாவு'},
     rTi:  {en:'Quick Reference', ta:'விரைவு குறிப்பு'},
-    ftT:  {en:'Dosage: Morning — Afternoon — Evening — Night. Timing from Vestige Health Guide (Aug 2026). Admin: NFVT Team.', ta:'அளவு: காலை — மதியம் — மாலை — இரவு. நேரம்: வெஸ்டிஜ் ஆரோக்கிய வழிகாட்டி (ஆகஸ்ட் 2026). நிர்வாயம்: NFVT குழு.'},
-    bn1:  {en:'Supplements', ta:'ஊட்ட்சச்சத்துகள்'},
+    ftT:  {en:'Dosage: Morning — Afternoon — Evening — Night. Timing from Vestige Health Guide PDF (August 2026). Admin: NFVT Team.', ta:'அளவு: காலை — மதியம் — மாலை — இரவு. நேரம்: வெஸ்டிஜ் ஆரோக்கிய வழிகாட்டி (ஆகஸ்ட் 2026). நிர்வாகம்: NFVT குழு.'},
+    bn1:  {en:'Supplements', ta:'ஊட்டச்சத்துகள்'},
     bn2:  {en:'Food Guide', ta:'உணவு வழிகாட்டி'},
     bn3:  {en:'Prime', ta:'பிரைம்'},
     bn4:  {en:'Deficiency', ta:'குறைபாடு'},
-    fgTi: {en:'\uD83E\uDD57 17-Condition Food Guide', ta:'\uD83E\uDD57 17-\u0BA8\u0BBF\u0BB2\u0BC8 \u0B89\u0B95\u0BC1\u0B95\u0B953\u0BCD\u0B95F\u0BCD\u0B9F\u0BCD\u0B9F\u0BCD\u0B9F\u0BCD\u0BBF\u0BF8\u0BC1\u0BB5\u0B95F\u0BCD\u0B95\u0BC1\u0BAF\u0BCD\u0B95\u0BB3\u0BCD'},
-    fgSu: {en:'Tap a condition to see which foods to choose, limit, or avoid.', ta:'\u0CEE\u0BA8\u0BA8\u0BCD\u0BA4\u0B89\u0BA8\u0BCD\u0B95\u0BB3\u0BCD\u0B95\u0B95\u0BC1\u0BAF\u0BCD\u0B95\u0BB3\u0BCD\u0B95\u0BC1\u0BAF\u0BC1\u0BBF\u0B95\u0B95\u0BC1\u0BAF\u0B95\u0B95\u0BC3\u0BCD\u0AEE\u0BCD'},
-    prTi: {en:'Vestige Prime Products', ta:'\u0BB5\u0BC6\u0B98\u0BCD\u0B9F\u0BBF\u0B95\u0BF0\u0BAA\u0BCE\u0BAE\u0BAA\u0B95\u0BC1\u0B9F\u0BCD\u0B95\u0B95\u0B83\u0B95\u0BCA\u0BB3\u0BCD\u0B95\u0B95\u0B95\u0BC1\u0BAF\u0B95\u0B95\u0BC3\u0BCD'},
-    prSu: {en:'Premium healthcare — optimum nutrition and wellness.', ta:'\u0BAA\u0BBF\u0BB0\u0BAE\u0BAE\u0BBF\u0B9F\u0BAE\u0BAA\u0BAE\u0BAE\u0B9F\u0BAF\u0BAA\u0BCD\u0BAA\u0BBE\u0BA4\u0BAA\u0B9F\u0BAE\u0BAA\u0BAF\u0BCD\u0BAA\u0BAA\u0BC1\u0B95\u0BBF\u0B95\u0BC3\u0BCD\u0AEE\u0BCD'},
-    dfTi: {en:'Nutritional Deficiency Symptoms', ta:'\u0B8A\u0B9F\u0B9F\u0BCD\u0B9F\u0BCD\u0B95\u0B9F\u0BC1\u0BBF\u0B95\u0BBF\u0B95\u0BC3\u0BCD\u0AEE\u0BCD'},
-    dfSu: {en:'Body region \u2192 Symptoms \u2192 Possible deficiency.', ta:'\u0B89\u0B9F\u0BB2\u0BCD\u0BB2\u0BCD \u0BAA\u0B95\u0B95\u0BC1\u0BAF\u0B95F\u0B95\u0BC3\u0BCD\u0AEE\u0BCD \u0B9A\u0BBE\u0BA4\u0BCD\u0B95\u0B95\u0BC1\u0BAF\u0B95\u0BC3\u0BCD\u0AEE\u0BCD'}
+    fgTi: {en:'🥗 17-Condition Food Guide', ta:'🥗 17-நிலை உணவு வழிகாட்டி'},
+    fgSu: {en:'Tap a condition to see which foods to choose, limit, or avoid.', ta:'எந்த உணவுகளைத் தேர்ந்தெடுக்கலாம், குறைக்கலாம் அல்லது தவிர்க்கலாம் என்பதை அறிய ஒரு நிலையைத் தட்டவும்.'},
+    prTi: {en:'Vestige Prime Products', ta:'வெஸ்டிஜ் பிரைம் தயாரிப்புகள்'},
+    prSu: {en:'Premium healthcare — designed for optimum nutrition and wellness.', ta:'பிரீமியம் உடல்நலம் — உகந்த ஊட்டச்சத்து மற்றும் ஆரோக்கியத்திற்காக வடிவமைக்கப்பட்டுள்ளது.'},
+    dfTi: {en:'Nutritional Deficiency Symptoms', ta:'ஊட்டச்சத்து குறைபாட்டு அறிகுறிகள்'},
+    dfSu: {en:'Body region → Symptoms → Possible deficiency.', ta:'உடல் பகுதி → அறிகுறிகள் → சாத்தியமான குறைபாடு.'}
   };
 
   for (var id in T) {
@@ -519,7 +522,7 @@ function setL(l) {
 
   var tiT = l === 'en'
     ? 'The Wellness <span class="fw">Cabinet</span>'
-    : '\u0B86\u0BB0\u0BC5\u0B95\u0B95\u0BCD\u0B95\u0BF0\u0BBF <span class="fw">\u0B85\u0BB2\u0BAE\u0BAA\u0BAE\u0BB0\u0B91\u0BB0\u0B95\u0BF0\u0BBF\u0BBF\u0BCD</span>';
+    : 'ஆரோக்கிய <span class="fw">அலமாரி</span>';
   document.getElementById('tiT').innerHTML = tiT;
 
   var timingData = [
@@ -626,7 +629,7 @@ function renderPanel(id) {
   var p = document.getElementById('pnel');
   if (!id) {
     p.innerHTML = '<div class="pem"><i class="fas fa-hand-pointer"></i><p>' +
-      (lang === 'en' ? 'Select a condition to view details' : '\u0B95\u0BC7\u0BA8\u0BBF\u0B95\u0BC1\u0B95\u0B95F\u0BC1\u0BAF\u0B95\u0BC3\u0BCD\u0AEE\uBCD') + '</p></div>';
+      (lang === 'en' ? 'Select a condition to view details' : 'விவரங்களைக் காண ஒரு நிலையைத் தேர்ந்தெடுக்கவும்') + '</p></div>';
     return;
   }
   var c = null;
@@ -638,24 +641,21 @@ function renderPanel(id) {
 
   var tl = lang === 'en'
     ? [{k:'m',l:'Morning',i:'fa-sun'},{k:'a',l:'Afternoon',i:'fa-cloud-sun'},{k:'e',l:'Evening',i:'fa-cloud-moon'},{k:'n',l:'Night',i:'fa-moon'}]
-    : [{k:'m',l:'\u0B95\u0BE\u0B95\u0BC8\u0BB2\u0BBF\u0BBF\u0B95\u0BF0\u0BBF',i:'fa-sun'},
-      {k:'a',l:'\u0BAE\u0BA4\u0BBF\u0BF0\u0BAF\u0BAE\u0BCD\u0BAE\u0AEE\u0BCD\u0BAE\u0B95\u0BF0\u0BBF\u0BC1\u0BAF\u0B95\u0BC3\u0BCD',i:'fa-cloud-sun'},
-      {k:'e',l:'\u0BAE\u0BAA\u0B9E\u0BB2\u0BC8\u0BB2\u0BC8',i:'fa-cloud-moon'},
-      {k:'n',l:'\u0B87\u0BB0\u0BB5\u0BC1\u0BB5\u0BC1\u0BAF\u0BF0\u0BBF\u0BC1\u0BAF',i:'fa-moon'}];
-  var dL = lang === 'en' ? 'Dosage' : '\u0B85\u0BB3\u0BB3\u0BC1';
-  var sL = lang === 'en' ? 'Share via WhatsApp' : 'WhatsApp \u0BAA\u0B95\u0B95\u0BBF\u0B95\u0B95\u0BC1\u0BAF\u0BF0\u0BBF\u0BC1\u0BAF\u0AEE\u0BCD';
+    : [{k:'m',l:'காலை',i:'fa-sun'},{k:'a',l:'மதியம்',i:'fa-cloud-sun'},{k:'e',l:'மாலை',i:'fa-cloud-moon'},{k:'n',l:'இரவு',i:'fa-moon'}];
+  var dL = lang === 'en' ? 'Dosage' : 'அளவு';
+  var sL = lang === 'en' ? 'Share via WhatsApp' : 'WhatsApp வழியாக பகிரவும்';
 
   var wa = '*' + d.n + '*\n' + d.d + '\n\n';
   for (var pi = 0; pi < c.p.length; pi++) {
     var x = c.p[pi];
-    wa += '\uD83D\uDD39 *' + x.name + '* (' + (x.s === 'd' ? 'Desai' : 'Vestige') + ')\n';
+    wa += '🔹 *' + x.name + '* (' + (x.s === 'd' ? 'Desai' : 'Vestige') + ')\n';
     wa += '   ' + dL + ': ' + x.dose + '\n';
     if (x.notes) wa += '   ' + x.notes + '\n';
   }
-  wa += '\n\u2014 NFVT Team | Vestige Health Guide';
+  wa += '\n— NFVT Team | Vestige Health Guide';
 
   var h = '<h2 class="ph">' + d.n + '</h2><p class="pd">' + d.d + '</p>';
-  h += '<div class="pst">' + (lang === 'en' ? 'Recommended Supplements' : '\u0BAA\u0BAA\u0BB0\u0B9F\u0BA8\u0BA9\u0BCD\u0B95\u0B95\u0BC1\u0BAF\u0B95F\u0BC3\u0BCD\u0B95\u0BB3\u0BCD\u0AEE\u0BCD') + '</div>';
+  h += '<div class="pst">' + (lang === 'en' ? 'Recommended Supplements' : 'பரிந்துரைக்கப்பட்ட ஊட்டச்சத்துகள்') + '</div>';
 
   for (var pi = 0; pi < c.p.length; pi++) {
     var x = c.p[pi];
@@ -666,7 +666,7 @@ function renderPanel(id) {
     for (var ti = 0; ti < tl.length; ti++) {
       var t = tl[ti];
       var hd = x[t.k] > 0;
-      h += '<span class="ptp ' + (hd ? 'hd' : '') + '"><i class="fas ' + t.i + '"></i> ' + t.l + (hd ? ' \u00D7' + x[t.k] : '') + '</span>';
+      h += '<span class="ptp ' + (hd ? 'hd' : '') + '"><i class="fas ' + t.i + '"></i> ' + t.l + (hd ? ' ×' + x[t.k] : '') + '</span>';
     }
     h += '</div>';
     if (x.notes) {
@@ -714,9 +714,9 @@ function renderFG() {
     fl.push(f);
   }
 
-  var gL = lang === 'en' ? '\uD83D\uDFE2 Generally choose' : '\uD83D\uDFE2 \u0BAA\u0BCA\u0BA4\u0BBF\u0B95\u0BC1\u0B95\u0BF0\u0BBF\u0B95\u0BC3\u0BCD\u0AEE\u0BCD';
-  var yL = lang === 'en' ? '\uD83D\uDFE1 Limit / be careful' : '\uD83D\uDFE1 \u0B95\u0B9F\u0BCD\u0B9F\u0BCD\u0B9F\u0BC1\u0B95\u0BC3\u0BCD\u0AEE\u0BCD';
-  var rL = lang === 'en' ? '\uD83D\uDD34 Avoid / strongly limit' : '\uD83D\uDD34 \u0BA4\u0BB5\u0BBF\u0BA4\u0B95\u0B95\u0BC1\u0BAF\u0BBF\u0BF0\u0BB1\u0BC1\u0BAF\u0B95\u0BC3\u0BCD\u0AEE\u0BCD';
+  var gL = lang === 'en' ? '🟢 Generally choose' : '🟢 பொதுவாக தேர்ந்தெடுக்கலாம்';
+  var yL = lang === 'en' ? '🟡 Limit / be careful' : '🟡 கட்டுப்படுத்தவும்';
+  var rL = lang === 'en' ? '🔴 Avoid / strongly limit' : '🔴 தவிர்க்கவும்';
   var list = document.getElementById('fgList');
   if (!list) return;
 
@@ -760,7 +760,7 @@ function renderFG() {
 
   var notes = lang === 'en'
     ? '<b>Important Notes:</b> For gastroenteritis, a very restrictive diet isn\'t generally required (NIDDK). For heart disease, AHA emphasizes vegetables, fruits, whole grains, less sodium. For diabetes, fruit doesn\'t have to be completely avoided (ADA) — carbohydrate portions matter. For dental cavities, the key problem is frequent sugar exposure (NIDCR). For asthma, avoid only confirmed allergens (NHLBI). For cancer, this is not a treatment diet — NCI notes associations between processed meat and certain cancers.'
-    : '<b>\u0BAE\u0BC1\u0B95\u0B95\u0BC1\u0BBF\u0BBF\u0B95\u0BC3\u0BCD\u0AEE\u0BCD:</b> \u0BB5\u0BAF\u0BBF\u0BBF\u0B95\u0BC1\u0B95F\u0BC3\u0BCD\u0AEE\u0BCD \u0B89\u0BBF\u0BB2\u0BCD\u0B95\u0B95\u0BC1\u0BAF\u0BBF\u0BC1\u0BAF\u0B95\u0BC3\u0BCD\u0AEE\u0BCD (NIDDK). \u0B87\u0BA4\u0BAF\u0B95\u0B9F\u0BAA\u0BAE\u0B9F\u0B95\u0BC1\u0B95F\u0BC3\u0BCD\u0AEE\u0BCD. \u0B87\u0BA4\u0BAF\u0B95\u0B9F\u0BC1\u0B95\u0BC1\u0BAF\u0B95F\u0BC1\u0BAF\u0BF0\u0BB1\u0BC1\u0BAF\u0B95\u0BC3\u0BCD\u0AEE\u0BCD. \u0BA8\u0BA4\u0BBF\u0BB2\u0BCD\u0BC8\u0BB2\u0BC8\u0BAF\u0B95\u0BC1\u0BAF\u0BF0\u0BB1\u0BC1\u0BAF\u0BC1\u0BAF\u0BBF\u0BC1\u0BAF\u0BC3\u0BCD\u0AEE\u0BCD (ADA). \u0BAA\u0BB2\u0BCD\u0BB2\u0BC8\u0BB2\u0BC8\u0BAF\u0B95\u0BC1\u0B95\u0BC1\u0BAF\u0BF0\u0BBF\u0BC1\u0BAF\u0BC1\u0BAF\u0BC3\u0BCD\u0AEE\u0BCD (NIDCR). \u0B86\u0B95\u0BC2\u0BCD\u0BC1\u0BBF\u0BBF\u0BC1\u0BAF\u0BF0\u0BB1\u0BC1\u0BAF\u0BF0\u0BB1\u0BC1\u0BAF\u0BC1\u0BAF\u0BF2\u0BBF\u0BC1\u0BAF\u0BC1\u0BC1\u0BAF\u0BF0\u0BBF\u0BC1\u0BAF\u0BC1\u0BAF\u0BF3\u0BCD\u0AEE\u0BCD (NHLBI).';
+    : '<b>முக்கிய குறிப்பு:</b> வயிற்றுப்போக்குக்கு கடுமையான உணவு கட்டுப்பாடு அவசியமில்லை (NIDDK). இதய நோய்க்கு காய்கறிகள், பழங்கள் மற்றும் முழு தானியங்களை AHA வலியுறுத்துகிறது. நீரிழிவு நோய்க்கு பழங்களை முழுமையாக தவிர்க்க வேண்டியதில்லை (ADA). பல் சொத்தைக்கு சர்க்கரை நுகர்வு முக்கிய காரணம் (NIDCR). ஆஸ்துமாவுக்கு உறுதிப்படுத்தப்பட்ட ஒவ்வாமைகளை மட்டும் தவிர்க்கவும் (NHLBI).';
   document.getElementById('fgNotes').innerHTML = notes;
 }
 
@@ -788,7 +788,7 @@ function renderPrime() {
     capsule: lang === 'en' ? 'Capsule' : 'கேப்சூல்',
     gummy: lang === 'en' ? 'Gummy' : 'கம்மி',
     drops: lang === 'en' ? 'Drops' : 'துளிகள்',
-    ayur: lang === 'en' ? 'Ayurvedic' : 'ஆயுர்வேது'
+    ayur: lang === 'en' ? 'Ayurvedic' : 'ஆயுர்வேதம்'
   };
 
   var html = '';
@@ -817,11 +817,11 @@ function renderDef() {
   var gr = document.getElementById('dGr');
   if (!gr) return;
   var html = '';
-  for (var di = 0; di < DEFIC.length; di++)) {
+  for (var di = 0; di < DEFIC.length; di++) {
     var d = DEFIC[di];
     var regionName = lang === 'en' ? d.region : d.regionTa;
     var symsHtml = '';
-    for (var si = 0; si < d.syms.length; si++)) {
+    for (var si = 0; si < d.syms.length; si++) {
       var s = d.syms[si];
       var symName = lang === 'en' ? s.en : s.ta;
       var defsHtml = '';
@@ -834,7 +834,7 @@ function renderDef() {
     html += '<div class="dcard">' +
       '<div class="dcard-hd"><div class="dcard-icon"><i class="fas ' + d.icon + '"></i></div>' +
       '<div class="dcard-region">' + regionName + '</div></div>' +
-      '<div class="dcard-sym">' + symsHtml + '</div></div></div>';
+      '<div class="dcard-sym">' + symsHtml + '</div></div>';
   }
   gr.innerHTML = html;
 }
@@ -890,7 +890,7 @@ if (fgSIn) {
    ═════════════════════════════════════════ */
 var fw = {
   en: ['Cabinet', 'Companion', 'Encyclopedia', 'Pharmacy', 'Guide', 'Atlas'],
-  ta: ['அலமாரி', 'தோழரர்', 'கலைக்களஞ்சியம்', 'மருதியிற்றல்', 'அட்ட்டவு', 'அட்டவு']
+  ta: ['அலமாரி', 'தோழன்', 'கலைக்களஞ்சியம்', 'மருந்தகம்', 'வழிகாட்டி', 'அட்லஸ்']
 };
 var fi = 0;
 setInterval(function() {
