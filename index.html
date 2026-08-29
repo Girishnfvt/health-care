@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NFVT Team — Vestige Supplement Reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Cinzel:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- style.css ஃபைலை இணைக்கிறது -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══════ LOGIN OVERLAY ═══════ -->
+<div id="loginOverlay">
+  <div class="login-bg">
+    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1920&q=80" alt="">
+    <div class="login-particles" id="loginParticles"></div>
+  </div>
+  <div class="login-card">
+    <div class="lc-logo">
+      <img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="Vestige">
+      <div class="lc-badge">NFVT Team</div>
+      <h1 class="lc-title">Vestige Health Guide</h1>
+      <p class="lc-sub">Enter your credentials to access the complete supplement reference</p>
+    </div>
+    <div class="lc-err" id="lcErr"><i class="fas fa-exclamation-circle"></i><span id="lcErrText">Invalid password</span></div>
+    <form id="loginForm" onsubmit="return doLogin(event)">
+      <div class="lf-group">
+        <label class="lf-label">Username</label>
+        <div class="lf-wrap">
+          <input class="lf-input" id="lUser" type="text" placeholder="Enter your name" required autocomplete="off">
+          <i class="fas fa-user lf-icon"></i>
+        </div>
+      </div>
+      <div class="lf-group">
+        <label class="lf-label">Password</label>
+        <div class="lf-wrap">
+          <input class="lf-input" id="lPass" type="password" placeholder="Enter password" required autocomplete="off">
+          <i class="fas fa-lock lf-icon"></i>
+          <button type="button" class="lf-toggle" onclick="togPass()"><i class="fas fa-eye" id="togIcon"></i></button>
+        </div>
+      </div>
+      <button type="submit" class="lf-btn">Sign In</button>
+    </form>
+  </div>
+</div>
+
+<!-- ═══════ APP HEADER ═══════ -->
+<div class="app-header" id="appHeader">
+  <div class="app-header-left">
+    <img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="">
+    <span>NFVT Team &middot; <span id="hdrUser">User</span></span>
+  </div>
+  <button class="app-logout" onclick="doLogout()"><i class="fas fa-sign-out-alt"></i> Logout</button>
+</div>
+
+<!-- ═══════ MAIN APP ═══════ -->
+<div class="bg-scene" id="bgScene"></div>
+<div class="ribbon"><b>Not medical advice.</b> This reference mirrors supplement charts from Dr. Makarand &amp; Aditee Desai and the Vestige Health Guide (August 2026) — not a substitute for a doctor's diagnosis. Consult a qualified physician before starting any supplement.</div>
+<header>
+  <div class="logo-row"><img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="Vestige Logo"><span class="nfvt-badge">NFVT Team</span></div>
+  <div class="eyebrow" id="eyebrowText">Vestige Supplement Quick Reference</div>
+  <h1 id="titleText">The Wellness <span class="flip-word">Cabinet</span></h1>
+  <p class="sub" id="subText">Look up a condition, see what's suggested, and how it's timed — morning, afternoon, evening, night. Share details via WhatsApp.</p>
+  <div class="attribution" id="attrText">Compiled from Dr. Makarand &amp; Aditee Desai's guide and the Vestige E-Catalogue August 2026</div>
+  <div class="source-badges">
+    <span class="source-badge desai"><i class="fas fa-file-medical"></i> <span id="badgeDesai">Desai Chart</span></span>
+    <span class="source-badge vestige"><i class="fas fa-book-medical"></i> <span id="badgeVestige">Vestige Aug 2026</span></span>
+  </div>
+  <div class="lang-toggle-wrap">
+    <div class="lang-toggle" id="langToggle"><div class="indicator"></div>
+    <button class="enBtn active" data-lang="en">English</button><button class="taBtn" data-lang="ta">தமிழ்</button></div>
+  </div>
+</header>
+<div class="search-wrap">
+  <div class="search-box">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input id="searchInput" type="text" aria-label="Search conditions or supplements">
+    <button class="search-clear" id="clearBtn" aria-label="Clear">✕</button>
+  </div>
+  <div class="result-count" id="resultCount"></div>
+</div>
+<div class="timing-section">
+  <div class="timing-card">
+    <h3><i class="fas fa-clock"></i> <span id="timingTitle">When to Take Supplements — Vestige Health Guide</span></h3>
+    <div class="timing-sets">
+      <div class="timing-set"><div class="timing-set-label" id="ts1l">1st Set — Empty Stomach</div><div class="timing-set-when" id="ts1w">Right after waking up, before food</div><div class="timing-set-products" id="ts1p">L-Arginine, Colostrum, Noni, Ganoderma, All Ayusante Products</div></div>
+      <div class="timing-set"><div class="timing-set-label" id="ts2l">2nd Set — Before Meals</div><div class="timing-set-when" id="ts2w">30 min to 1 hour before food</div><div class="timing-set-products" id="ts2p">Spirulina, Aloe Vera, Amla, Iron Folic</div></div>
+      <div class="timing-set"><div class="timing-set-label" id="ts3l">3rd Set — After Meals</div><div class="timing-set-when" id="ts3w">30 min to 1 hour after food</div><div class="timing-set-products" id="ts3p">Calcium, Glucosamine, Co-Q10, Flax Oil, Krill Oil, Neem, Sea Buckthorn</div></div>
+    </div>
+  </div>
+</div>
+<div class="cat-section" id="catSection"><h2 id="catTitle">Browse by Category</h2><div class="cat-grid" id="catGrid"></div></div>
+<main><nav class="rail" id="rail" aria-label="Conditions"></nav><div class="panel-perspective"><section class="panel" id="panel" aria-live="polite"></section></div></main>
+<div class="ref-section" id="refSection"><h2 id="refTitle">Vestige Product Categories — Quick Reference</h2><div class="ref-grid" id="refGrid"></div></div>
+<footer id="footerText">Always store supplements as directed and keep out of reach of children. Dosage: Morning — Afternoon — Evening — Night. Timing from Vestige Health Guide PDF (August 2026). Admin: NFVT Team.</footer>
+
+<!-- script.js ஃபைலை இணைக்கிறது -->
+<script src="script.js"></script>
+</body>
+</html>
