@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover">
+<title>NFVT Team — Vestige Health Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginOv">
+  <div class="lbg">
+    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1920&q=80" alt="">
+    <div class="lparts" id="lparts"></div>
+  </div>
+  <div class="lcard">
+    <div class="lc-logo">
+      <img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="Vestige">
+      <div class="lc-badge">NFVT Team</div>
+      <h1 class="lc-title">Vestige Health Guide</h1>
+      <p class="lc-sub">Sign in to access supplements, food guide &amp; more</p>
+    </div>
+    <div class="lcerr" id="lcerr">
+      <i class="fas fa-exclamation-circle"></i>
+      <span id="lcerrT">Invalid password</span>
+    </div>
+    <form onsubmit="return doLogin(event)">
+      <div class="lfg">
+        <label class="lfl">Username</label>
+        <div class="lfw">
+          <input class="lfi" id="lU" type="text" placeholder="Enter your name" required autocomplete="off">
+          <i class="fas fa-user lfic"></i>
+        </div>
+      </div>
+      <div class="lfg">
+        <label class="lfl">Password</label>
+        <div class="lfw">
+          <input class="lfi" id="lP" type="password" placeholder="Enter password" required autocomplete="off">
+          <i class="fas fa-lock lfic"></i>
+          <button type="button" class="lft" onclick="togP()" aria-label="Toggle password">
+            <i class="fas fa-eye" id="tIco"></i>
+          </button>
+        </div>
+      </div>
+      <button type="submit" class="lfb">Sign In</button>
+    </form>
+  </div>
+</div>
+
+<!-- APP HEADER -->
+<div class="ahdr" id="ahdr">
+  <div class="ahdr-l">
+    <img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="">
+    <span>NFVT · <span id="hdrU">User</span></span>
+  </div>
+  <button class="ahout" onclick="doOut()">
+    <i class="fas fa-sign-out-alt"></i> <span>Logout</span>
+  </button>
+</div>
+
+<!-- BG -->
+<div class="bgs"><div class="bgorb"></div><div class="bgorb"></div></div>
+
+<!-- RIBBON -->
+<div class="ribbon"><b>Not medical advice.</b> Reference only — consult a qualified physician before starting any supplement or diet change.</div>
+
+<!-- TAB 1: SUPPLEMENTS -->
+<div class="tc act" id="t1">
+  <div class="hdr">
+    <div class="logo-r">
+      <img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="">
+      <span class="nbadge">NFVT Team</span>
+    </div>
+    <div class="eyebrow" id="eyT">Vestige Supplement Quick Reference</div>
+    <h1 id="tiT">The Wellness <span class="fw">Cabinet</span></h1>
+    <p class="sub" id="suT">Look up a condition, see what's suggested, and how it's timed. Share via WhatsApp.</p>
+    <div class="attr" id="atT">Compiled from Dr. Makarand &amp; Aditee Desai's guide and Vestige E-Catalogue August 2026</div>
+    <div class="sbadges">
+      <span class="sbadge d"><i class="fas fa-file-medical"></i> <span id="bD">Desai Chart</span></span>
+      <span class="sbadge v"><i class="fas fa-book-medical"></i> <span id="bV">Vestige Aug 2026</span></span>
+    </div>
+    <div class="ltw">
+      <div class="lt" id="ltog">
+        <div class="ind"></div>
+        <button class="act" onclick="setL('en')">English</button>
+        <button onclick="setL('ta')">தமிழ்</button>
+      </div>
+    </div>
+  </div>
+  <div class="sw">
+    <div class="sb">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input id="sIn" type="text" aria-label="Search conditions or supplements">
+      <button class="sc" id="cBtn" onclick="clrS()">✕</button>
+    </div>
+    <div class="rc" id="rCnt"></div>
+  </div>
+  <div class="tsec">
+    <div class="tcard">
+      <h3><i class="fas fa-clock"></i> <span id="ttT">When to Take Supplements</span></h3>
+      <div class="tsets">
+        <div class="tset">
+          <div class="ts-l" id="t1l">1st Set — Empty Stomach</div>
+          <div class="ts-w" id="t1w">Right after waking up, before food</div>
+          <div class="ts-p" id="t1p"></div>
+        </div>
+        <div class="tset">
+          <div class="ts-l" id="t2l">2nd Set — Before Meals</div>
+          <div class="ts-w" id="t2w">30 min to 1 hour before food</div>
+          <div class="ts-p" id="t2p"></div>
+        </div>
+        <div class="tset">
+          <div class="ts-l" id="t3l">3rd Set — After Meals</div>
+          <div class="ts-w" id="t3w">30 min to 1 hour after food</div>
+          <div class="ts-p" id="t3p"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="csec">
+    <h2 id="cTi">Browse by Category</h2>
+    <div class="cgrid" id="cGr"></div>
+  </div>
+  <main>
+    <nav class="rail" id="rail" aria-label="Conditions"></nav>
+    <div class="pp">
+      <section class="pnel" id="pnel" aria-live="polite"></section>
+    </div>
+  </main>
+  <div class="rsec">
+    <h2 id="rTi">Quick Reference</h2>
+    <div class="rgrid" id="rGr"></div>
+  </div>
+</div>
+
+<!-- TAB 2: FOOD GUIDE -->
+<div class="tc" id="t2">
+  <div class="fgh">
+    <h2 id="fgTi">🥗 17-Condition Food Guide</h2>
+    <p class="fsub" id="fgSu">Tap a condition to see which foods to choose, limit, or avoid.</p>
+  </div>
+  <div class="sw" style="margin-bottom:20px">
+    <div class="sb">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input id="fgSIn" type="text" aria-label="Search food guide">
+      <button class="sc" id="fgCB" onclick="clrFG()">✕</button>
+    </div>
+  </div>
+  <div class="fglist" id="fgList"></div>
+  <div class="fgnote" id="fgNotes" style="max-width:800px;margin:20px auto 0"></div>
+</div>
+
+<!-- TAB 3: VESTIGE PRIME -->
+<div class="tc" id="t3">
+  <div class="fgh">
+    <h2 id="prTi">Vestige Prime Products</h2>
+    <p class="fsub" id="prSu">Premium healthcare — designed for optimum nutrition and wellness.</p>
+  </div>
+  <div class="psec">
+    <div class="pgrid" id="prGr"></div>
+  </div>
+</div>
+
+<!-- TAB 4: DEFICIENCY -->
+<div class="tc" id="t4">
+  <div class="fgh">
+    <h2 id="dfTi">Nutritional Deficiency Symptoms</h2>
+    <p class="fsub" id="dfSu">Body region → Symptoms → Possible deficiency. From Vestige Health Guide.</p>
+  </div>
+  <div class="dsec">
+    <div class="dgrid" id="dGr"></div>
+  </div>
+</div>
+
+<!-- BOTTOM NAV -->
+<nav class="bnav" id="bnav">
+  <button class="bnav-b act" onclick="swTab(1)" aria-label="Supplements">
+    <i class="fas fa-pills"></i><span id="bn1">Supplements</span>
+  </button>
+  <button class="bnav-b" onclick="swTab(2)" aria-label="Food Guide">
+    <i class="fas fa-utensils"></i><span id="bn2">Food Guide</span>
+  </button>
+  <button class="bnav-b" onclick="swTab(3)" aria-label="Prime">
+    <i class="fas fa-star"></i><span id="bn3">Prime</span>
+  </button>
+  <button class="bnav-b" onclick="swTab(4)" aria-label="Deficiency">
+    <i class="fas fa-stethoscope"></i><span id="bn4">Deficiency</span>
+  </button>
+</nav>
+
+<footer id="ftT">Dosage format: Morning — Afternoon — Evening — Night. Timing from Vestige Health Guide PDF (August 2026). Admin: NFVT Team.</footer>
+
+<div class="toast" id="toast">
+  <i class="fas fa-check-circle"></i><span id="toT"></span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
