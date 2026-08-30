@@ -376,7 +376,7 @@ var lang = 'en';
 var aCond = null;
 var aCat = null;
 var curTab = 1;
-var CREDS = {user: 'nfvt', pass: 'nfvt2025'};
+var CREDS = {user: 'nfvt', pass: 'nfvt'};
 
 /* ═══════════════════════════════════════════
    LOGIN PARTICLES
