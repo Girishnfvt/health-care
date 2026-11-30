@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover">
-<title>NFVT Team — Vestige Health Guide</title>
+<title>NFVT Team — Vestige Health Guide (Nov 2026)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -48,6 +48,7 @@
       </div>
       <button type="submit" class="lfb">Sign In</button>
     </form>
+    <div class="lcred"><span id="lcredT">Demo login: <b>nfvt</b> / <b>nfvt</b></span></div>
   </div>
 </div>
 
@@ -71,23 +72,29 @@
 <!-- TAB 1: SUPPLEMENTS -->
 <div class="tc act" id="t1">
   <div class="hdr">
-    <div class="logo-r">
-      <img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="">
-      <span class="nbadge">NFVT Team</span>
+    <div class="hdr-bg">
+      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1600&q=80" alt="" onerror="this.style.display='none'">
+      <div class="hdr-ov"></div>
     </div>
-    <div class="eyebrow" id="eyT">Vestige Supplement Quick Reference</div>
-    <h1 id="tiT">The Wellness <span class="fw">Cabinet</span></h1>
-    <p class="sub" id="suT">Look up a condition, see what's suggested, and how it's timed. Share via WhatsApp.</p>
-    <div class="attr" id="atT">Compiled from Dr. Makarand &amp; Aditee Desai's guide and Vestige E-Catalogue August 2026</div>
-    <div class="sbadges">
-      <span class="sbadge d"><i class="fas fa-file-medical"></i> <span id="bD">Desai Chart</span></span>
-      <span class="sbadge v"><i class="fas fa-book-medical"></i> <span id="bV">Vestige Aug 2026</span></span>
-    </div>
-    <div class="ltw">
-      <div class="lt" id="ltog">
-        <div class="ind"></div>
-        <button class="act" onclick="setL('en')">English</button>
-        <button onclick="setL('ta')">தமிழ்</button>
+    <div class="hdr-c">
+      <div class="logo-r">
+        <img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="">
+        <span class="nbadge">NFVT Team</span>
+      </div>
+      <div class="eyebrow" id="eyT">Vestige Supplement Quick Reference</div>
+      <h1 id="tiT">The Wellness <span class="fw">Cabinet</span></h1>
+      <p class="sub" id="suT">Look up a condition, see what's suggested, and how it's timed. Share via WhatsApp.</p>
+      <div class="attr" id="atT">Compiled from Dr. Makarand &amp; Aditee Desai's guide and Vestige Catalogue November 2026</div>
+      <div class="sbadges">
+        <span class="sbadge d"><i class="fas fa-file-medical"></i> <span id="bD">Desai Chart</span></span>
+        <span class="sbadge v"><i class="fas fa-book-medical"></i> <span id="bV">Vestige Nov 2026</span></span>
+      </div>
+      <div class="ltw">
+        <div class="lt" id="ltog">
+          <div class="ind"></div>
+          <button class="act" onclick="setL('en')">English</button>
+          <button onclick="setL('ta')">தமிழ்</button>
+        </div>
       </div>
     </div>
   </div>
@@ -140,8 +147,14 @@
 <!-- TAB 2: FOOD GUIDE -->
 <div class="tc" id="t2">
   <div class="fgh">
-    <h2 id="fgTi">🥗 17-Condition Food Guide</h2>
-    <p class="fsub" id="fgSu">Tap a condition to see which foods to choose, limit, or avoid.</p>
+    <div class="fgh-bg">
+      <img src="https://images.unsplash.com/photo-1490645935967-10d6d3706565?w=1600&q=80" alt="" onerror="this.style.display='none'">
+      <div class="fgh-ov"></div>
+    </div>
+    <div class="fgh-c">
+      <h2 id="fgTi">🥗 17-Condition Food Guide</h2>
+      <p class="fsub" id="fgSu">Tap a condition to see which foods to choose, limit, or avoid.</p>
+    </div>
   </div>
   <div class="sw" style="margin-bottom:20px">
     <div class="sb">
@@ -157,8 +170,14 @@
 <!-- TAB 3: VESTIGE PRIME -->
 <div class="tc" id="t3">
   <div class="fgh">
-    <h2 id="prTi">Vestige Prime Products</h2>
-    <p class="fsub" id="prSu">Premium healthcare — designed for optimum nutrition and wellness.</p>
+    <div class="fgh-bg">
+      <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=1600&q=80" alt="" onerror="this.style.display='none'">
+      <div class="fgh-ov gold"></div>
+    </div>
+    <div class="fgh-c">
+      <h2 id="prTi">Vestige Prime Products</h2>
+      <p class="fsub" id="prSu">Premium healthcare — designed for optimum nutrition and wellness.</p>
+    </div>
   </div>
   <div class="psec">
     <div class="pgrid" id="prGr"></div>
@@ -168,11 +187,34 @@
 <!-- TAB 4: DEFICIENCY -->
 <div class="tc" id="t4">
   <div class="fgh">
-    <h2 id="dfTi">Nutritional Deficiency Symptoms</h2>
-    <p class="fsub" id="dfSu">Body region → Symptoms → Possible deficiency. From Vestige Health Guide.</p>
+    <div class="fgh-bg">
+      <img src="https://images.unsplash.com/photo-1576091160399-3369d0d9c30f?w=1600&q=80" alt="" onerror="this.style.display='none'">
+      <div class="fgh-ov blue"></div>
+    </div>
+    <div class="fgh-c">
+      <h2 id="dfTi">Nutritional Deficiency Symptoms</h2>
+      <p class="fsub" id="dfSu">Body region → Symptoms → Possible deficiency. From Vestige Health Guide.</p>
+    </div>
   </div>
   <div class="dsec">
     <div class="dgrid" id="dGr"></div>
+  </div>
+</div>
+
+<!-- TAB 5: BEAUTY (SF9) -->
+<div class="tc" id="t5">
+  <div class="fgh">
+    <div class="fgh-bg">
+      <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1600&q=80" alt="" onerror="this.style.display='none'">
+      <div class="fgh-ov rose"></div>
+    </div>
+    <div class="fgh-c">
+      <h2 id="btTi">Skin Formula 9 — Premium Skincare</h2>
+      <p class="fsub" id="btSu">Advanced skincare range from Vestige — for radiant, flawless complexion.</p>
+    </div>
+  </div>
+  <div class="btsec">
+    <div class="btgrid" id="btGr"></div>
   </div>
 </div>
 
@@ -190,9 +232,12 @@
   <button class="bnav-b" onclick="swTab(4)" aria-label="Deficiency">
     <i class="fas fa-stethoscope"></i><span id="bn4">Deficiency</span>
   </button>
+  <button class="bnav-b" onclick="swTab(5)" aria-label="Beauty">
+    <i class="fas fa-spa"></i><span id="bn5">Beauty</span>
+  </button>
 </nav>
 
-<footer id="ftT">Dosage format: Morning — Afternoon — Evening — Night. Timing from Vestige Health Guide PDF (August 2026). Admin: NFVT Team.</footer>
+<footer id="ftT">Dosage format: Morning — Afternoon — Evening — Night. Timing from Vestige Catalogue November 2026. Admin: NFVT Team.</footer>
 
 <div class="toast" id="toast">
   <i class="fas fa-check-circle"></i><span id="toT"></span>

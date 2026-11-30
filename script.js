@@ -1,85 +1,92 @@
 /* ═══════════════════════════════════════════════
-   DATA: SUPPLEMENT CONDITIONS
+   DATA: SUPPLEMENT CONDITIONS — Nov 2026 Catalogue
+   Only products from Vestige Nov 2026 Catalogue
    ═══════════════════════════════════════════════ */
 var COND = [
   {id:'diabetes',cat:'metabolic',icon:'fa-droplet',
     en:{n:'Diabetes',d:'Blood sugar management support.'},
     ta:{n:'நீரிழிவு',d:'இரத்த சர்க்கரை மேலாண்மை ஆதரவு.'},
     p:[
-      {name:'GlucoCV 18',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Supports healthy blood sugar levels.'},
-      {name:'Noni',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Take on empty stomach.'},
-      {name:'Aloe Vera',s:'d',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Spirulina',s:'d',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'D-tox',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'Liver detoxification.'}
+      {name:'Ayusante Gluco Health',s:'v',dose:'2-0-2',m:2,a:0,e:2,n:0,notes:'Two capsules twice daily — for Madhumeh.'},
+      {name:'Noni',s:'v',dose:'1-1-1',m:1,a:1,e:1,n:0,notes:'1-2 capsules twice a day.'},
+      {name:'Spirulina',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'1-2 capsules twice a day.'},
+      {name:'Aloe Vera',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'1-2 capsules twice a day.'},
+      {name:'Veslim Capsules',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'On empty stomach.'}
     ]},
   {id:'thyroid',cat:'metabolic',icon:'fa-shield-virus',
-    en:{n:'Thyroid',d:'Thyroid function support.'},
-    ta:{n:'தைராய்டு',d:'தைராய்டு செயல்பாட்டு ஆதரவு.'},
+    en:{n:'Thyroid',d:'Thyroid function support with nutrition.'},
+    ta:{n:'தைராய்டு',d:'ஊட்டச்சத்துடன் தைராய்டு ஆதரவு.'},
     p:[
-      {name:'Thyro CV',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach, 30 min before thyroid medication.'},
-      {name:'Spirulina',s:'d',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
+      {name:'Spirulina',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
       {name:'Amla',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Iron Folic',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals.'}
+      {name:'Folic & Iron Plus',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals — better absorbed empty stomach.'},
+      {name:'Calcium',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'After dinner.'},
+      {name:'Ayusante Vital Complex',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'After meals — general wellness tonic.'}
     ]},
   {id:'bp',cat:'cardio',icon:'fa-heart-pulse',
     en:{n:'Blood Pressure',d:'Cardiovascular support.'},
     ta:{n:'இரத்த அழுத்தம்',d:'இதய நாள ஆதரவு.'},
     p:[
-      {name:'Co-Q10',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
-      {name:'L-Arginine',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
-      {name:'Flax Oil',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'After meals.'},
-      {name:'Omega-3 (Krill)',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
-      {name:'Garlic',s:'d',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'After meals.'}
+      {name:'Ayusante Procard',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'1-2 capsules twice daily.'},
+      {name:'Coenzyme Q10',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'One capsule daily after food.'},
+      {name:'L-Arginine',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'One sachet in water — empty stomach.'},
+      {name:'Flax Oil',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'One capsule thrice a day after meals.'},
+      {name:'Krill Oil',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'1-2 softgels daily with food.'},
+      {name:'Ganoderma',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'One capsule thrice daily — empty stomach.'}
     ]},
   {id:'cholesterol',cat:'cardio',icon:'fa-vial',
     en:{n:'Cholesterol',d:'Lipid profile support.'},
     ta:{n:'கொலஸ்ட்ரால்',d:'லிபிட் சுயவிவர ஆதரவு.'},
     p:[
-      {name:'Lipid CV',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:''},
+      {name:'Ayusante Procard',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Helps manage lipid profile.'},
       {name:'Flax Oil',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'After meals.'},
-      {name:'Omega-3 (Krill)',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
-      {name:'Noni',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
-      {name:'Ganoderma',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'}
+      {name:'Krill Oil',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals — reduces bad cholesterol.'},
+      {name:'Noni',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
+      {name:'Ganoderma',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
+      {name:'Veslim Capsules',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Enhances metabolism.'}
     ]},
   {id:'joint',cat:'bones',icon:'fa-bone',
     en:{n:'Joint Pain / Arthritis',d:'Bone and joint support. 4-6 weeks for results.'},
     ta:{n:'மூட்டு வலி / கீல்வாதம்',d:'எலும்பு மற்றும் மூட்டு ஆதரவு.'},
     p:[
-      {name:'Glucosamine',s:'v',dose:'1-0-1',m:0,a:0,e:1,n:1,notes:'After meals.'},
-      {name:'Calcium',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'After dinner.'},
+      {name:'Glucosamine',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Two tablets twice daily after meals.'},
+      {name:'Calcium',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'Two tablets per day after meals.'},
       {name:'Flax Oil',s:'d',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'After meals.'},
       {name:'Noni',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
-      {name:'Aloe Vera',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals.'}
+      {name:'Veg-Collagen',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'2 servings a day — supports joint comfort.'}
     ]},
   {id:'immunity',cat:'wellness',icon:'fa-shield-halved',
     en:{n:'Immunity',d:'General immune system support.'},
     ta:{n:'நோய் எதிர்ப்பு சக்தி',d:'பொதுவான நோய் எதிர்ப்பு ஆதரவு.'},
     p:[
-      {name:'Colostrum',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
+      {name:'Colostrum',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Two capsules twice daily — empty stomach.'},
       {name:'Noni',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
-      {name:'Spirulina',s:'d',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Amla',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Vitamin C',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'After meals.'}
+      {name:'Spirulina',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Twice daily.'},
+      {name:'Amla',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Natural Vitamin C.'},
+      {name:'Health Drops Panch Tulsi Ark',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'1-2 drops in water.'},
+      {name:'Curcumin Plus',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Anti-inflammatory.'}
     ]},
   {id:'energy',cat:'wellness',icon:'fa-bolt',
     en:{n:'Energy & Vitality',d:'Combats fatigue.'},
     ta:{n:'ஆற்றல் மற்றும் வலிமை',d:'சோர்வை எதிர்க்கும் ஆதரவு.'},
     p:[
       {name:'Spirulina',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Co-Q10',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
-      {name:'Iron Folic',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals.'},
+      {name:'Coenzyme Q10',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After food.'},
+      {name:'Folic & Iron Plus',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals.'},
       {name:'Noni',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
-      {name:'L-Arginine',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'}
+      {name:'L-Arginine',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
+      {name:'Ayusante Vital Complex',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'After meals — tackles fatigue.'}
     ]},
   {id:'skin',cat:'beauty',icon:'fa-spa',
     en:{n:'Skin & Beauty',d:'Inner nourishment for skin.'},
     ta:{n:'தோல் மற்றும் அழகு',d:'தோலுக்கு உள் ஊட்டம்.'},
     p:[
-      {name:'Neem',s:'v',dose:'1-0-1',m:0,a:0,e:1,n:1,notes:'After meals — blood purifier.'},
+      {name:'Neem',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'1-2 capsules daily — blood purifier.'},
       {name:'Aloe Vera',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals.'},
       {name:'Sea Buckthorn',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals — Omega-7.'},
-      {name:'Vitamin E',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'After meals.'},
-      {name:'Collagen',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'}
+      {name:'Hair, Skin & Nail',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Two capsules a day.'},
+      {name:'Collagen',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'2 servings a day.'},
+      {name:'Ayusante Toxclean',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Blood purifier — healthy skin.'}
     ]},
   {id:'digestive',cat:'wellness',icon:'fa-toilet',
     en:{n:'Digestive Health',d:'Gut and digestive support.'},
@@ -87,73 +94,80 @@ var COND = [
     p:[
       {name:'Aloe Vera',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'Before meals.'},
       {name:'Spirulina',s:'d',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'D-tox',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'Before bed.'},
-      {name:'Probiotics',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'After dinner.'}
+      {name:'Veslim Fibre Tablets',s:'v',dose:'0-1-1',m:0,a:1,e:1,n:0,notes:'1-2 tablets three times with meals.'},
+      {name:'Fibre',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'2 servings a day.'},
+      {name:'Ayusante Toxclean',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Regulates digestion & colon.'}
     ]},
   {id:'liver',cat:'wellness',icon:'fa-lungs',
     en:{n:'Liver Health',d:'Hepatic support.'},
     ta:{n:'கல்லீரல் ஆரோக்கியம்',d:'கல்லீரல் ஆதரவு.'},
     p:[
-      {name:'Livo CV',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:''},
-      {name:'D-tox',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'Before bed.'},
-      {name:'Amla',s:'d',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Noni',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'}
+      {name:'Ayusante Liverhealth',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'One capsule thrice daily — hepatoprotective.'},
+      {name:'Ayusante Toxclean',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Flushes out toxins.'},
+      {name:'Amla',s:'d',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Strengthens liver.'},
+      {name:'Noni',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
+      {name:'Curcumin Plus',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Anti-inflammatory — flushes toxins.'}
     ]},
   {id:'respiratory',cat:'wellness',icon:'fa-wind',
     en:{n:'Respiratory Health',d:'Lung and airway support.'},
     ta:{n:'சுவாச ஆரோக்கியம்',d:'நுரையீரல் ஆதரவு.'},
     p:[
-      {name:'Ganoderma',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
+      {name:'Ayusante Respocare',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'One capsule thrice daily — cough & cold.'},
       {name:'Amla',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
       {name:'Noni',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
-      {name:'Colostrum',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'}
+      {name:'Colostrum',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
+      {name:'Health Drops Panch Tulsi Ark',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'1-2 drops in warm water.'}
     ]},
   {id:'weight',cat:'metabolic',icon:'fa-weight-scale',
     en:{n:'Weight Management',d:'Metabolism and appetite support.'},
     ta:{n:'எடை மேலாண்மை',d:'வளர்சிதை மாற்ற ஆதரவு.'},
     p:[
-      {name:'Slimming Capsules',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'30 min before lunch.'},
+      {name:'Veslim Capsules',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'On empty stomach.'},
       {name:'Spirulina',s:'d',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Aloe Vera',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before dinner.'},
-      {name:'L-Carnitine',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach, before exercise.'},
-      {name:'D-tox',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'Before bed.'}
+      {name:'Veslim Shake',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'2 servings daily — meal replacement.'},
+      {name:'Veslim Tea',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'1 tsp in hot water — low calorie.'},
+      {name:'Veslim Cell-U-Lean',s:'v',dose:'0-1-1',m:0,a:1,e:1,n:0,notes:'One tablet three times with meals.'},
+      {name:'Veslim Energy Drink Mix',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'1 g in 160 ml water.'}
     ]},
   {id:'memory',cat:'wellness',icon:'fa-brain',
     en:{n:'Memory & Focus',d:'Cognitive support.'},
     ta:{n:'நினைவாற்றல்',d:'அறிவாற்றல் ஆதரவு.'},
     p:[
-      {name:'Brain O Max',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'After breakfast.'},
-      {name:'Omega-3 (Krill)',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
+      {name:'Krill Oil',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Omega-3 for brain — after meals.'},
       {name:'Spirulina',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Before breakfast.'},
-      {name:'Ganoderma',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'}
+      {name:'Ganoderma',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
+      {name:'Ayusante Vital Complex',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'After meals — improves macular pigmentation & visual function.'},
+      {name:'L-Arginine',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach — supports circulation to brain.'}
     ]},
   {id:'hair',cat:'beauty',icon:'fa-scissors',
     en:{n:'Hair Health',d:'Hair fall and thinning support.'},
     ta:{n:'முடி ஆரோக்கியம்',d:'முடி உதிர்வுக்கான ஆதரவு.'},
     p:[
-      {name:'Biotin',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'After meals.'},
-      {name:'Iron Folic',s:'d',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals.'},
+      {name:'Absorvit Biotin Spray',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'One spray under tongue daily.'},
+      {name:'Folic & Iron Plus',s:'d',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals.'},
       {name:'Sea Buckthorn',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
       {name:'Spirulina',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Collagen',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'}
+      {name:'Collagen',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'2 servings a day.'},
+      {name:'Hair, Skin & Nail',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Two capsules a day.'}
     ]},
   {id:'eye',cat:'wellness',icon:'fa-eye',
     en:{n:'Eye Health',d:'Vision support.'},
     ta:{n:'கண் ஆரோக்கியம்',d:'பார்வை ஆதரவு.'},
     p:[
-      {name:'Lutein',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'After meals.'},
-      {name:'Omega-3 (Krill)',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
+      {name:'Eye Support',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Two capsules daily with meal — Lutein & Bilberry.'},
+      {name:'Krill Oil',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
       {name:'Amla',s:'d',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Sea Buckthorn',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'}
+      {name:'Sea Buckthorn',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
+      {name:'Ayusante Vital Complex',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Improves macular pigmentation.'}
     ]},
   {id:'women',cat:'wellness',icon:'fa-venus',
     en:{n:"Women's Health",d:'Hormonal balance, iron, bone density.'},
     ta:{n:'மகளிர் ஆரோக்கியம்',d:'இயக்குநீர் சமநிலை, இரும்பு, எலும்பு ஆதரவு.'},
     p:[
-      {name:'Iron Folic',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals.'},
+      {name:'Folic & Iron Plus',s:'v',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'Before meals.'},
       {name:'Calcium',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'After dinner.'},
       {name:'Spirulina',s:'d',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Evening Primrose',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'After meals.'},
+      {name:'Shatavari Max',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'One capsule thrice daily — hormonal balance.'},
       {name:'Amla',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'}
     ]},
   {id:'men',cat:'wellness',icon:'fa-mars',
@@ -161,19 +175,21 @@ var COND = [
     ta:{n:'ஆண்கள் ஆரோக்கியம்',d:'ஆற்றல், முன்னிலை சுரப்பி ஆதரவு.'},
     p:[
       {name:'L-Arginine',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
-      {name:'Saw Palmetto',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'After meals.'},
-      {name:'Co-Q10',s:'d',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
+      {name:'Ayusante Prostate Care',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'1-2 capsules twice a day — prostate support.'},
+      {name:'Coenzyme Q10',s:'d',dose:'0-0-1',m:0,a:0,e:1,n:0,notes:'After meals.'},
       {name:'Spirulina',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'Before meals.'},
-      {name:'Zinc',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'After meals.'}
+      {name:'Energy Booster',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'For men only — with lukewarm milk.'},
+      {name:'Ayusante Vital Complex',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'After meals — strength & vigour.'}
     ]},
   {id:'sleep',cat:'wellness',icon:'fa-moon',
     en:{n:'Sleep & Stress',d:'Relaxation and sleep quality.'},
     ta:{n:'தூக்கம் & மன அழுத்தம்',d:'தளர்வு மற்றும் தூக்க ஆதரவு.'},
     p:[
-      {name:'Ashwagandha',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'After dinner.'},
+      {name:'Absorvit Melatonin Spray',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'One spray before bed — under tongue.'},
       {name:'Ganoderma',s:'d',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach — adaptogen.'},
       {name:'Noni',s:'v',dose:'1-0-0',m:1,a:0,e:0,n:0,notes:'Empty stomach.'},
-      {name:'Melatonin Spray',s:'v',dose:'0-0-0-1',m:0,a:0,e:0,n:1,notes:'30 min before bed.'}
+      {name:'Ayusante Vital Complex',s:'v',dose:'1-0-1',m:1,a:0,e:1,n:0,notes:'After meals — tackles fatigue.'},
+      {name:'Health Drops Panch Tulsi Ark',s:'v',dose:'0-1-0',m:0,a:1,e:0,n:0,notes:'Calming — 1-2 drops in warm water.'}
     ]}
 ];
 
@@ -186,12 +202,13 @@ var CATS = [
 ];
 
 var REFS = [
-  {icon:'fa-capsules',en:'Ayusante Range',ta:'ஆயுசாந்தே',de:'Herbal formulations — empty stomach.',dt:'மூலிகை தயாரிப்புகள் — வெறும் வயிற்றில்.'},
-  {icon:'fa-dna',en:'Protein & Amino',ta:'புரதம் & அமினோ',de:'L-Arginine, Colostrum, Spirulina.',dt:'எல்-அர்ஜினின், கொலோஸ்ட்ரம், ஸ்பிருலினா.'},
+  {icon:'fa-leaf',en:'Ayusante Range',ta:'ஆயுசாந்தே',de:'Gluco Health, Liverhealth, Procard, Respocare, Toxclean, Vital Complex.',dt:'குளூக்கோ, லிவர், ப்ரோகார்டு, ரெஸ்போ, டாக்ஸ்கிளீன், வைட்டல்.'},
+  {icon:'fa-dna',en:'Protein & Amino',ta:'புரதம் & அமினோ',de:'L-Arginine, Colostrum, Spirulina, Protein Powder.',dt:'எல்-அர்ஜினின், கொலோஸ்ட்ரம், ஸ்பிருலினா, புரதம்.'},
   {icon:'fa-droplet',en:'Oils & Omegas',ta:'எண்ணெய்கள் & ஓமேகா',de:'Flax Oil, Krill Oil, Sea Buckthorn — after meals.',dt:'ஃப்ளாக்ஸ், க்ரில் ஆயில் — உணவுக்குப் பிறகு.'},
-  {icon:'fa-seedling',en:'Herbal Singles',ta:'மூலிகைகள்',de:'Noni, Ganoderma, Amla, Neem, Aloe Vera.',dt:'நோனி, கனோடெர்மா, அம்லா, நீம், அலோ வேரா.'},
-  {icon:'fa-pills',en:'Vitamins & Minerals',ta:'வைட்டமின்கள்',de:'Vitamin C, E, Biotin, Iron Folic, Calcium, Zinc.',dt:'வைட்டமின் சி, இ, பயோட்டின், கால்சியம், ஜிங்க்.'},
-  {icon:'fa-flask',en:'Speciality CV',ta:'சிறப்பு CV',de:'GlucoCV 18, Lipid CV, Livo CV, Thyro CV.',dt:'குளூக்கோசிவி, லிபிட்சிவி, லிவோசிவி, தைரோசிவி.'}
+  {icon:'fa-seedling',en:'Herbal Singles',ta:'மூலிகைகள்',de:'Noni, Ganoderma, Amla, Neem, Aloe Vera, Curcumin Plus.',dt:'நோனி, கனோடெர்மா, அம்லா, நீம், அலோ வேரா.'},
+  {icon:'fa-pills',en:'Vitamins & Minerals',ta:'வைட்டமின்கள்',de:'Folic & Iron Plus, Calcium, Veg-Calcium, Coenzyme Q10, Hair Skin & Nail.',dt:'ஃபோலிக் & இரும்பு, கால்சியம், கோ-என்சைம் Q10.'},
+  {icon:'fa-mug-hot',en:'Veslim Range',ta:'வெஸ்லிம்',de:'Veslim Capsules, Shake, Tea, Cell-U-Lean, Energy Drink.',dt:'வெஸ்லிம் கேப்சூல்கள், ஷேக், டீ.'},
+  {icon:'fa-spray-can',en:'Sublingual Sprays',ta:'ஸ்ப்ரேகள்',de:'Absorvit B12 / C / D / Biotin / Melatonin Sprays.',dt:'அப்ஸார்விட் பி12 / சி / டி / பயோட்டின் / மெலடோனின்.'}
 ];
 
 var FG = [
@@ -265,12 +282,13 @@ var FG = [
     r:'Excess alcohol; highly processed high-salt diet'}
 ];
 
+/* Vestige Prime Products — Nov 2026 Catalogue (11 products) */
 var PRIME = [
   {tag:'capsule',en:'Combiotics',ta:'காம்பியோடிக்ஸ்',
     se:'Multi-Vitamin, Multi-Mineral with Probiotics — Capsule-in-Capsule technology',st:'ப்ரோபயோடிக்ஸுடன் மல்டி-வைட்டமின் — கேப்சூல்-இன்-கேப்சூல் தொழில்நுட்பம்',
-    de:'One capsule a day after meals',dt:'உணவுக்குப் பிறகு ஒரு நாளைக்கு ஒரு கேப்சூல்',
-    be:['Fulfils essential nutritional requirements','Maintains good digestive order','Optimum cognitive health','Improves overall health'],
-    bt:['அத்தியாவசிய ஊட்டச்சத்து தேவைகளை பூர்த்தி செய்கிறது','நல்ல செரிமான ஒழுங்கைப் பராமரிக்கும்','சிறந்த அறிவாற்றல் ஆரோக்கியம்','ஒட்டுமொத்த ஆரோக்கியத்தை மேம்படுத்தும்']},
+    de:'One capsule a day after meal',dt:'உணவுக்குப் பிறகு ஒரு நாளைக்கு ஒரு கேப்சூல்',
+    be:['Fulfils essential nutritional requirements','Supports healthy digestive system','Optimum cognitive health','Improves overall health'],
+    bt:['அத்தியாவசிய ஊட்டச்சத்து தேவைகளை பூர்த்தி செய்கிறது','ஆரோக்கியமான செரிமான அமைப்பை ஆதரிக்கும்','சிறந்த அறிவாற்றல் ஆரோக்கியம்','ஒட்டுமொத்த ஆரோக்கியத்தை மேம்படுத்தும்']},
   {tag:'capsule',en:'Krill Oil',ta:'க்ரில் ஆயில்',
     se:'Phospholipid Omega-3 with Astaxanthin — MSO extraction',st:'அஸ்டாக்ஸாந்தினுடன் பாஸ்போலிபிட் ஓமேகா-3',
     de:'1-2 softgels daily with food',dt:'உணவுடன் தினமும் 1-2 சாஃப்ட்ஜெல்',
@@ -321,22 +339,76 @@ var PRIME = [
     se:'84 trace minerals from Great Salt Lake, Utah',st:'யூட்டாவின் பெரிய உப்பு ஏரியிலிருந்து 84 தாதுக்கள்',
     de:'7 drops (0.45ml) in 1 litre water, three times a day',dt:'1 லிட்டர் தண்ணீரில் 7 துளிகள், ஒரு நாளைக்கு மூன்று முறை',
     be:['Healthy cellular nourishment','Boosts metabolism','Keeps skin healthy','Detoxification','Smooths muscle functioning','Strengthens immune system'],
-    bt:['ஆரோக்கியமான செல் ஊட்டம்','வளர்சிதை மாற்றத்தை அதிகரிக்கும்','தோலை ஆரோக்கியமாக வைக்கும்','நச்சுநீக்கம்','தசை செயல்பாட்டை மென்மையாக்கும்','நோய் எதிர்ப்பு அமைப்பை வலுப்படுத்தும்']},
-  {tag:'ayur',en:'Amla Capsules',ta:'ஆம்லா கேப்சூல்கள்',
-    se:'Indian Gooseberry — natural Vitamin C, antioxidant',st:'இந்திய கூவல்மாம்பழம் — இயல்பான வைட்டமின் சி',
-    de:'1-2 capsules twice a day or as directed',dt:'ஒரு நாளைக்கு இரண்டு முறை 1-2 கேப்சூல்',
-    be:['Improves immune system','Essential for collagen synthesis','Good for digestion — helps absorb Iron','Reduces hyperacidity, strengthens liver'],
-    bt:['நோய் எதிர்ப்பு அமைப்பை மேம்படுத்தும்','கொலாஜன் தொகுப்புக்கு அவசியமானது','செரிமானத்திற்கு நல்லது — இரும்பு உறிஞ்சுதலுக்கு உதவும்','அமிலத்தன்மையைக் குறைக்கும், கல்லீரலை வலுப்படுத்தும்']},
-  {tag:'ayur',en:'Noni Capsules',ta:'நோனி கேப்சூல்கள்',
-    se:'Morinda citrifolia — contains Xeronine for cellular absorption',st:'மோரிண்டா சிட்ரிஃபோலியா — செல் உறிஞ்சுதலுக்கான ஜெரோனின்',
-    de:'1-2 capsules twice a day or as directed',dt:'ஒரு நாளைக்கு இரண்டு முறை 1-2 கேப்சூல்',
-    be:['Supports immune system','Superior antioxidant','Increases energy levels','Beneficial for respiratory infections'],
-    bt:['நோய் எதிர்ப்பு அமைப்பை ஆதரிக்கும்','சிறந்த ஆக்ஸிஜனேற்றி — கட்டற்ற ராடிக்கல்களை நீக்கும்','ஆற்றல் மட்டங்களை அதிகரிக்கும்','சுவாசத் தொற்றுகளுக்குப் பயனுள்ளது']},
-  {tag:'ayur',en:'Colostrum Capsules',ta:'கொலோஸ்ட்ரம் கேப்சூல்கள்',
-    se:'Bovine Colostrum (Gau Piyush) — 0-6 hours collection',st:'பசு கொலோஸ்ட்ரம் — 0-6 மணிநேரத்தில் சேகரிக்கப்பட்டது',
-    de:'Two capsules twice daily',dt:'தினமும் இரண்டு முறை இரண்டு கேப்சூல்',
-    be:['Maintenance of cellular tissues','Strengthens immune system','Provides energy','May restore skin elasticity','Promotes good health & longevity'],
-    bt:['செல் திசுக்களைப் பராமரிக்கும்','நோய் எதிர்ப்பு அமைப்பை வலுப்படுத்தும்','உடலுக்கு ஆற்றல் அளிக்கும்','தோலின் இழைமையை மீட்டெடுக்கலாம்','நல்ல ஆரோக்கியம் & நீண்ட ஆயுளை ஊக்குவிக்கும்']},
+    bt:['ஆரோக்கியமான செல் ஊட்டம்','வளர்சிதை மாற்றத்தை அதிகரிக்கும்','தோலை ஆரோக்கியமாக வைக்கும்','நச்சுநீக்கம்','தசை செயல்பாட்டை மென்மையாக்கும்','நோய் எதிர்ப்பு அமைப்பை வலுப்படுத்தும்']}
+];
+
+/* Skin Formula 9 — Premium Skincare (Beauty Catalogue Nov 2026) */
+var BEAUTY = [
+  {icon:'fa-droplet',en:'Intense Hydration Cream',ta:'இன்டென்ஸ் ஹைட்ரேஷன் கிரீம்',
+    se:'Rich hydrating formula with deep conditioning agents',st:'ஆழமான கண்டிஷனிங் மூலப்பொருட்களுடன் கூடிய ஹைட்ரேஷன்',
+    price:'₹1,960 · 50 g',pp:'₹39.20/g',
+    be:['Instantly recharges the skin with moisture','Improves skin texture and nourishes the skin','Provides longer hydration'],
+    bt:['தோலுக்கு உடனடியாக ஈரப்பதம் அளிக்கும்','தோல் அமைப்பை மேம்படுத்தி ஊட்டம் அளிக்கும்','நீண்ட நேர ஈரப்பதம்']},
+  {icon:'fa-sun',en:'Brightening Treatment',ta:'பிரைட்டனிங் ட்ரீட்மென்ட்',
+    se:'Multi-action radiance cream with Stem Cell Blend',st:'ஸ்டெம் செல் கலவையுடன் மல்டி-ஆக்ஷன் கிரீம்',
+    price:'₹3,619 · 50 g',pp:'₹72.38/g',
+    be:['Instantly brightens the complexion','Evens out skin tone remarkably','Provides optimum conditioning','Improves skin clarity, tone & firmness'],
+    bt:['உடனடியாக தோல் நிறத்தை ஒளிரச் செய்யும்','தோல் நிறத்தை சீராக்கும்','சிறந்த கண்டிஷனிங் அளிக்கும்','தோல் தெளிவு, நிறம் & உறுதியை மேம்படுத்தும்']},
+  {icon:'fa-wand-magic-sparkles',en:'Youth Elixir',ta:'யூத் எலிக்ஸர்',
+    se:'Gold dust + botanical actives for youthful skin',st:'தங்கம் & தாவர ஆக்டிவ்களுடன் இளமை சீரம்',
+    price:'₹2,555 · 25 ml',pp:'₹102.20/ml',
+    be:['Reduces appearance of wrinkles & fine lines','Boosts skin elasticity & suppleness','Stimulates collagen synthesis','Improves skin elasticity & firmness'],
+    bt:['சுருக்கங்கள் & நுண்கோடுகளைக் குறைக்கும்','தோல் நெகிழ்வுத்தன்மையை அதிகரிக்கும்','கொலாஜன் தொகுப்பைத் தூண்டும்','தோல் உறுதியை மேம்படுத்தும்']},
+  {icon:'fa-circle-dot',en:'Blemish Gel',ta:'ப்ளெமிஷ் ஜெல்',
+    se:'Tea tree oil, eucalyptus oil, salicylic acid gel',st:'டீ ட்ரீ ஆயில், யூகலிப்டஸ், சாலிசிலிக் ஆசிட்',
+    price:'₹1,584 · 15 ml',pp:'₹105.60/ml',
+    be:['Targets imperfections','Light-weight fast absorbing non-comedogenic','Reduces appearance of acne, blemishes & marks'],
+    bt:['குறைபாடுகளை நோக்கி செயல்படும்','இலகுவான வேக உறிஞ்சுதல்','முகப்பரு, பருக்கள் & தழும்புகளைக் குறைக்கும்']},
+  {icon:'fa-eye',en:'Under Eye Serum',ta:'அண்டர் ஐ சீரம்',
+    se:'Concentrated formula for under-eye rejuvenation',st:'கண் அடிப்பகுதி புதுப்பித்தலுக்கான சீரம்',
+    price:'₹1,714 · 15 ml',pp:'₹114.27/ml',
+    be:['Soothes visible fine lines & crow\'s feet','Increases skin water content','Improves skin tone & firmness'],
+    bt:['நுண்கோடுகள் & காக்கா பாதைகளை ஆற்றும்','தோல் ஈரப்பதத்தை அதிகரிக்கும்','தோல் நிறம் & உறுதியை மேம்படுத்தும்']},
+  {icon:'fa-mask',en:'Glow Sheet Mask Intense Hydration',ta:'க்ளோ ஷீட் மாஸ்க் ஹைட்ரேஷன்',
+    se:'Oat extracts + sodium hyaluronate sheet mask',st:'ஓட்ஸ் சாறு + சோடியம் ஹையலூரோனேட்',
+    price:'₹445 · 30 g',pp:'₹14.83/g',
+    be:['Instantly moisturises skin','Makes skin soft and supple','Refreshes and rejuvenates skin'],
+    bt:['உடனடியாக தோலுக்கு ஈரப்பதம் அளிக்கும்','தோலை மென்மையாக்கும்','தோலை புத்துணர்வுடன் ஆற்றும்']},
+  {icon:'fa-lemon',en:'Glow Sheet Mask Vitamin C',ta:'க்ளோ ஷீட் மாஸ்க் வைட்டமின் சி',
+    se:'Papaya + lemon juice extracts + niacinamide',st:'பப்பாளி + எலுமிச்சை சாறு + நியாசினமைடு',
+    price:'₹445 · 30 g',pp:'₹14.83/g',
+    be:['Enriched with Vitamin C and niacinamide','Anti-blemish and toning properties','Refreshes and rejuvenates skin'],
+    bt:['வைட்டமின் சி & நியாசினமைடு நிறைந்தது','பரு & டோனிங் பண்புகள்','தோலை புத்துணர்வுடன் ஆற்றும்']},
+  {icon:'fa-leaf',en:'Glow Sheet Mask Vitamin E',ta:'க்ளோ ஷீட் மாஸ்க் வைட்டமின் இ',
+    se:'Bisabolol + rapeseed extracts for anti-ageing',st:'பிசாபோலோல் + ரேப்சீட் சாறு',
+    price:'₹445 · 30 g',pp:'₹14.83/g',
+    be:['Anti-ageing and anti-wrinkle','Refreshes skin, makes it feel younger','Hydrates and nourishes skin'],
+    bt:['முதுமை & சுருக்க எதிர்ப்பு','தோலை இளமையாக உணரச் செய்யும்','ஈரப்பதம் & ஊட்டம் அளிக்கும்']},
+  {icon:'fa-paint-roller',en:'Pro-Prep & Prime',ta:'ப்ரோ-ப்ரெப் & ப்ரைம்',
+    se:'Multi-oil primer for long-lasting makeup',st:'மல்டி-ஆயில் ப்ரைமர்',
+    price:'₹1,102 · 30 ml',pp:'₹36.73/ml',
+    be:['Enriched with 7 essential natural oils','Gives perfect canvas for makeup','Minimises pores & moisturises','Makes makeup application smoother'],
+    bt:['7 இயற்கை எண்ணெய்கள் நிறைந்தது','மேக்அப்புக்கு சரியான அடிப்படை','சுருண்ட துளைகளை மறைக்கும்','மேக்அப் செய்வதை எளிதாக்கும்']},
+  {icon:'fa-spray-can-sparkles',en:'Radiant Glow Face Mist',ta:'ரேடியன்ட் க்ளோ ஃபேஸ் மிஸ்ட்',
+    se:'Damascus Rose extract face mist',st:'டமாஸ்கஸ் ரோஸ் சாறு ஃபேஸ் மிஸ்ட்',
+    price:'₹819 · 50 ml',pp:'₹16.38/ml',
+    be:['Instantly refreshes and hydrates skin','Gives skin a healthy and radiant glow','Makes skin soft and supple'],
+    bt:['உடனடியாக தோலுக்கு புத்துணர்வு அளிக்கும்','ஆரோக்கியமான ஒளிரும் தோல்','தோலை மென்மையாக்கும்']},
+  {icon:'fa-vial',en:'Skin Perfecting Vitamin C Serum',ta:'ஸ்கின் பெர்ஃபெக்டிங் வைட்டமின் சி சீரம்',
+    se:'Kakadu plum, papaya & lemon serum',st:'கக்கடு ப்ளம், பப்பாளி & எலுமிச்சை',
+    price:'₹1,667 · 50 ml',pp:'₹33.34/ml',
+    be:['Helps regenerate and replenish skin cells','Gentle and calming','Moisturises and heals skin from within'],
+    bt:['தோல் செல்களை புதுப்பிக்க உதவும்','மென்மையான & ஆற்றும்','தோலுக்கு ஈரப்பதம் & ஆற்றுதல்']},
+  {icon:'fa-droplet',en:'Deep Cleansing Oil',ta:'டீப் க்ளென்சிங் ஆயில்',
+    se:'Soap-free water-soluble cleansing oil',st:'சோப்பு இல்லாத நீரில் கரையும் ஆயில்',
+    price:'₹2,048 · 25 ml',pp:'₹81.92/ml',
+    be:['Deeply cleanses the skin','Perfect cleanser for dry & sensitive skin','Flushes away dirt & grime'],
+    bt:['தோலை ஆழமாக சுத்தம் செய்யும்','உலர் & உணர்வுள்ள தோலுக்கு ஏற்றது','அழுக்கை நீக்கும்']},
+  {tag:'',icon:'fa-sun',en:'Hydrating Sunscreen Serum SPF 50',ta:'ஹைட்ரேட்டிங் சன்ஸ்கிரீன் SPF 50',
+    se:'SPF 50 PA+++ with Hyaluronic Acid & Bengkoang Root',st:'Hyaluronic Acid & Bengkoang வேருடன் SPF 50 PA+++',
+    price:'₹1,650 · 50 ml',pp:'₹33.00/ml',
+    be:['Broad spectrum UVA & UVB protection','Hydration infused — keeps skin moisturised','Lightweight, no white cast','Non-greasy, fast-absorbing'],
+    bt:['UVA & UVB பாதுகாப்பு','ஈரப்பதம் நிறைந்தது','இலகுவான, வெள்ளை தடயம் இல்லை','வேகமாக உறிஞ்சும்']}
 ];
 
 var DEFIC = [
@@ -369,7 +441,7 @@ var DEFIC = [
   ]}
 ];
 
-/* ═════════════════════════════════════════════
+/* ═══════════════════════════════════════════
    STATE
    ═══════════════════════════════════════════ */
 var lang = 'en';
@@ -457,7 +529,7 @@ function toast(msg) {
   setTimeout(function() { t.classList.remove('show'); }, 2800);
 }
 
-/* ═════════════════════════════════════════
+/* ═══════════════════════════════════════════
    TAB SWITCHING
    ═════════════════════════════════════════ */
 function swTab(n) {
@@ -466,12 +538,12 @@ function swTab(n) {
   var btns = document.querySelectorAll('.bnav-b');
   for (var i = 0; i < tabs.length; i++) {
     tabs[i].classList.toggle('act', i === n - 1);
-    btns[i].classList.toggle('act', i === n - 1);
+    if (btns[i]) btns[i].classList.toggle('act', i === n - 1);
   }
   window.scrollTo({top: 0, behavior: 'smooth'});
 }
 
-/* ═════════════════════════════════════════
+/* ═══════════════════════════════════════════
    LANGUAGE SWITCHING
    ═════════════════════════════════════════ */
 function setL(l) {
@@ -486,11 +558,11 @@ function setL(l) {
 
   var T = {
     eyT:  {en:'Vestige Supplement Quick Reference', ta:'வெஸ்டிஜ் ஊட்டச்சத்து விரைவு குறிப்பு'},
-    suT:  {en:'Look up a condition, see what\'s suggested, and how it\'s timed. Share via WhatsApp.', ta:'ஒரு நிலையைத் தேடுங்கள், பரிந்துரைகளையும் நேரங்களையும் காணுங்கள். WhatsApp வழியாக பகிரவும்.'},
-    atT:  {en:'Dr. Makarand & Aditee Desai\'s guide + Vestige E-Catalogue August 2026', ta:'டாக்டர் மகரந்த் & அதிதி தேசாய் வழிகாட்டி + வெஸ்டிஜ் ஆகஸ்ட் 2026'},
+    suT:  {en:"Look up a condition, see what's suggested, and how it's timed. Share via WhatsApp.", ta:'ஒரு நிலையைத் தேடுங்கள், பரிந்துரைகளையும் நேரங்களையும் காணுங்கள். WhatsApp வழியாக பகிரவும்.'},
+    atT:  {en:"Dr. Makarand & Aditee Desai's guide + Vestige Catalogue November 2026", ta:'டாக்டர் மகரந்த் & அதிதி தேசாய் வழிகாட்டி + வெஸ்டிஜ் நவம்பர் 2026'},
     bD:   {en:'Desai Chart', ta:'தேசாய் அட்டவணை'},
-    bV:   {en:'Vestige Aug 2026', ta:'வெஸ்டிஜ் ஆகஸ்ட் 2026'},
-    ttT:  {en:'When to Take Supplements', ta:'ஊட்டச்சத்து எப்போது எடுக்கிறைது'},
+    bV:   {en:'Vestige Nov 2026', ta:'வெஸ்டிஜ் நவம்பர் 2026'},
+    ttT:  {en:'When to Take Supplements', ta:'ஊட்டச்சத்து எப்போது எடுப்பது'},
     t1l:  {en:'1st Set — Empty Stomach', ta:'1வது — வெறும் வயிற்றில்'},
     t1w:  {en:'Right after waking up, before food', ta:'எழுந்தவுடன், உணவுக்கு முன்'},
     t2l:  {en:'2nd Set — Before Meals', ta:'2வது — உணவுக்கு முன்'},
@@ -499,22 +571,26 @@ function setL(l) {
     t3w:  {en:'30 min to 1 hour after food', ta:'உணவுக்குப் பிறகு 30 நிமிடம் முதல் 1 மணி நேரம்'},
     cTi:  {en:'Browse by Category', ta:'வகைப்படி உலாவு'},
     rTi:  {en:'Quick Reference', ta:'விரைவு குறிப்பு'},
-    ftT:  {en:'Dosage: Morning — Afternoon — Evening — Night. Timing from Vestige Health Guide (Aug 2026). Admin: NFVT Team.', ta:'அளவு: காலை — மதியம் — மாலை — இரவு. நேரம்: வெஸ்டிஜ் ஆரோக்கிய வழிகாட்டி (ஆகஸ்ட் 2026). நிர்வாயம்: NFVT குழு.'},
-    bn1:  {en:'Supplements', ta:'ஊட்ட்சச்சத்துகள்'},
+    ftT:  {en:'Dosage: Morning — Afternoon — Evening — Night. Timing from Vestige Catalogue (Nov 2026). Admin: NFVT Team.', ta:'அளவு: காலை — மதியம் — மாலை — இரவு. நேரம்: வெஸ்டிஜ் கேட்டலாக் (நவம்பர் 2026). நிர்வாகம்: NFVT குழு.'},
+    bn1:  {en:'Supplements', ta:'ஊட்டச்சத்துகள்'},
     bn2:  {en:'Food Guide', ta:'உணவு வழிகாட்டி'},
     bn3:  {en:'Prime', ta:'பிரைம்'},
     bn4:  {en:'Deficiency', ta:'குறைபாடு'},
+    bn5:  {en:'Beauty', ta:'அழகு'},
     fgTi: {en:'\uD83E\uDD57 17-Condition Food Guide', ta:'\uD83E\uDD57 17-நிலை உணவு வழிகாட்டி'},
     fgSu: {en:'Tap a condition to see which foods to choose, limit, or avoid.', ta:'எந்த உணவுகளைத் தேர்வு செய்யலாம், கட்டுப்படுத்தலாம், தவிர்க்கலாம் எனக் காண ஒரு நிலையைத் தட்டவும்.'},
     prTi: {en:'Vestige Prime Products', ta:'வெஸ்டிஜ் பிரைம் தயாரிப்புகள்'},
-    prSu: {en:'Premium healthcare — optimum nutrition and wellness.', ta:'பிரீமியம் சுகாதாரம் — உகந்த ஊட்டச்சத்து மற்றும் ஆரோக்கியத்திற்காக வடிவமைக்கப்பட்டது.'},
+    prSu: {en:'Premium healthcare — optimum nutrition and wellness.', ta:'பிரீமியம் சுகாதாரம் — உகந்த ஊட்டச்சத்து மற்றும் ஆரோக்கியம்.'},
     dfTi: {en:'Nutritional Deficiency Symptoms', ta:'ஊட்டச்சத்து குறைபாடு அறிகுறிகள்'},
-    dfSu: {en:'Body region \u2192 Symptoms \u2192 Possible deficiency.', ta:'உடல் பகுதி → அறிகுறிகள் → சாத்தியமான குறைபாடு.'}
+    dfSu: {en:'Body region \u2192 Symptoms \u2192 Possible deficiency.', ta:'உடல் பகுதி → அறிகுறிகள் → சாத்தியமான குறைபாடு.'},
+    btTi: {en:'Skin Formula 9 — Premium Skincare', ta:'ஸ்கின் ஃபார்முலா 9 — பிரீமியம் ஸ்கின்கேர்'},
+    btSu: {en:'Advanced skincare range from Vestige — for radiant, flawless complexion.', ta:'வெஸ்டிஜ் மேம்பட்ட ஸ்கின்கேர் — ஒளிரும், குறைபாடற்ற தோலுக்கு.'},
+    lcredT: {en:'Demo login: <b>nfvt</b> / <b>nfvt</b>', ta:'டெமோ உள்நுழைவு: <b>nfvt</b> / <b>nfvt</b>'}
   };
 
   for (var id in T) {
     var el = document.getElementById(id);
-    if (el) el.textContent = T[id][l];
+    if (el) el.innerHTML = T[id][l];
   }
 
   var tiT = l === 'en'
@@ -523,9 +599,9 @@ function setL(l) {
   document.getElementById('tiT').innerHTML = tiT;
 
   var timingData = [
-    ['t1p', ['L-Arginine','Colostrum','Noni','Ganoderma','Ayusante']],
-    ['t2p', ['Spirulina','Aloe Vera','Amla','Iron Folic']],
-    ['t3p', ['Calcium','Glucosamine','Co-Q10','Flax Oil','Krill Oil','Neem','Sea Buckthorn']]
+    ['t1p', ['L-Arginine','Colostrum','Noni','Ganoderma','Veslim Capsules']],
+    ['t2p', ['Spirulina','Aloe Vera','Amla','Folic & Iron Plus']],
+    ['t3p', ['Calcium','Glucosamine','Coenzyme Q10','Flax Oil','Krill Oil','Neem','Sea Buckthorn','Ayusante Range']]
   ];
   for (var i = 0; i < timingData.length; i++) {
     var el2 = document.getElementById(timingData[i][0]);
@@ -542,6 +618,7 @@ function setL(l) {
   renderFG();
   renderPrime();
   renderDef();
+  renderBeauty();
   if (aCond) renderPanel(aCond);
 }
 
@@ -565,7 +642,10 @@ function fCat(id) {
     aCond = null;
     renderPanel(null);
   } else {
-    var f = COND.find(function(c) { return c.cat === id; });
+    var f = null;
+    for (var i = 0; i < COND.length; i++) {
+      if (COND[i].cat === id) { f = COND[i]; break; }
+    }
     if (f) { aCond = f.id; renderPanel(f.id); }
   }
 }
@@ -609,7 +689,7 @@ function renderRail() {
   r.innerHTML = html;
 }
 
-/* ═════════════════════════════════════════
+/* ═══════════════════════════════════════════
    PANEL
    ═════════════════════════════════════════ */
 function selC(id) {
@@ -652,13 +732,13 @@ function renderPanel(id) {
     wa += '   ' + dL + ': ' + x.dose + '\n';
     if (x.notes) wa += '   ' + x.notes + '\n';
   }
-  wa += '\n\u2014 NFVT Team | Vestige Health Guide';
+  wa += '\n\u2014 NFVT Team | Vestige Health Guide (Nov 2026)';
 
   var h = '<h2 class="ph">' + d.n + '</h2><p class="pd">' + d.d + '</p>';
   h += '<div class="pst">' + (lang === 'en' ? 'Recommended Supplements' : 'பரிந்துரைக்கப்பட்ட ஊட்டச்சத்துகள்') + '</div>';
 
-  for (var pi = 0; pi < c.p.length; pi++) {
-    var x = c.p[pi];
+  for (var pi2 = 0; pi2 < c.p.length; pi2++) {
+    var x = c.p[pi2];
     h += '<div class="ppc">';
     h += '<div class="ppn">' + x.name + ' <span class="bdg ' + (x.s === 'd' ? 'bdg-d' : 'bdg-v') + '">' + (x.s === 'd' ? 'Desai' : 'Vestige') + '</span></div>';
     h += '<div class="ppdos"><strong>' + dL + ':</strong> ' + x.dose + '</div>';
@@ -715,7 +795,7 @@ function renderFG() {
   }
 
   var gL = lang === 'en' ? '\uD83D\uDFE2 Generally choose' : '\uD83D\uDFE2 பொதுவாகத் தேர்ந்தெடுக்கவும்';
-  var yL = lang === 'en' ? '\uD83D\uDFE1 Limit / be careful' : '\uD83D\uDFE1 கட்டுப்படுத்தவும் / எச்சரிக்கையாக இருங்கள்';
+  var yL = lang === 'en' ? '\uD83D\uDFE1 Limit / be careful' : '\uD83D\uDFE1 கட்டுப்படுத்தவும் / எச்சரிக்கை';
   var rL = lang === 'en' ? '\uD83D\uDD34 Avoid / strongly limit' : '\uD83D\uDD34 தவிர்க்கவும் / கடுமையாகக் கட்டுப்படுத்தவும்';
   var list = document.getElementById('fgList');
   if (!list) return;
@@ -740,8 +820,8 @@ function renderFG() {
         }
       }
       var rt = f.r.split(',');
-      for (var ri = 0; ri < rt.length; ri++) {
-        redTags += '<span class="fgt r">' + rt[ri].trim() + '</span>';
+      for (var ri2 = 0; ri2 < rt.length; ri2++) {
+        redTags += '<span class="fgt r">' + rt[ri2].trim() + '</span>';
       }
 
       html += '<div class="fgc" id="fg' + f.id + '">' +
@@ -753,7 +833,7 @@ function renderFG() {
         '<div class="fgrow"><div class="fgrl g">' + gL + '</div><div class="fgtags">' + greenTags + '</div></div>' +
         (yellowTags ? '<div class="fgrow"><div class="fgrl y">' + yL + '</div><div class="fgtags">' + yellowTags + '</div></div>' : '') +
         '<div class="fgrow"><div class="fgrl r">' + rL + '</div><div class="fgtags">' + redTags + '</div></div>' +
-        '</div></div></div>';
+        '</div></div>';
     }
     list.innerHTML = html;
   }
@@ -777,7 +857,7 @@ function clrFG() {
   renderFG();
 }
 
-/* ═════════════════════════════════════════
+/* ══════════════════════════════════════════
    VESTIGE PRIME
    ══════════════════════════════════════════ */
 function renderPrime() {
@@ -811,6 +891,31 @@ function renderPrime() {
 }
 
 /* ═════════════════════════════════════════
+   BEAUTY (SKIN FORMULA 9)
+   ════════════════════════════════════════ */
+function renderBeauty() {
+  var gr = document.getElementById('btGr');
+  if (!gr) return;
+  var html = '';
+  for (var i = 0; i < BEAUTY.length; i++) {
+    var b = BEAUTY[i];
+    var nm = lang === 'en' ? b.en : b.ta;
+    var sub = lang === 'en' ? b.se : b.st;
+    var price = b.price;
+    var benefits = lang === 'en' ? b.be : b.bt;
+
+    html += '<div class="btcard">' +
+      '<div class="bticon"><i class="fas ' + b.icon + '"></i></div>' +
+      '<div class="btnm">' + nm + '</div>' +
+      '<div class="btsub">' + sub + '</div>' +
+      '<div class="btprice"><i class="fas fa-tag"></i> ' + price + '</div>' +
+      '<div class="btbl">' + benefits.map(function(bb) { return '<li>' + bb + '</li>'; }).join('') + '</div>' +
+      '</div>';
+  }
+  gr.innerHTML = html;
+}
+
+/* ═════════════════════════════════════════
    DEFICIENCY TABLE
    ════════════════════════════════════════ */
 function renderDef() {
@@ -834,7 +939,7 @@ function renderDef() {
     html += '<div class="dcard">' +
       '<div class="dcard-hd"><div class="dcard-icon"><i class="fas ' + d.icon + '"></i></div>' +
       '<div class="dcard-region">' + regionName + '</div></div>' +
-      '<div class="dcard-sym">' + symsHtml + '</div></div></div>';
+      '<div class="dcard-sym">' + symsHtml + '</div></div>';
   }
   gr.innerHTML = html;
 }
@@ -845,32 +950,35 @@ function renderDef() {
 var sIn = document.getElementById('sIn');
 var cBtn = document.getElementById('cBtn');
 
-sIn.addEventListener('input', function() {
-  var v = this.value.trim();
-  cBtn.classList.toggle('show', v.length > 0);
-  renderRail();
-  if (v) {
-    var q = v.toLowerCase();
-    var m = null;
-    for (var mi = 0; mi < COND.length; mi++) {
-      var c = COND[mi];
-      if (aCat && c.cat !== aCat) continue;
-      var nm = c[lang].n.toLowerCase();
-      var pd = '';
-      for (var pi = 0; pi < c.p.length; pi++) { pd += c.p[pi].name.toLowerCase() + ' '; }
-      if (nm.indexOf(q) !== -1 || pd.indexOf(q) !== -1) { m = c; break; }
+if (sIn) {
+  sIn.addEventListener('input', function() {
+    var v = this.value.trim();
+    if (cBtn) cBtn.classList.toggle('show', v.length > 0);
+    renderRail();
+    if (v) {
+      var q = v.toLowerCase();
+      var m = null;
+      for (var mi = 0; mi < COND.length; mi++) {
+        var c = COND[mi];
+        if (aCat && c.cat !== aCat) continue;
+        var nm = c[lang].n.toLowerCase();
+        var pd = '';
+        for (var pi = 0; pi < c.p.length; pi++) { pd += c.p[pi].name.toLowerCase() + ' '; }
+        if (nm.indexOf(q) !== -1 || pd.indexOf(q) !== -1) { m = c; break; }
+      }
+      if (m && m.id !== aCond) {
+        aCond = m.id;
+        renderPanel(m.id);
+      }
     }
-    if (m && m.id !== aCond) {
-      aCond = m.id;
-      renderPanel(m.id);
-    }
-  }
-});
+  });
+}
 
 function clrS() {
-  sIn.value = '';
-  cBtn.classList.remove('show');
-  document.getElementById('rCnt').textContent = '';
+  if (sIn) sIn.value = '';
+  if (cBtn) cBtn.classList.remove('show');
+  var rc = document.getElementById('rCnt');
+  if (rc) rc.textContent = '';
   renderRail();
 }
 
@@ -880,7 +988,8 @@ function clrS() {
 var fgSIn = document.getElementById('fgSIn');
 if (fgSIn) {
   fgSIn.addEventListener('input', function() {
-    document.getElementById('fgCB').classList.toggle('show', this.value.trim().length > 0);
+    var btn = document.getElementById('fgCB');
+    if (btn) btn.classList.toggle('show', this.value.trim().length > 0);
     renderFG();
   });
 }
