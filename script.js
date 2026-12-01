@@ -448,7 +448,7 @@ var lang = 'en';
 var aCond = null;
 var aCat = null;
 var curTab = 1;
-var CREDS = {user: 'nfvt', pass: 'nfvt'};
+var CREDS = {user: 'nfvt', pass: 'vestige123'};
 
 /* ═══════════════════════════════════════════
    LOGIN PARTICLES
@@ -585,7 +585,6 @@ function setL(l) {
     dfSu: {en:'Body region \u2192 Symptoms \u2192 Possible deficiency.', ta:'உடல் பகுதி → அறிகுறிகள் → சாத்தியமான குறைபாடு.'},
     btTi: {en:'Skin Formula 9 — Premium Skincare', ta:'ஸ்கின் ஃபார்முலா 9 — பிரீமியம் ஸ்கின்கேர்'},
     btSu: {en:'Advanced skincare range from Vestige — for radiant, flawless complexion.', ta:'வெஸ்டிஜ் மேம்பட்ட ஸ்கின்கேர் — ஒளிரும், குறைபாடற்ற தோலுக்கு.'},
-    lcredT: {en:'Demo login: <b>nfvt</b> / <b>nfvt</b>', ta:'டெமோ உள்நுழைவு: <b>nfvt</b> / <b>nfvt</b>'}
   };
 
   for (var id in T) {
