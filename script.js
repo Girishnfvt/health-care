@@ -731,7 +731,7 @@ function renderPanel(id) {
     wa += '   ' + dL + ': ' + x.dose + '\n';
     if (x.notes) wa += '   ' + x.notes + '\n';
   }
-  wa += '\n\u2014 NFVT Team | Vestige Health Guide (Nov 2026)';
+  wa += '\n\u2014 NFVT Team | Vestige Health Guide';
 
   var h = '<h2 class="ph">' + d.n + '</h2><p class="pd">' + d.d + '</p>';
   h += '<div class="pst">' + (lang === 'en' ? 'Recommended Supplements' : 'பரிந்துரைக்கப்பட்ட ஊட்டச்சத்துகள்') + '</div>';
