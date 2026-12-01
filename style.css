@@ -6,24 +6,39 @@
     --bg2: #eef5ee;
     --card: #ffffff;
     --card2: #f4f9f4;
-    --fg: #1a2b1f;
-    --fgm: #5a7560;
-    --fgd: #94a89a;
-    --acc: #2da35c;
-    --acg: rgba(45,163,92,.10);
-    --acg2: rgba(45,163,92,.18);
-    --acd: #1f7a42;
-    --gold: #b8923a;
-    --goldg: rgba(184,146,58,.10);
-    --goldg2: rgba(184,146,58,.18);
-    --red: #d63a3a;
-    --redg: rgba(214,58,58,.08);
-    --yellow: #b88c1a;
-    --yellowg: rgba(184,140,26,.10);
-    --blue: #2c6cb3;
-    --blueg: rgba(44,108,179,.10);
-    --rose: #b8448a;
-    --roseg: rgba(184,68,138,.10);
+    --fg: #0d2415;
+    --fgm: #2c5538;
+    --fgd: #6b8a73;
+    --acc: #16a34a;
+    --acc2: #22c55e;
+    --acg: rgba(22,163,74,.12);
+    --acg2: rgba(22,163,74,.22);
+    --acd: #0d7a3a;
+    --gold: #c8901c;
+    --gold2: #eab308;
+    --goldg: rgba(200,144,28,.12);
+    --goldg2: rgba(200,144,28,.22);
+    --red: #dc2626;
+    --red2: #ef4444;
+    --redg: rgba(220,38,38,.10);
+    --yellow: #ca8a04;
+    --yellow2: #facc15;
+    --yellowg: rgba(202,138,4,.12);
+    --blue: #2563eb;
+    --blue2: #3b82f6;
+    --blueg: rgba(37,99,235,.12);
+    --rose: #db2777;
+    --rose2: #ec4899;
+    --roseg: rgba(219,39,119,.12);
+    --purple: #9333ea;
+    --purple2: #a855f7;
+    --purpleg: rgba(147,51,234,.12);
+    --orange: #ea580c;
+    --orange2: #f97316;
+    --orangeg: rgba(234,88,12,.12);
+    --teal: #0d9488;
+    --teal2: #14b8a6;
+    --tealg: rgba(13,148,136,.12);
     --bdr: #e8ece8;
     --bds: #c5d3c5;
     --bda: rgba(45,163,92,.30);
@@ -407,13 +422,13 @@ body {
     display: none;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 16px;
-    background: rgba(255,255,255,.95);
+    padding: 8px 16px;
+    background: linear-gradient(135deg,#ffffff 0%,#f0f9f3 100%);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border-bottom: 1px solid var(--bdr);
-    height: 52px;
-    box-shadow: 0 1px 8px rgba(20,50,30,.04)
+    border-bottom: 2px solid var(--acc);
+    min-height: 56px;
+    box-shadow: 0 3px 14px rgba(22,163,74,.12)
 }
 
 .ahdr.show {
@@ -424,19 +439,39 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 13px;
-    font-weight: 600;
     color: var(--fg)
 }
 
 .ahdr-l img {
-    width: 30px;
-    height: 30px;
+    width: 38px;
+    height: 38px;
     border-radius: 50%;
-    border: 1px solid var(--bds);
+    border: 2px solid var(--acc);
     background: #fff;
     padding: 2px;
-    object-fit: contain
+    object-fit: contain;
+    box-shadow: 0 2px 8px rgba(22,163,74,.2)
+}
+
+.ahdr-wc {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15
+}
+
+.ahdr-w {
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--acc);
+    text-transform: uppercase;
+    letter-spacing: 1.2px
+}
+
+.ahdr-u {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--fg);
+    font-family: var(--fd)
 }
 
 .ahout {
@@ -510,21 +545,21 @@ body {
 
 /* ═══ RIBBON ═══ */
 .ribbon {
-    background: linear-gradient(90deg,var(--goldg),rgba(184,146,58,.06),var(--goldg));
-    border-bottom: 1px solid var(--goldg2);
+    background: linear-gradient(90deg,var(--goldg),var(--acg),var(--goldg));
+    border-bottom: 2px solid var(--goldg2);
     color: var(--gold);
     font-size: 11px;
-    font-weight: 500;
+    font-weight: 600;
     text-align: center;
     padding: 8px 16px;
     line-height: 1.5;
     position: relative;
     overflow: hidden;
-    margin-top: 52px
+    margin-top: 56px
 }
 
 .ribbon b {
-    color: var(--gold);
+    color: var(--red);
     font-weight: 700
 }
 
@@ -603,13 +638,27 @@ body {
     left: 25%;
     right: 25%;
     height: 3px;
-    background: linear-gradient(90deg,var(--acc),var(--gold));
+    background: linear-gradient(90deg,var(--acc),var(--gold),var(--rose));
     border-radius: 0 0 3px 3px
 }
 
 .bnav-b.act i {
-    transform: translateY(-1px)
+    transform: translateY(-1px);
+    color: var(--acc)
 }
+
+/* Color-coded nav icons */
+.bnav-b:nth-child(1) i { color: var(--acc) }
+.bnav-b:nth-child(2) i { color: var(--orange) }
+.bnav-b:nth-child(3) i { color: var(--gold) }
+.bnav-b:nth-child(4) i { color: var(--blue) }
+.bnav-b:nth-child(5) i { color: var(--rose) }
+
+.bnav-b.act:nth-child(1) i { color: var(--acc) }
+.bnav-b.act:nth-child(2) i { color: var(--orange) }
+.bnav-b.act:nth-child(3) i { color: var(--gold) }
+.bnav-b.act:nth-child(4) i { color: var(--blue) }
+.bnav-b.act:nth-child(5) i { color: var(--rose) }
 
 .bnav-b:active {
     background: var(--acg)
@@ -707,11 +756,16 @@ body {
 
 .eyebrow {
     font-size: 11px;
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 2.5px;
-    color: var(--acd);
-    margin-bottom: 8px
+    color: var(--acc);
+    margin-bottom: 8px;
+    background: var(--acg);
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 14px;
+    border: 1px solid var(--acg2)
 }
 
 .hdr h1 {
@@ -726,7 +780,11 @@ body {
 .fw {
     color: var(--acc);
     position: relative;
-    display: inline-block
+    display: inline-block;
+    background: linear-gradient(135deg,var(--acc),var(--purple));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent
 }
 
 .fw::after {
@@ -735,10 +793,10 @@ body {
     bottom: 1px;
     left: 0;
     right: 0;
-    height: 3px;
-    background: linear-gradient(90deg,var(--acc),var(--gold));
+    height: 4px;
+    background: linear-gradient(90deg,var(--acc),var(--gold),var(--rose));
     border-radius: 2px;
-    opacity: .5
+    opacity: .85
 }
 
 .hdr .sub {
@@ -787,6 +845,10 @@ body {
     color: var(--gold);
     background: var(--goldg);
     border: 1px solid var(--goldg2)
+}
+
+.sbadge i {
+    color: inherit
 }
 
 .ltw {
@@ -1047,8 +1109,8 @@ body {
 
 .csec h2,.rsec h2,.psec h2,.dsec h2,.btsec h2 {
     font-family: var(--fd);
-    font-size: 20px;
-    font-weight: 600;
+    font-size: 22px;
+    font-weight: 700;
     margin-bottom: 16px;
     position: relative;
     display: inline-block;
@@ -1060,9 +1122,9 @@ body {
     position: absolute;
     bottom: -5px;
     left: 0;
-    width: 36px;
-    height: 3px;
-    background: linear-gradient(90deg,var(--acc),var(--gold));
+    width: 48px;
+    height: 4px;
+    background: linear-gradient(90deg,var(--acc),var(--gold),var(--rose));
     border-radius: 2px
 }
 
@@ -1083,8 +1145,8 @@ body {
     cursor: pointer;
     transition: var(--tr);
     font-size: 12px;
-    font-weight: 600;
-    color: var(--fgm);
+    font-weight: 700;
+    color: var(--fg);
     box-shadow: var(--sh)
 }
 
@@ -1099,8 +1161,15 @@ body {
 .cchip i {
     font-size: 14px;
     width: 18px;
-    text-align: center
+    text-align: center;
+    color: var(--acc)
 }
+
+.cchip:nth-child(1) i { color: var(--orange) }
+.cchip:nth-child(2) i { color: var(--red) }
+.cchip:nth-child(3) i { color: var(--blue) }
+.cchip:nth-child(4) i { color: var(--acc) }
+.cchip:nth-child(5) i { color: var(--rose) }
 
 .cchip.act {
     background: var(--acg2);
@@ -1980,21 +2049,107 @@ main {
     line-height: 1.5
 }
 
-.btprice {
+.bttag {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+    padding: 3px 9px;
+    border-radius: 10px;
+    margin-bottom: 10px
+}
+
+.bttag.sf9 {
+    background: var(--goldg);
+    color: var(--gold);
+    border: 1px solid var(--goldg2)
+}
+
+.bttag.mom {
+    background: var(--roseg);
+    color: var(--rose);
+    border: 1px solid rgba(219,39,119,.25)
+}
+
+.bttag.vel {
+    background: var(--purpleg);
+    color: var(--purple);
+    border: 1px solid rgba(147,51,234,.25)
+}
+
+/* Beauty filter chips */
+.btfilter {
+    max-width: 800px;
+    margin: 0 auto 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center
+}
+
+.btfchip {
     display: inline-flex;
     align-items: center;
     gap: 6px;
+    background: #fff;
+    border: 1px solid var(--bds);
+    border-radius: 16px;
+    padding: 6px 12px;
     font-size: 11px;
-    color: var(--rose);
     font-weight: 600;
-    margin-bottom: 10px;
-    padding: 6px 10px;
-    background: var(--roseg);
-    border-radius: var(--rx)
+    color: var(--fgm);
+    cursor: pointer;
+    transition: var(--tr);
+    box-shadow: var(--sh)
 }
 
-.btprice i {
+.btfchip:hover {
+    border-color: var(--rose);
+    color: var(--rose)
+}
+
+.btfchip.act {
+    background: var(--roseg);
+    border-color: var(--rose);
+    color: var(--rose)
+}
+
+.btfchip i {
     font-size: 10px
+}
+
+/* How to Use box */
+.btuse {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 10px 12px;
+    background: linear-gradient(135deg,var(--roseg),var(--goldg));
+    border: 1px solid rgba(219,39,119,.18);
+    border-left: 3px solid var(--rose);
+    border-radius: var(--rs)
+}
+
+.btuse-h {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--rose);
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 5px
+}
+
+.btuse-h i {
+    font-size: 11px
+}
+
+.btuse-t {
+    font-size: 11.5px;
+    color: var(--fg);
+    line-height: 1.55
 }
 
 .btbl {

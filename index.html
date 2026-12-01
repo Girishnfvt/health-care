@@ -48,7 +48,6 @@
       </div>
       <button type="submit" class="lfb">Sign In</button>
     </form>
-    <div class="lcred"><span id="lcredT">Demo login: <b>nfvt</b> / <b>nfvt</b></span></div>
   </div>
 </div>
 
@@ -56,7 +55,10 @@
 <div class="ahdr" id="ahdr">
   <div class="ahdr-l">
     <img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="">
-    <span>NFVT · <span id="hdrU">User</span></span>
+    <div class="ahdr-wc">
+      <span class="ahdr-w" id="hdrW">Welcome</span>
+      <span class="ahdr-u" id="hdrU">User</span>
+    </div>
   </div>
   <button class="ahout" onclick="doOut()">
     <i class="fas fa-sign-out-alt"></i> <span>Logout</span>
@@ -201,7 +203,7 @@
   </div>
 </div>
 
-<!-- TAB 5: BEAUTY (SF9) -->
+<!-- TAB 5: BEAUTY -->
 <div class="tc" id="t5">
   <div class="fgh">
     <div class="fgh-bg">
@@ -209,10 +211,18 @@
       <div class="fgh-ov rose"></div>
     </div>
     <div class="fgh-c">
-      <h2 id="btTi">Skin Formula 9 — Premium Skincare</h2>
-      <p class="fsub" id="btSu">Advanced skincare range from Vestige — for radiant, flawless complexion.</p>
+      <h2 id="btTi">Beauty &amp; Skincare Guide</h2>
+      <p class="fsub" id="btSu">Skin Formula 9, Mistral of Milan &amp; Vellino — with detailed how-to-use instructions.</p>
     </div>
   </div>
+  <div class="sw" style="margin-bottom:16px">
+    <div class="sb">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input id="btSIn" type="text" aria-label="Search beauty products">
+      <button class="sc" id="btCB" onclick="clrBT()">✕</button>
+    </div>
+  </div>
+  <div class="btfilter" id="btFilter"></div>
   <div class="btsec">
     <div class="btgrid" id="btGr"></div>
   </div>

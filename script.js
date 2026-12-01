@@ -342,73 +342,194 @@ var PRIME = [
     bt:['ஆரோக்கியமான செல் ஊட்டம்','வளர்சிதை மாற்றத்தை அதிகரிக்கும்','தோலை ஆரோக்கியமாக வைக்கும்','நச்சுநீக்கம்','தசை செயல்பாட்டை மென்மையாக்கும்','நோய் எதிர்ப்பு அமைப்பை வலுப்படுத்தும்']}
 ];
 
-/* Skin Formula 9 — Premium Skincare (Beauty Catalogue Nov 2026) */
+/* ═══ BEAUTY PRODUCTS — SF9 + Mistral + Vellino (Nov 2026 Catalogue)
+   No prices. Detailed how-to-use instructions (EN + TA) from PDF. ═══ */
 var BEAUTY = [
-  {icon:'fa-droplet',en:'Intense Hydration Cream',ta:'இன்டென்ஸ் ஹைட்ரேஷன் கிரீம்',
-    se:'Rich hydrating formula with deep conditioning agents',st:'ஆழமான கண்டிஷனிங் மூலப்பொருட்களுடன் கூடிய ஹைட்ரேஷன்',
-    price:'₹1,960 · 50 g',pp:'₹39.20/g',
+  /* ---- SKIN FORMULA 9 (Premium Skincare) ---- */
+  {cat:'sf9',icon:'fa-droplet',en:'Intense Hydration Cream',ta:'இன்டென்ஸ் ஹைட்ரேஷன் கிரீம்',
+    se:'Rich hydrating cream with deep conditioning agents — 50 g',st:'ஆழமான கண்டிஷனிங் மூலப்பொருட்களுடன் ஹைட்ரேஷன் கிரீம் — 50 g',
+    use_en:'Apply over thoroughly cleansed skin using gentle circular strokes. Use whenever the skin needs to revamp to a state of suppleness.',
+    use_ta:'முழுவதுமாக சுத்தம் செய்த தோலில் மென்மையான வட்ட அசைவுகளுடன் தடவவும். தோலுக்கு மென்மை தேவைப்படும்போது பயன்படுத்தவும்.',
     be:['Instantly recharges the skin with moisture','Improves skin texture and nourishes the skin','Provides longer hydration'],
     bt:['தோலுக்கு உடனடியாக ஈரப்பதம் அளிக்கும்','தோல் அமைப்பை மேம்படுத்தி ஊட்டம் அளிக்கும்','நீண்ட நேர ஈரப்பதம்']},
-  {icon:'fa-sun',en:'Brightening Treatment',ta:'பிரைட்டனிங் ட்ரீட்மென்ட்',
-    se:'Multi-action radiance cream with Stem Cell Blend',st:'ஸ்டெம் செல் கலவையுடன் மல்டி-ஆக்ஷன் கிரீம்',
-    price:'₹3,619 · 50 g',pp:'₹72.38/g',
+  {cat:'sf9',icon:'fa-sun',en:'Brightening Treatment',ta:'பிரைட்டனிங் ட்ரீட்மென்ட்',
+    se:'Multi-action radiance cream with Stem Cell Blend — 50 g',st:'ஸ்டெம் செல் கலவையுடன் மல்டி-ஆக்ஷன் கிரீம் — 50 g',
+    use_en:'Apply over thoroughly cleansed skin in upward circular motions. Allow to fully absorb for a few minutes, then use a suitable day or night cream. For best results, apply twice daily. Suitable for all skin types.',
+    use_ta:'முழுவதுமாக சுத்தம் செய்த தோலில் மேல்நோக்கி வட்ட அசைவுகளுடன் தடவவும். சில நிமிடங்கள் முழுமையாக உறிஞ்சப்பட அனுமதிக்கவும், பிறகு ஏற்ற கிரீம் பயன்படுத்தவும். சிறந்த பலனுக்காக தினமும் இருமுறை தடவவும். எல்லா தோல் வகைக்கும் ஏற்றது.',
     be:['Instantly brightens the complexion','Evens out skin tone remarkably','Provides optimum conditioning','Improves skin clarity, tone & firmness'],
     bt:['உடனடியாக தோல் நிறத்தை ஒளிரச் செய்யும்','தோல் நிறத்தை சீராக்கும்','சிறந்த கண்டிஷனிங் அளிக்கும்','தோல் தெளிவு, நிறம் & உறுதியை மேம்படுத்தும்']},
-  {icon:'fa-wand-magic-sparkles',en:'Youth Elixir',ta:'யூத் எலிக்ஸர்',
-    se:'Gold dust + botanical actives for youthful skin',st:'தங்கம் & தாவர ஆக்டிவ்களுடன் இளமை சீரம்',
-    price:'₹2,555 · 25 ml',pp:'₹102.20/ml',
+  {cat:'sf9',icon:'fa-wand-magic-sparkles',en:'Youth Elixir',ta:'யூத் எலிக்ஸர்',
+    se:'Gold dust + botanical actives for youthful skin — 25 ml',st:'தங்கம் & தாவர ஆக்டிவ்களுடன் இளமை சீரம் — 25 ml',
+    use_en:'Apply over thoroughly cleansed face and neck in upward circular motions. Allow it to fully absorb for a few minutes, then use a suitable day or night cream. For best results, apply twice daily.',
+    use_ta:'முழுவதுமாக சுத்தம் செய்த முகம் மற்றும் கழுத்தில் மேல்நோக்கி வட்ட அசைவுகளுடன் தடவவும். சில நிமிடங்கள் முழுமையாக உறிஞ்ச அனுமதிக்கவும், பிறகு ஏற்ற கிரீம் பயன்படுத்தவும். சிறந்த பலனுக்காக தினமும் இருமுறை தடவவும்.',
     be:['Reduces appearance of wrinkles & fine lines','Boosts skin elasticity & suppleness','Stimulates collagen synthesis','Improves skin elasticity & firmness'],
     bt:['சுருக்கங்கள் & நுண்கோடுகளைக் குறைக்கும்','தோல் நெகிழ்வுத்தன்மையை அதிகரிக்கும்','கொலாஜன் தொகுப்பைத் தூண்டும்','தோல் உறுதியை மேம்படுத்தும்']},
-  {icon:'fa-circle-dot',en:'Blemish Gel',ta:'ப்ளெமிஷ் ஜெல்',
-    se:'Tea tree oil, eucalyptus oil, salicylic acid gel',st:'டீ ட்ரீ ஆயில், யூகலிப்டஸ், சாலிசிலிக் ஆசிட்',
-    price:'₹1,584 · 15 ml',pp:'₹105.60/ml',
+  {cat:'sf9',icon:'fa-circle-dot',en:'Blemish Gel',ta:'ப்ளெமிஷ் ஜெல்',
+    se:'Tea tree oil, eucalyptus oil & salicylic acid gel — 15 ml',st:'டீ ட்ரீ ஆயில், யூகலிப்டஸ் & சாலிசிலிக் ஆசிட் — 15 ml',
+    use_en:'After thoroughly cleansing the face and neck, apply precisely on affected areas using the applicator directly. Let it dry for a few seconds, then follow with makeup or sunscreen. For best results, use twice daily on affected areas. Clean the applicator mouth after every use. Avoid direct sun exposure after application.',
+    use_ta:'முகம் மற்றும் கழுத்தை முழுவதுமாக சுத்தம் செய்த பிறகு, பாதிக்கப்பட்ட இடங்களில் அப்ளிக்கேட்டரை நேரடியாகப் பயன்படுத்தி தடவவும். சில நொடிகள் உலர விடவும், பிறகு மேக்அப் அல்லது சன்ஸ்கிரீன் பயன்படுத்தவும். சிறந்த பலனுக்காக பாதிக்கப்பட்ட இடங்களில் தினமும் இருமுறை பயன்படுத்தவும். ஒவ்வொரு பயன்பாட்டிற்கும் பிறகு அப்ளிக்கேட்டர் வாயை சுத்தம் செய்யவும். தடவிய பிறகு நேரடி சூரிய ஒளி படுவதை தவிர்க்கவும்.',
     be:['Targets imperfections','Light-weight fast absorbing non-comedogenic','Reduces appearance of acne, blemishes & marks'],
     bt:['குறைபாடுகளை நோக்கி செயல்படும்','இலகுவான வேக உறிஞ்சுதல்','முகப்பரு, பருக்கள் & தழும்புகளைக் குறைக்கும்']},
-  {icon:'fa-eye',en:'Under Eye Serum',ta:'அண்டர் ஐ சீரம்',
-    se:'Concentrated formula for under-eye rejuvenation',st:'கண் அடிப்பகுதி புதுப்பித்தலுக்கான சீரம்',
-    price:'₹1,714 · 15 ml',pp:'₹114.27/ml',
-    be:['Soothes visible fine lines & crow\'s feet','Increases skin water content','Improves skin tone & firmness'],
+  {cat:'sf9',icon:'fa-eye',en:'Under Eye Serum',ta:'அண்டர் ஐ சீரம்',
+    se:'Concentrated formula for under-eye rejuvenation — 15 ml',st:'கண் அடிப்பகுதி புதுப்பித்தலுக்கான சீரம் — 15 ml',
+    use_en:'Apply a small amount on cleansed skin around the under eyes, outer corners and eyelids, using gentle strokes. Smooth-in until thoroughly absorbed. Use before going to bed to boost nightly repair. For best results, use twice daily. Suitable for all skin types.',
+    use_ta:'கண்களின் அடிப்பகுதி, வெளிப்புற மூலைகள் மற்றும் கண் இமைகளைச் சுற்றியுள்ள சுத்தம் செய்த தோலில் சிறிதளவு தடவி, மென்மையான அழுத்தத்துடன் முழுமையாக உறிஞ்சப்படும் வரை தடவவும். இரவு பழுது பார்க்கும் செயல்பாட்டை அதிகரிக்க தூங்குவதற்கு முன் பயன்படுத்தவும். சிறந்த பலனுக்காக தினமும் இருமுறை பயன்படுத்தவும். எல்லா தோல் வகைக்கும் ஏற்றது.',
+    be:["Soothes visible fine lines & crow's feet",'Increases skin water content','Improves skin tone & firmness'],
     bt:['நுண்கோடுகள் & காக்கா பாதைகளை ஆற்றும்','தோல் ஈரப்பதத்தை அதிகரிக்கும்','தோல் நிறம் & உறுதியை மேம்படுத்தும்']},
-  {icon:'fa-mask',en:'Glow Sheet Mask Intense Hydration',ta:'க்ளோ ஷீட் மாஸ்க் ஹைட்ரேஷன்',
-    se:'Oat extracts + sodium hyaluronate sheet mask',st:'ஓட்ஸ் சாறு + சோடியம் ஹையலூரோனேட்',
-    price:'₹445 · 30 g',pp:'₹14.83/g',
+  {cat:'sf9',icon:'fa-mask',en:'Glow Sheet Mask — Intense Hydration',ta:'க்ளோ ஷீட் மாஸ்க் — ஹைட்ரேஷன்',
+    se:'Oat extracts + sodium hyaluronate sheet mask — 30 g',st:'ஓட்ஸ் சாறு + சோடியம் ஹையலூரோனேட் — 30 g',
+    use_en:'Unfold the mask. Apply on cleansed face. Adjust the mask to the contours of your face. Leave it on for 15 minutes. Remove mask. Gently massage in any excess serum, or use a cotton pad to remove.',
+    use_ta:'மாஸ்க்கை விரிக்கவும். சுத்தம் செய்த முகத்தில் தடவவும். உங்கள் முகத்தின் அமைப்பிற்கு மாஸ்க்கை சரிசெய்யவும். 15 நிமிடங்கள் விடவும். மாஸ்க்கை அகற்றவும். மீதமுள்ள சீரத்தை மென்மையாக மஸாஜ் செய்யவும் அல்லது பருத்தி பட்டையால் அகற்றவும்.',
     be:['Instantly moisturises skin','Makes skin soft and supple','Refreshes and rejuvenates skin'],
     bt:['உடனடியாக தோலுக்கு ஈரப்பதம் அளிக்கும்','தோலை மென்மையாக்கும்','தோலை புத்துணர்வுடன் ஆற்றும்']},
-  {icon:'fa-lemon',en:'Glow Sheet Mask Vitamin C',ta:'க்ளோ ஷீட் மாஸ்க் வைட்டமின் சி',
-    se:'Papaya + lemon juice extracts + niacinamide',st:'பப்பாளி + எலுமிச்சை சாறு + நியாசினமைடு',
-    price:'₹445 · 30 g',pp:'₹14.83/g',
+  {cat:'sf9',icon:'fa-lemon',en:'Glow Sheet Mask — Vitamin C',ta:'க்ளோ ஷீட் மாஸ்க் — வைட்டமின் சி',
+    se:'Papaya + lemon extracts + niacinamide — 30 g',st:'பப்பாளி + எலுமிச்சை சாறு + நியாசினமைடு — 30 g',
+    use_en:'Unfold the mask. Apply on cleansed face. Adjust the mask to the contours of your face. Leave it on for 15 minutes. Remove mask. Gently massage in any excess serum, or use a cotton pad to remove.',
+    use_ta:'மாஸ்க்கை விரிக்கவும். சுத்தம் செய்த முகத்தில் தடவவும். உங்கள் முகத்தின் அமைப்பிற்கு மாஸ்க்கை சரிசெய்யவும். 15 நிமிடங்கள் விடவும். மாஸ்க்கை அகற்றவும். மீதமுள்ள சீரத்தை மென்மையாக மஸாஜ் செய்யவும் அல்லது பருத்தி பட்டையால் அகற்றவும்.',
     be:['Enriched with Vitamin C and niacinamide','Anti-blemish and toning properties','Refreshes and rejuvenates skin'],
     bt:['வைட்டமின் சி & நியாசினமைடு நிறைந்தது','பரு & டோனிங் பண்புகள்','தோலை புத்துணர்வுடன் ஆற்றும்']},
-  {icon:'fa-leaf',en:'Glow Sheet Mask Vitamin E',ta:'க்ளோ ஷீட் மாஸ்க் வைட்டமின் இ',
-    se:'Bisabolol + rapeseed extracts for anti-ageing',st:'பிசாபோலோல் + ரேப்சீட் சாறு',
-    price:'₹445 · 30 g',pp:'₹14.83/g',
+  {cat:'sf9',icon:'fa-leaf',en:'Glow Sheet Mask — Vitamin E',ta:'க்ளோ ஷீட் மாஸ்க் — வைட்டமின் இ',
+    se:'Bisabolol + rapeseed extracts for anti-ageing — 30 g',st:'பிசாபோலோல் + ரேப்சீட் சாறு — 30 g',
+    use_en:'Unfold the mask. Apply on cleansed face. Adjust the mask to the contours of your face. Leave it on for 15 minutes. Remove mask. Gently massage in any excess serum, or use a cotton pad to remove.',
+    use_ta:'மாஸ்க்கை விரிக்கவும். சுத்தம் செய்த முகத்தில் தடவவும். உங்கள் முகத்தின் அமைப்பிற்கு மாஸ்க்கை சரிசெய்யவும். 15 நிமிடங்கள் விடவும். மாஸ்க்கை அகற்றவும். மீதமுள்ள சீரத்தை மென்மையாக மஸாஜ் செய்யவும் அல்லது பருத்தி பட்டையால் அகற்றவும்.',
     be:['Anti-ageing and anti-wrinkle','Refreshes skin, makes it feel younger','Hydrates and nourishes skin'],
     bt:['முதுமை & சுருக்க எதிர்ப்பு','தோலை இளமையாக உணரச் செய்யும்','ஈரப்பதம் & ஊட்டம் அளிக்கும்']},
-  {icon:'fa-paint-roller',en:'Pro-Prep & Prime',ta:'ப்ரோ-ப்ரெப் & ப்ரைம்',
-    se:'Multi-oil primer for long-lasting makeup',st:'மல்டி-ஆயில் ப்ரைமர்',
-    price:'₹1,102 · 30 ml',pp:'₹36.73/ml',
+  {cat:'sf9',icon:'fa-paint-roller',en:'Pro-Prep & Prime',ta:'ப்ரோ-ப்ரெப் & ப்ரைம்',
+    se:'7 essential oils primer for long-lasting makeup — 30 ml',st:'7 எண்ணெய்களுடன் மேக்அப் ப்ரைமர் — 30 ml',
+    use_en:'On a cleansed face, dab a little amount of Pro-Prep & Prime. Blend well to smoothen your face for a perfect canvas to apply makeup.',
+    use_ta:'சுத்தம் செய்த முகத்தில், சிறிதளவு ப்ரோ-ப்ரெப் & ப்ரைம் தடவவும். மேக்அப் தடவுவதற்கு சரியான அடிப்படைக்கு முகத்தை மென்மையாக்க நன்றாக கலக்கவும்.',
     be:['Enriched with 7 essential natural oils','Gives perfect canvas for makeup','Minimises pores & moisturises','Makes makeup application smoother'],
     bt:['7 இயற்கை எண்ணெய்கள் நிறைந்தது','மேக்அப்புக்கு சரியான அடிப்படை','சுருண்ட துளைகளை மறைக்கும்','மேக்அப் செய்வதை எளிதாக்கும்']},
-  {icon:'fa-spray-can-sparkles',en:'Radiant Glow Face Mist',ta:'ரேடியன்ட் க்ளோ ஃபேஸ் மிஸ்ட்',
-    se:'Damascus Rose extract face mist',st:'டமாஸ்கஸ் ரோஸ் சாறு ஃபேஸ் மிஸ்ட்',
-    price:'₹819 · 50 ml',pp:'₹16.38/ml',
+  {cat:'sf9',icon:'fa-spray-can-sparkles',en:'Radiant Glow Face Mist',ta:'ரேடியன்ட் க்ளோ ஃபேஸ் மிஸ்ட்',
+    se:'Damascus Rose extract face mist — 50 ml',st:'டமாஸ்கஸ் ரோஸ் சாறு ஃபேஸ் மிஸ்ட் — 50 ml',
+    use_en:"Spray this face mist on bare skin or over makeup or as desired. For best results, hold the bottle at arm's length and lightly spray it over your face. Let it settle and then dab with a tissue.",
+    use_ta:'இந்த ஃபேஸ் மிஸ்ட்டை வெற்று தோலில் அல்லது மேக்அப் மீது அல்லது விரும்பியபடி தெளிக்கவும். சிறந்த பலனுக்காக, பாட்டிலை கை நீளத்தில் பிடித்து முகத்தின் மீது மென்மையாக தெளிக்கவும். அமையட்டும், பிறகு டிஷ்யூவால் தட்டவும்.',
     be:['Instantly refreshes and hydrates skin','Gives skin a healthy and radiant glow','Makes skin soft and supple'],
     bt:['உடனடியாக தோலுக்கு புத்துணர்வு அளிக்கும்','ஆரோக்கியமான ஒளிரும் தோல்','தோலை மென்மையாக்கும்']},
-  {icon:'fa-vial',en:'Skin Perfecting Vitamin C Serum',ta:'ஸ்கின் பெர்ஃபெக்டிங் வைட்டமின் சி சீரம்',
-    se:'Kakadu plum, papaya & lemon serum',st:'கக்கடு ப்ளம், பப்பாளி & எலுமிச்சை',
-    price:'₹1,667 · 50 ml',pp:'₹33.34/ml',
+  {cat:'sf9',icon:'fa-vial',en:'Skin Perfecting Vitamin C Serum',ta:'ஸ்கின் பெர்ஃபெக்டிங் வைட்டமின் சி சீரம்',
+    se:'Kakadu plum, papaya & lemon serum — 50 ml',st:'கக்கடு ப்ளம், பப்பாளி & எலுமிச்சை சீரம் — 50 ml',
+    use_en:'Apply a small amount on cleansed face and neck. Wait for a few minutes for the serum to get fully absorbed into the skin.',
+    use_ta:'சுத்தம் செய்த முகம் மற்றும் கழுத்தில் சிறிதளவு தடவவும். சீரம் தோலில் முழுமையாக உறிஞ்சப்பட சில நிமிடங்கள் காத்திருக்கவும்.',
     be:['Helps regenerate and replenish skin cells','Gentle and calming','Moisturises and heals skin from within'],
     bt:['தோல் செல்களை புதுப்பிக்க உதவும்','மென்மையான & ஆற்றும்','தோலுக்கு ஈரப்பதம் & ஆற்றுதல்']},
-  {icon:'fa-droplet',en:'Deep Cleansing Oil',ta:'டீப் க்ளென்சிங் ஆயில்',
-    se:'Soap-free water-soluble cleansing oil',st:'சோப்பு இல்லாத நீரில் கரையும் ஆயில்',
-    price:'₹2,048 · 25 ml',pp:'₹81.92/ml',
+  {cat:'sf9',icon:'fa-droplet',en:'Deep Cleansing Oil',ta:'டீப் க்ளென்சிங் ஆயில்',
+    se:'Soap-free water-soluble cleansing oil — 25 ml',st:'சோப்பு இல்லாத நீரில் கரையும் ஆயில் — 25 ml',
+    use_en:'Pump a small amount on the hands and massage using gentle strokes on dry skin. Wet your hands with a few drops of water and massage your face and neck again. The oil will turn into a smooth lotion. Rinse your face with plain water and pat dry. Avoid contact with eyes; in case of eye contact, immediately splash cold water and rinse your eyes.',
+    use_ta:'கைகளில் சிறிதளவு எடுத்து உலர் தோலில் மென்மையான அழுத்தத்துடன் மஸாஜ் செய்யவும். சில துளி தண்ணீருடன் கைகளை ஈரப்படுத்தி முகம் மற்றும் கழுத்தை மீண்டும் மஸாஜ் செய்யவும். எண்ணெய் மென்மையான லோஷனாக மாறும். சாதாரண தண்ணீரால் முகத்தை கழுவி, பாட்டு உலர்த்தவும். கண்களில் படுவதை தவிர்க்கவும்; கண்களில் பட்டால் உடனே குளிர் தண்ணீர் தெளித்து கழுவவும்.',
     be:['Deeply cleanses the skin','Perfect cleanser for dry & sensitive skin','Flushes away dirt & grime'],
     bt:['தோலை ஆழமாக சுத்தம் செய்யும்','உலர் & உணர்வுள்ள தோலுக்கு ஏற்றது','அழுக்கை நீக்கும்']},
-  {tag:'',icon:'fa-sun',en:'Hydrating Sunscreen Serum SPF 50',ta:'ஹைட்ரேட்டிங் சன்ஸ்கிரீன் SPF 50',
-    se:'SPF 50 PA+++ with Hyaluronic Acid & Bengkoang Root',st:'Hyaluronic Acid & Bengkoang வேருடன் SPF 50 PA+++',
-    price:'₹1,650 · 50 ml',pp:'₹33.00/ml',
+  {cat:'sf9',icon:'fa-sun',en:'Hydrating Sunscreen Serum SPF 50',ta:'ஹைட்ரேட்டிங் சன்ஸ்கிரீன் SPF 50',
+    se:'SPF 50 PA+++ with Hyaluronic Acid & Bengkoang Root — 50 ml',st:'Hyaluronic Acid & Bengkoang வேருடன் SPF 50 PA+++ — 50 ml',
+    use_en:'Shake the bottle well before every use. Apply on clean skin 15 minutes before sun exposure. Reapply after 2 hours and immediately after swimming or sweating. Can be applied as a primer under makeup.',
+    use_ta:'ஒவ்வொரு பயன்பாட்டிற்கும் முன் பாட்டிலை நன்றாக குலுக்கவும். சூரிய ஒளி படுவதற்கு 15 நிமிடங்கள் முன்பு சுத்தமான தோலில் தடவவும். 2 மணி நேரம் கழித்து மற்றும் நீச்சல் அல்லது வியர்வைக்குப் பிறகு உடனே மீண்டும் தடவவும். மேக்அப்புக்கு கீழ் ப்ரைமராக தடவலாம்.',
     be:['Broad spectrum UVA & UVB protection','Hydration infused — keeps skin moisturised','Lightweight, no white cast','Non-greasy, fast-absorbing'],
-    bt:['UVA & UVB பாதுகாப்பு','ஈரப்பதம் நிறைந்தது','இலகுவான, வெள்ளை தடயம் இல்லை','வேகமாக உறிஞ்சும்']}
+    bt:['UVA & UVB பாதுகாப்பு','ஈரப்பதம் நிறைந்தது','இலகுவான, வெள்ளை தடயம் இல்லை','வேகமாக உறிஞ்சும்']},
+
+  /* ---- MISTRAL OF MILAN (Colour Cosmetics) ---- */
+  {cat:'mom',icon:'fa-lipstick',en:'Glow Riot Lipstick',ta:'க்ளோ ரயட் லிப்ஸ்டிக்',
+    se:'Creamy bullet lipstick — intense colour payoff with radiant glow. 8 shades — 3.6 g',st:'கிரீமி புல்லட் லிப்ஸ்டிக் — 8 நிறங்கள் — 3.6 g',
+    use_en:'Apply directly to lips starting from the centre and moving outward. Build colour as desired. Reapply throughout the day for fresh, velvety finish.',
+    use_ta:'உதட்டின் மையத்திலிருந்து வெளிப்புறமாக நேரடியாக தடவவும். தேவையான நிறத்தை அடுக்கவும். புதிய வெல்வெட் முடிவுக்கு தினமும் மீண்டும் தடவவும்.',
+    be:['Intense colour payoff','Radiant glow finish','Nourishing fruit oils + Vitamin E + Hyaluronic Acid','Shea butter for comfort'],
+    bt:['தீவிர நிற வெளிப்பாடு','ஒளிரும் முடிவு','பழம் எண்ணெய்கள் + வைட்டமின் இ','ஷியா பட்டர் ஆறுதல்']},
+  {cat:'mom',icon:'fa-lipstick',en:'Long Wear Liquid Lipstick',ta:'லாங் வேர் லிக்விட் லிப்ஸ்டிக்',
+    se:'Velvet matte finish, ultra long-lasting. 7 shades — 6 ml',st:'வெல்வெட் மேட் முடிவு, நீண்ட நேரம். 7 நிறங்கள் — 6 ml',
+    use_en:'Apply from the centre of lips outward in one even stroke. Allow 30 seconds to set. Avoid pressing lips together until fully dry for transfer-proof wear.',
+    use_ta:'உதட்டின் மையத்திலிருந்து வெளிப்புறமாக ஒரே சீரான அழுத்தத்தில் தடவவும். 30 நொடிகள் அமையட்டும். முழுமையாக உலரும் வரை உதடுகளை ஒன்றாக அழுத்த வேண்டாம்.',
+    be:['Feather-light kiss-proof texture','Velvety matte finish','Super intense colour','Stays all day long'],
+    bt:['இறகு இலகுவான கிஸ்-ப்ரூஃப்','வெல்வெட் மேட் முடிவு','தீவிர நிறம்','நாள் முழுவதும் நீடிக்கும்']},
+  {cat:'mom',icon:'fa-pen',en:'Edge Lip Liner',ta:'எட்ஜ் லிப் லைனர்',
+    se:'High-precision creamy lip liner — Castor Oil + Vitamin E. 3 shades — 0.35 g',st:'துல்லியமான கிரீமி லிப் லைனர் — 3 நிறங்கள் — 0.35 g',
+    use_en:'Outline lips starting from the cupid bow, then line the lower lip. Fill in for longer lipstick wear. Pair with matching lipstick shade.',
+    use_ta:'கியூபிட் வில் வடிவத்திலிருந்து தொடங்கி உதடுகளை வரையவும், பிறகு கீழ் உதட்டை வரையவும். லிப்ஸ்டிக் நீடித்த நேரத்திற்கு நிரப்பவும். ஏற்ற நிற லிப்ஸ்டிக்குடன் இணைக்கவும்.',
+    be:['High-precision lip definition','Creamy easy-glide formula','Long-lasting & non-transfer','Smudge-proof'],
+    bt:['துல்லியமான வரையறை','கிரீமி எளிதான சறுக்கு','நீண்ட நேரம் & ஸ்டெய்-ப்ரூஃப்','ஸ்டெயின் எதிர்ப்பு']},
+  {cat:'mom',icon:'fa-pen',en:'True Define Eyeliner Pencil',ta:'ட்ரூ டிஃபைன் ஐலைனர் பென்சில்',
+    se:'Ultra-creamy eyeliner — water-resistant, long-lasting. 3 shades — 0.35 g',st:'அல்ட்ரா-கிரீமி ஐலைனர் — 3 நிறங்கள் — 0.35 g',
+    use_en:'Glide across upper lash line and waterline in a single stroke. Smudge quickly for a smoky look, or let set for defined line. Sharpen as needed.',
+    use_ta:'மேல் லேஷ் லைன் மற்றும் வாட்டர்லைனில் ஒரே அழுத்தத்தில் சறுக்கவும். ஸ்மோக்கி லுக்கிற்கு விரைவாக மங்கச் செய்யவும், அல்லது வரையறைக்கு அமையட்டும். தேவையானால் கூர்மைப்படுத்தவும்.',
+    be:['Ultra-long lasting','Creamy texture','Water-resistant','Super intense colour'],
+    bt:['அல்ட்ரா-லாங் லாஸ்டிங்','கிரீமி தன்மை','வாட்டர்-ரெசிஸ்டென்ட்','சூப்பர் இன்டென்ஸ் கலர்']},
+  {cat:'mom',icon:'fa-palette',en:'Eyes Say It All 4-in-1 Eyeshadow Palette',ta:'ஐஸ் சே இட் ஆல் 4-in-1 பேலட்',
+    se:'4-colour palette — matte, shimmer, glitter. Vitamin E enriched, vegan. 3 palettes — 4 g',st:'4-நிற பேலட் — 3 வகை — 4 g',
+    use_en:'Apply lighter shade across lid as base. Add medium shade to crease. Use shimmer on centre of lid. Apply glitter with wet brush for intensity. Blend well.',
+    use_ta:'லைட்டர் நிறத்தை அடிப்படையாக லிட் முழுவதும் தடவவும். மீடியம் நிறத்தை க்ரீஸில் தடவவும். ஷிம்மரை லிட் மையத்தில் தடவவும். க்ளிட்டரை ஈரமான பிரஷ்ஷால் தீவிரமாக தடவவும். நன்றாக கலக்கவும்.',
+    be:['Vitamin E enriched, vegan formula','Mattes, shimmers & glitters','Velvety smooth finish','Long-lasting all-day wear'],
+    bt:['வைட்டமின் இ, வேகன்','மேட், ஷிம்மர் & க்ளிட்டர்','வெல்வெட் முடிவு','நாள் முழுவதும் நீடிக்கும்']},
+  {cat:'mom',icon:'fa-pen',en:'True Define Eyebrow Definer Pencil',ta:'ட்ரூ டிஃபைன் எய்ப்ரோ பென்சில்',
+    se:'Precise eyebrow pencil — natural-looking finish. 2 shades — 0.25 g',st:'துல்லியமான எய்ப்ரோ பென்சில் — 2 நிறங்கள் — 0.25 g',
+    use_en:'Shape brows with short upward strokes following natural direction. Fill sparse areas with light strokes. Blend with spoolie brush for natural finish.',
+    use_ta:'இயற்கையான திசையில் சிறிய மேல்நோக்கி அழுத்தங்களால் புருவத்தை வடிவமைக்கவும். குறைந்த இடங்களை லேசான அழுத்தங்களால் நிரப்பவும். ஸ்பூலி பிரஷ்ஷால் இயற்கையான முடிவுக்கு கலக்கவும்.',
+    be:['Precise definition','Natural-looking finish','Easy to use','Buildable coverage'],
+    bt:['துல்லியமான வரையறை','இயற்கையான முடிவு','பயன்படுத்த எளிதானது','அடுக்கக்கூடிய கவரேஜ்']},
+  {cat:'mom',icon:'fa-fill-drip',en:'Pro Perfect Foundation',ta:'ப்ரோ பெர்ஃபெக்ட் ஃபவுண்டேஷன்',
+    se:'Serum liquid foundation with SPF 15 — papaya + Vitamin E. 3 shades — 30 ml',st:'SPF 15 சீரம் ஃபவுண்டேஷன் — 3 நிறங்கள் — 30 ml',
+    use_en:'Dot foundation on forehead, cheeks, nose and chin. Blend outward using a flat brush or fingertips. Build coverage in thin layers. Set with loose powder.',
+    use_ta:'நெற்றி, கன்னம், மூக்கு மற்றும் ஆபகத்தில் ஃபவுண்டேஷன் புள்ளியிடவும். ஃப்ளாட் பிரஷ் அல்லது விரல்களால் வெளிப்புறமாக கலக்கவும். மெல்லிய அடுக்குகளில் கவரேஜ் அதிகரிக்கவும். லூஸ் பவுடருடன் அமைக்கவும்.',
+    be:['Serum liquid-based with SPF 15','Long-wear formula','Natural papaya extracts','Vitamin E for hydration'],
+    bt:['SPF 15 சீரம் அடிப்படை','லாங்-வேர் ஃபார்முலா','இயற்கை பப்பாளி சாறு','வைட்டமின் இ ஈரப்பதம்']},
+  {cat:'mom',icon:'fa-powder',en:'Makeup Pro Fix Loose Powder',ta:'மேக்அப் ப்ரோ ஃபிக்ஸ் லூஸ் பவுடர்',
+    se:'Pearly finish loose powder — shine control. 4 shades — 9 g',st:'பெர்லி முடிவு லூஸ் பவுடர் — 4 நிறங்கள் — 9 g',
+    use_en:'Dip a fluffy brush into powder, tap off excess. Press onto T-zone and shine-prone areas. Sweep lightly across entire face to set makeup.',
+    use_ta:'ஃபவுஃபி பிரஷ்ஷை பவுடரில் மூழ்கவும், அதிகத்தை தட்டி நீக்கவும். T-ஜோன் மற்றும் பளபளப்பு இடங்களில் அழுத்தவும். முகம் முழுவதும் லேசாக துடைக்கவும்.',
+    be:['Pearly perfect radiance','Feathery feel','Skin perfection matte finish','Shine control formula'],
+    bt:['பெர்லி ரேடியன்ஸ்','ஃபெதரி ஃபீல்','ஸ்கின் மேட் முடிவு','ஷைன் கண்ட்ரோல்']},
+  {cat:'mom',icon:'fa-fill-drip',en:'3-in-1 Face Palette',ta:'3-in-1 ஃபேஸ் பேலட்',
+    se:'Bronzer + Highlighter + Blusher — multi-dimensional glow. 2 palettes — 12 g',st:'ப்ரான்சர் + ஹைலைட்டர் + ப்ளஷர் — 2 பேலட்கள் — 12 g',
+    use_en:'Apply bronzer to hollows of cheeks and hairline. Sweep highlighter on cheekbones, brow bone and cupid bow. Apply blush to apples of cheeks. Blend well for seamless finish.',
+    use_ta:'ப்ரான்சரை கன்னத்தின் குழிவு மற்றும் ஹேர்லைனில் தடவவும். ஹைலைட்டரை கன்ன எலும்பு, புருவ எலும்பு மற்றும் கியூபிட் வில்லில் தடவவும். ப்ளஷரை கன்ன ஆப்பிள்களில் தடவவும். சீரான முடிவுக்கு நன்றாக கலக்கவும்.',
+    be:['Bronzer, Highlighter & Blusher','Highly pigmented','Shimmery-matte look','Multi-dimensional glow'],
+    bt:['ப்ரான்சர், ஹைலைட்டர் & ப்ளஷர்','அதிக பிக்மென்ட்','ஷிம்மரி-மேட்','மல்டி-டைமென்ஷனல்']},
+  {cat:'mom',icon:'fa-brush',en:'All-Seasons Nail Lacquer',ta:'ஆல்-சீசன்ஸ் நெயில் லாக்கர்',
+    se:'Long-wear, chip-resistant nail polish with UV protection. 10 shades — 9 ml',st:'லாங்-வேர், சிப்-ரெசிஸ்டென்ட் நெயில் பாலிஷ் — 10 நிறங்கள் — 9 ml',
+    use_en:'Apply base coat first. Apply two thin coats of nail lacquer, allowing each to dry. Finish with top coat for extended wear. Reapply top coat every 2-3 days.',
+    use_ta:'முதலில் பேஸ் கோட் தடவவும். இரண்டு மெல்லிய கோட் நெயில் லாக்கர் தடவவும், ஒவ்வொன்றையும் உலர விடவும். நீட்டித்த அணிவதற்கு டாப் கோட் தடவவும். 2-3 நாட்களுக்கு ஒருமுறை டாப் கோட் மீண்டும் தடவவும்.',
+    be:['Long wear, chip resistant','Quick-drying','UV protection','Breathable nourishing formula'],
+    bt:['லாங் வேர், சிப் ரெசிஸ்டென்ட்','க்விக்-ட்ரையிங்','UV பாதுகாப்பு','ப்ரீதபிள் ஃபார்முலா']},
+  {cat:'mom',icon:'fa-brush',en:'Dip n Clean Nail Polish Remover',ta:'டிப் என் க்ளீன் நெயில் பாலிஷ் ரிமூவர்',
+    se:'Acetone-free nail polish remover with Vitamin E — 30 ml',st:'அசிடோன் இல்லாத நெயில் ரிமூவர் — 30 ml',
+    use_en:'Dip each finger into the sponge one at a time and twist for easy and quick nail paint removal. No cotton balls needed.',
+    use_ta:'ஒவ்வொரு விரலையும் ஸ்பாஞ்சில் ஒரு நேரத்தில் மூழ்கவைத்து, எளிதான மற்றும் விரைவான நெயில் பாலிஷ் அகற்றுவதற்கு திருப்பவும். பருத்தி பந்துகள் தேவையில்லை.',
+    be:['Instant nail polish remover','Enriched with Vitamin E','Portable acetone-free formula','Nourishes nails'],
+    bt:['உடனடி ரிமூவர்','வைட்டமின் இ நிறைந்தது','போர்ட்டபிள்','நெயில்களை ஊட்டமளிக்கும்']},
+
+  /* ---- VELLINO (Makeup Essentials) ---- */
+  {cat:'vel',icon:'fa-lipstick',en:"Pink 'n' Pout & Lip Care Balm",ta:'பிங்க் அன் பவுட் & லிப் கேர் பாம்',
+    se:'Hydrating lip tint + lip care balm — Vitamin A & E. 2 flavours — 3.6 g',st:'ஹைட்ரேட்டிங் லிப் டின்ட் + பாம் — 2 ஃப்ளேவர்கள் — 3.6 g',
+    use_en:'Apply lip balm to clean, dry lips for hydration. Layer Pink \'n\' Pout tint on top for a hint of glossy colour. Reapply throughout the day as needed.',
+    use_ta:'ஈரப்பதத்திற்கு சுத்தமான உலர் உதடுகளில் லிப் பாம் தடவவும். பிங்க் \'அன்\' பவுட் டின்ட்டை மேல் அடுக்கவும். தேவையானபடி தினமும் மீண்டும் தடவவும்.',
+    be:['Hydrating lip tint','Nourishing lip care balm','Vitamin A & E enriched','Relieves dry cracked lips'],
+    bt:['ஹைட்ரேட்டிங் லிப் டின்ட்','ஊட்டமளிக்கும் பாம்','வைட்டமின் ஏ & இ','உலர் உதடுகளை ஆற்றும்']},
+  {cat:'vel',icon:'fa-lipstick',en:'Long Stay Liquid Lipstick',ta:'லாங் ஸ்டே லிக்விட் லிப்ஸ்டிக்',
+    se:'Lightweight liquid lipstick — lasts up to 6 hours. 13 shades — 5.5 ml',st:'லைட்வெயிட் லிக்விட் லிப்ஸ்டிக் — 13 நிறங்கள் — 5.5 ml',
+    use_en:'Apply a single coat from centre of lips outward. Allow to dry for 30 seconds. Apply second coat only if deeper colour is desired. Avoid oily food to extend wear.',
+    use_ta:'உதட்டின் மையத்திலிருந்து வெளிப்புறமாக ஒரே கோட் தடவவும். 30 நொடிகள் உலர விடவும். ஆழமான நிறம் தேவைப்பட்டால் மட்டும் இரண்டாவது கோட் தடவவும். அணிவதை நீட்டிக்க எண்ணெய் உணவை தவிர்க்கவும்.',
+    be:['Lightweight highly pigmented','Quick-drying smudge-proof','Water-resistant','Vitamin E infused'],
+    bt:['லைட்வெயிட் பிக்மென்ட்','க்விக்-ட்ரை ஸ்மட்ஜ்-ப்ரூஃப்','வாட்டர்-ரெசிஸ்டென்ட்','வைட்டமின் இ']},
+  {cat:'vel',icon:'fa-fill-drip',en:'Easy Glow Face Tint',ta:'ஈஸி க்ளோ ஃபேஸ் டின்ட்',
+    se:'SPF 20 face tint with Vitamin E & moisturising complex. 2 shades — 28 ml',st:'SPF 20 ஃபேஸ் டின்ட் — 2 நிறங்கள் — 28 ml',
+    use_en:'Pump a small amount on fingertips. Apply on cleansed face in upward strokes, blending along jawline and hairline. Build coverage as needed. Wear alone or under makeup.',
+    use_ta:'விரல்களில் சிறிதளவு எடுக்கவும். சுத்தம் செய்த முகத்தில் மேல்நோக்கி தடவவும், ஜா லைன் மற்றும் ஹேர்லைனில் கலக்கவும். தேவையான கவரேஜ் அடுக்கவும். தனியாக அல்லது மேக்அப்புக்கு கீழ் அணியலாம்.',
+    be:['SPF 20 daily protection','Vitamin E + moisturising complex','Silky second-skin finish','Anti-ageing antioxidant'],
+    bt:['SPF 20 பாதுகாப்பு','வைட்டமின் இ + மாயிஸ்சரைசர்','சில்கி செகண்ட்-ஸ்கின்','ஆன்டி-ஏஜிங்']},
+  {cat:'vel',icon:'fa-circle',en:'Blush You Blush Stick',ta:'ப்ளஷ் யு ப்ளஷ் ஸ்டிக்',
+    se:'Skincare-infused blush stick — Hyaluronic Acid + Peptides + Vitamin E. 6.5 g',st:'ஹையலூரானிக் ஆசிட் + பெப்டைடு — 6.5 g',
+    use_en:'Swipe directly on apples of cheeks. Blend quickly with fingertips in circular motions toward temples. Build colour gradually for desired intensity.',
+    use_ta:'கன்ன ஆப்பிள்களில் நேரடியாக தடவவும். விரல்களால் வட்ட அசைவுகளில் டெம்பிள்களை நோக்கி விரைவாக கலக்கவும். விரும்பிய தீவிரத்திற்கு நிறத்தை படிப்படியாக அடுக்கவும்.',
+    be:['Hyaluronic Acid hydration','Peptides complex for firmer skin','Vitamin E protection','Buildable long-lasting colour'],
+    bt:['ஹையலூரானிக் ஆசிட்','பெப்டைடு காம்ப்ளெக்ஸ்','வைட்டமின் இ பாதுகாப்பு','லாங்-லாஸ்டிங் கலர்']},
+  {cat:'vel',icon:'fa-pen',en:'Show Some Drama Eyeliner',ta:'ஷோ சம் ட்ராமா ஐலைனர்',
+    se:'Water-based gel eyeliner — water-resistant, smudge-proof. Black — 4.5 ml',st:'வாட்டர்-பேஸ்டு ஜெல் ஐலைனர் — பிளாக் — 4.5 ml',
+    use_en:'Draw a thin line from inner to outer corner of upper lash line. For winged look, extend slightly upward at outer corner. Allow 30 seconds to set.',
+    use_ta:'மேல் லேஷ் லைனின் உள் மூலையிலிருந்து வெளிப்புற மூலை வரை மெல்லிய கோடு வரையவும். விங் லுக்கிற்கு வெளிப்புற மூலையில் சற்று மேல்நோக்கி நீட்டவும். 30 நொடிகள் அமையட்டும்.',
+    be:['Water-based gel formulation','Water-resistant','Smudge-proof','Bold black colour'],
+    bt:['வாட்டர்-பேஸ்டு ஜெல்','வாட்டர்-ரெசிஸ்டென்ட்','ஸ்மட்ஜ்-ப்ரூஃப்','போல்ட் பிளாக்']},
+  {cat:'vel',icon:'fa-brush',en:'Starlit Nail Lacquer Kit',ta:'ஸ்டார்லிட் நெயில் லாக்கர் கிட்',
+    se:'3-shade nail lacquer kit — high-pigment, quick-dry, glossy. 4 kits — 15 ml',st:'3-நிற நெயில் லாக்கர் கிட் — 4 கிட்கள் — 15 ml',
+    use_en:'Apply base coat. Apply first colour in thin coat, allow to dry. Apply second coat. Mix shades for custom looks. Finish with top coat for glossy mirror finish.',
+    use_ta:'பேஸ் கோட் தடவவும். முதல் நிறத்தை மெல்லிய கோட் தடவவும், உலர விடவும். இரண்டாவது கோட் தடவவும். தனிப்பயன் லுக்கிற்கு நிறங்களை கலக்கவும். க்ளோஸி முடிவுக்கு டாப் கோட் தடவவும்.',
+    be:['Intensely high-pigmented','Quick-dry formula','Mirror-like glossy finish','Chip-resistant long wear'],
+    bt:['ஹை-பிக்மென்ட்','க்விக்-ட்ரை','மிரர்-லைக் க்ளோஸி','சிப்-ரெசிஸ்டென்ட்']}
 ];
 
 var DEFIC = [
@@ -448,7 +569,9 @@ var lang = 'en';
 var aCond = null;
 var aCat = null;
 var curTab = 1;
-var CREDS = {user: 'nfvt', pass: 'vestige123'};
+var aBtCat = 'all';
+var currentUser = '';
+var CREDS = {pass: 'vestige123'};
 
 /* ═══════════════════════════════════════════
    LOGIN PARTICLES
@@ -492,20 +615,32 @@ function doLogin(e) {
   var er = document.getElementById('lcerr');
   var et = document.getElementById('lcerrT');
   if (!u || !p || !er || !et) return false;
-  u = u.value.trim();
-  p = p.value;
-  if (u === CREDS.user && p === CREDS.pass) {
+  var uv = u.value.trim();
+  var pv = p.value;
+  if (!uv) {
+    et.textContent = lang === 'en' ? 'Please enter your name' : 'தயவுசெய்து உங்கள் பெயரை உள்ளிடவும்';
+    er.classList.add('show');
+    return false;
+  }
+  if (pv === CREDS.pass) {
     er.classList.remove('show');
-    document.getElementById('hdrU').textContent = u;
+    currentUser = uv;
+    document.getElementById('hdrU').textContent = uv;
+    updateWelcomeHeader();
     document.getElementById('loginOv').classList.add('hid');
     document.getElementById('ahdr').classList.add('show');
     document.getElementById('bnav').classList.add('show');
-    toast('Welcome, ' + u + '!');
     return false;
   }
-  et.textContent = u !== CREDS.user ? 'Username not found' : 'Incorrect password';
+  et.textContent = lang === 'en' ? 'Incorrect password' : 'தவறான கடவுச்சொல்';
   er.classList.add('show');
   return false;
+}
+
+function updateWelcomeHeader() {
+  var wEl = document.getElementById('hdrW');
+  if (!wEl) return;
+  wEl.textContent = (lang === 'en' ? 'Welcome, ' : 'வரவேற்கிறோம், ') + (currentUser || '');
 }
 
 function doOut() {
@@ -583,8 +718,8 @@ function setL(l) {
     prSu: {en:'Premium healthcare — optimum nutrition and wellness.', ta:'பிரீமியம் சுகாதாரம் — உகந்த ஊட்டச்சத்து மற்றும் ஆரோக்கியம்.'},
     dfTi: {en:'Nutritional Deficiency Symptoms', ta:'ஊட்டச்சத்து குறைபாடு அறிகுறிகள்'},
     dfSu: {en:'Body region \u2192 Symptoms \u2192 Possible deficiency.', ta:'உடல் பகுதி → அறிகுறிகள் → சாத்தியமான குறைபாடு.'},
-    btTi: {en:'Skin Formula 9 — Premium Skincare', ta:'ஸ்கின் ஃபார்முலா 9 — பிரீமியம் ஸ்கின்கேர்'},
-    btSu: {en:'Advanced skincare range from Vestige — for radiant, flawless complexion.', ta:'வெஸ்டிஜ் மேம்பட்ட ஸ்கின்கேர் — ஒளிரும், குறைபாடற்ற தோலுக்கு.'},
+    btTi: {en:'Beauty & Skincare Guide', ta:'அழகு & ஸ்கின்கேர் வழிகாட்டி'},
+    btSu: {en:'Skin Formula 9, Mistral of Milan & Vellino — with detailed how-to-use instructions.', ta:'ஸ்கின் ஃபார்முலா 9, மிஸ்ட்ரால் & வெல்லினோ — விரிவான பயன்பாட்டு வழிமுறைகளுடன்.'}
   };
 
   for (var id in T) {
@@ -618,7 +753,9 @@ function setL(l) {
   renderPrime();
   renderDef();
   renderBeauty();
+  renderBtFilter();
   if (aCond) renderPanel(aCond);
+  updateWelcomeHeader();
 }
 
 /* ═══════════════════════════════════════════
@@ -731,7 +868,10 @@ function renderPanel(id) {
     wa += '   ' + dL + ': ' + x.dose + '\n';
     if (x.notes) wa += '   ' + x.notes + '\n';
   }
-  wa += '\n\u2014 NFVT Team | Vestige Health Guide';
+  wa += '\n\u2014 NFVT Team | Vestige Health Guide (Nov 2026)';
+  if (currentUser) {
+    wa += '\n' + (lang === 'en' ? 'Shared by: ' : 'பகிர்ந்தவர்: ') + currentUser;
+  }
 
   var h = '<h2 class="ph">' + d.n + '</h2><p class="pd">' + d.d + '</p>';
   h += '<div class="pst">' + (lang === 'en' ? 'Recommended Supplements' : 'பரிந்துரைக்கப்பட்ட ஊட்டச்சத்துகள்') + '</div>';
@@ -892,26 +1032,77 @@ function renderPrime() {
 /* ═════════════════════════════════════════
    BEAUTY (SKIN FORMULA 9)
    ════════════════════════════════════════ */
+function renderBtFilter() {
+  var f = document.getElementById('btFilter');
+  if (!f) return;
+  var cats = [
+    {id:'all',en:'All',ta:'அனைத்தும்',i:'fa-layer-group'},
+    {id:'sf9',en:'Skin Formula 9',ta:'ஸ்கின் ஃபார்முலா 9',i:'fa-flask'},
+    {id:'mom',en:'Mistral of Milan',ta:'மிஸ்ட்ரால் ஆஃப் மிலன்',i:'fa-palette'},
+    {id:'vel',en:'Vellino',ta:'வெல்லினோ',i:'fa-star'}
+  ];
+  var html = '';
+  for (var i = 0; i < cats.length; i++) {
+    var c = cats[i];
+    var lbl = lang === 'en' ? c.en : c.ta;
+    html += '<div class="btfchip ' + (aBtCat === c.id ? 'act' : '') + '" onclick="fBtCat(\'' + c.id + '\')">' +
+      '<i class="fas ' + c.i + '"></i><span>' + lbl + '</span></div>';
+  }
+  f.innerHTML = html;
+}
+
+function fBtCat(id) {
+  aBtCat = id;
+  renderBtFilter();
+  renderBeauty();
+}
+
 function renderBeauty() {
   var gr = document.getElementById('btGr');
   if (!gr) return;
+  var btSIn = document.getElementById('btSIn');
+  var q = btSIn ? btSIn.value.trim().toLowerCase() : '';
+  var useL = lang === 'en' ? 'How to Use' : 'பயன்படுத்தும் முறை';
   var html = '';
+  var count = 0;
   for (var i = 0; i < BEAUTY.length; i++) {
     var b = BEAUTY[i];
+    if (aBtCat !== 'all' && b.cat !== aBtCat) continue;
     var nm = lang === 'en' ? b.en : b.ta;
     var sub = lang === 'en' ? b.se : b.st;
-    var price = b.price;
+    if (q) {
+      var blob = (nm + ' ' + sub + ' ' + (b.use_en || '') + ' ' + (b.be ? b.be.join(' ') : '')).toLowerCase();
+      if (blob.indexOf(q) === -1) continue;
+    }
+    var useTxt = lang === 'en' ? b.use_en : b.use_ta;
     var benefits = lang === 'en' ? b.be : b.bt;
-
+    var tagL = {sf9:'SF9',mom:'MOM',vel:'Vellino'}[b.cat] || '';
+    count++;
     html += '<div class="btcard">' +
+      '<span class="bttag ' + b.cat + '">' + tagL + '</span>' +
       '<div class="bticon"><i class="fas ' + b.icon + '"></i></div>' +
       '<div class="btnm">' + nm + '</div>' +
       '<div class="btsub">' + sub + '</div>' +
-      '<div class="btprice"><i class="fas fa-tag"></i> ' + price + '</div>' +
+      '<div class="btuse">' +
+        '<div class="btuse-h"><i class="fas fa-info-circle"></i> ' + useL + '</div>' +
+        '<div class="btuse-t">' + useTxt + '</div>' +
+      '</div>' +
       '<div class="btbl">' + benefits.map(function(bb) { return '<li>' + bb + '</li>'; }).join('') + '</div>' +
       '</div>';
   }
+  if (!count) {
+    html = '<div class="pem" style="padding:30px"><i class="fas fa-search"></i><p>' +
+      (lang === 'en' ? 'No matching beauty products' : 'பொருந்தும் அழகு பொருட்கள் இல்லை') + '</p></div>';
+  }
   gr.innerHTML = html;
+}
+
+function clrBT() {
+  var inp = document.getElementById('btSIn');
+  if (inp) inp.value = '';
+  var btn = document.getElementById('btCB');
+  if (btn) btn.classList.remove('show');
+  renderBeauty();
 }
 
 /* ═════════════════════════════════════════
@@ -990,6 +1181,18 @@ if (fgSIn) {
     var btn = document.getElementById('fgCB');
     if (btn) btn.classList.toggle('show', this.value.trim().length > 0);
     renderFG();
+  });
+}
+
+/* ═══════════════════════════════════════════
+   SEARCH (BEAUTY TAB)
+   ═════════════════════════════════════════ */
+var btSIn = document.getElementById('btSIn');
+if (btSIn) {
+  btSIn.addEventListener('input', function() {
+    var btn = document.getElementById('btCB');
+    if (btn) btn.classList.toggle('show', this.value.trim().length > 0);
+    renderBeauty();
   });
 }
 
