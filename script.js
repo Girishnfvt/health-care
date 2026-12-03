@@ -562,6 +562,145 @@ var DEFIC = [
   ]}
 ];
 
+/* ═══════════════════════════════════════════════════════════════
+   SAFETY & CAUTIONS DATA (from Nov 2026 catalogue + general guidance)
+   ═══════════════════════════════════════════════════════════════ */
+
+/* A. Who Should Avoid — explicit contraindications in the catalogue */
+var SF_AVOID = [
+  {prod:'Noni',cat:'health',
+    w_en:'People with chronic renal insufficiency.',
+    w_ta:'நாள்பட்ட சிறுநீரக செயலிழப்பு (chronic renal insufficiency) உள்ளவர்கள்.',
+    r_en:'Noni is rich in potassium, hence "contraindicated" in kidney disease.',
+    r_ta:'Noni-ல் பொட்டாசியம் அதிகம், அதனால் சிறுநீரக நோயாளிகளுக்கு "contraindicated" என்று உள்ளது.'},
+  {prod:'Invigo Nutritional Protein Powder',cat:'health',
+    w_en:'People with liver or kidney disease. Children only above 7 years.',
+    w_ta:'கல்லீரல் அல்லது சிறுநீரக நோய் உள்ளவர்கள் தவிர்க்கவும். குழந்தைகள் 7 வயதுக்கு மேல் மட்டும்.',
+    r_en:'Concentrated protein load stresses developing kidneys; can worsen liver/kidney conditions.',
+    r_ta:'செறிவூட்டப்பட்ட புரதச் சுமை வளரும் சிறுநீரகத்திற்கு சுமை; கல்லீரல்/சிறுநீரக நிலையை மோசமாக்கலாம்.'},
+  {prod:'Veg-Calcium',cat:'health',
+    w_en:'People with hypercalcemia (high blood calcium).',
+    w_ta:'இரத்தத்தில் கால்சியம் அதிகம் (hypercalcemia) உள்ளவர்கள்.',
+    r_en:'Catalogue warning — avoid if suffering from hypercalcemia.',
+    r_ta:'கேட்டலாக் எச்சரிக்கை — hypercalcemia உள்ளவர்கள் தவிர்க்கவும்.'},
+  {prod:'Veslim Shake, Cell-U-Lean, Cell Power',cat:'health',
+    w_en:'Pregnant, lactating women, adolescents, and elderly should not use. Only on physician or dietician advice.',
+    w_ta:'கர்ப்பிணி, பாலூட்டும் தாய்மார், வளரிளம் பருவத்தினர் (adolescents), முதியவர்கள் பயன்படுத்தக் கூடாது. மருத்துவர் அல்லது dietician சொன்னால் மட்டுமே பயன்படுத்தலாம்.',
+    r_en:'Weight-management actives can reduce nutrients needed for growth, pregnancy, and recovery.',
+    r_ta:'எடை குறைப்பு பொருட்கள் வளர்ச்சி, கர்ப்பம், மற்றும் மீட்சிக்குத் தேவையான சத்துக்களைக் குறைக்கலாம்.'},
+  {prod:'Veslim Personalised Protein Powder',cat:'health',
+    w_en:'Not recommended for pregnant and lactating women.',
+    w_ta:'கர்ப்பிணி மற்றும் பாலூட்டும் தாய்மார்களுக்கு பரிந்துரைக்கப்படவில்லை.',
+    r_en:'Protein concentrates are not calibrated for pregnancy needs.',
+    r_ta:'புரத செறிவூட்டல்கள் கர்ப்ப தேவைக்கு ஏற்றவாறு வரையறுக்கப்படவில்லை.'},
+  {prod:'Energy Booster (Prime)',cat:'prime',
+    w_en:'"Only for Men" — adults only. Not for women, children, or anyone under 18.',
+    w_ta:'"Only for Men" — பெரியவர்களுக்கு மட்டும். பெண்கள், குழந்தைகள், 18 வயதுக்கு உட்பட்டவர்களுக்கு கூடாது.',
+    r_en:'Contains Ashwagandha + Sarpagandha + Terminalia that boost testosterone; contraindicated for women and minors.',
+    r_ta:'அஷ்வகந்தா + சர்பகந்தா + Terminalia உள்ளது — டெஸ்டோஸ்டிரோனை அதிகரிக்கும்; பெண்கள் மற்றும் சிறாருக்கு தடை.'},
+  {prod:'Concentrated Mineral Drops (CMD)',cat:'prime',
+    w_en:'Do not take in metal vessels. Do not mix with milk, tea, coffee, or any dairy products.',
+    w_ta:'உலோகப் பாத்திரத்தில் எடுக்கக் கூடாது. பால், தேநீர், காபி போன்றவற்றுடன் சேர்க்கக் கூடாது.',
+    r_en:'Trace minerals react with metal/dairy, reducing absorption. Large amounts at once may have a laxative effect.',
+    r_ta:'தாதுக்கள் உலோகம்/பாலுடன் வினைபுரிந்து உறிஞ்சுதலைக் குறைக்கும். ஒரே நேரத்தில் அதிகம் எடுத்தால் வயிற்றுப்போக்கு வரலாம்.'},
+  {prod:'Spirulina (iron-containing)',cat:'health',
+    w_en:'Keep away from children under 6. Accidental overdose can be fatal.',
+    w_ta:'6 வயதுக்கு உட்பட்ட குழந்தைகளுக்கு எட்டாத இடத்தில் வைக்கவும். தவறுதலாக அதிகம் சாப்பிட்டால் உயிருக்கு ஆபத்து.',
+    r_en:'Iron is the leading cause of fatal poisoning in children under 6. Catalogue explicitly warns.',
+    r_ta:'இரும்பு 6 வயதுக்கு உட்பட்ட குழந்தைகளுக்கு உயிருக்கு ஆபத்தான நச்சு. கேட்டலாக் தெளிவாக எச்சரிக்கிறது.'}
+];
+
+/* B. Use Only After Doctor's Advice */
+var SF_CONSULT = [
+  {group:'Pregnant / Lactating Women',groupTa:'கர்ப்பிணி / பாலூட்டும் தாய்மார்கள்',
+    products_en:'Combiotics, Sea Buckthorn, Krill Oil, CMD, Multi Vita+Min Gummies, all Absorvit Sprays (B12, Vitamin C, Vitamin D, Melatonin, Biotin); Flax Oil, Health Drops Panch Tulsi Ark, Veslim Capsules, Veslim Tea, Glucosamine, Veg-Glucosamine, Stevia, Cranberry, Fibre, Protein Powder, L-Arginine; Folic & Iron Plus — only with doctor advice during and after pregnancy.',
+    products_ta:'Combiotics, Sea Buckthorn, Krill Oil, CMD, Multi Vita+Min Gummies, அனைத்து Absorvit sprays (B12, C, D, Melatonin, Biotin); Flax Oil, Panch Tulsi Ark, Veslim Capsules, Veslim Tea, Glucosamine, Veg-Glucosamine, Stevia, Cranberry, Fibre, Protein Powder, L-Arginine; Folic & Iron Plus — கர்ப்ப காலத்திலும் அதற்குப் பிறகும் மருத்துவர் ஆலோசனையுடன் மட்டுமே.'},
+  {group:'People on Medication / With Disease',groupTa:'ஏதேனும் நோய் உள்ளவர்கள் / மருந்து சாப்பிடுபவர்கள்',
+    products_en:'Sea Buckthorn, Krill Oil, Veslim Capsules, Veslim Tea, Glucosamine, Coenzyme Q10, Stevia, Cranberry, Flax Oil — consult doctor if you take any medication.',
+    products_ta:'Sea Buckthorn, Krill Oil, Veslim Capsules, Veslim Tea, Glucosamine, CoQ10, Stevia, Cranberry, Flax Oil — மருந்து சாப்பிடுபவர்கள் மருத்துவரிடம் கேட்க வேண்டும்.'},
+  {group:'Collagen & Veg-Collagen',groupTa:'Collagen & Veg-Collagen',
+    products_en:'Anyone with any medical condition should consult a physician before consuming.',
+    products_ta:'எந்த நோய் இருந்தாலும் மருத்துவரிடம் கேட்கவும்.'},
+  {group:'Absorvit Sprays (all)',groupTa:'Absorvit sprays (அனைத்தும்)',
+    products_en:'Children, infants, and anyone with a medical condition need healthcare professional advice before use.',
+    products_ta:'குழந்தைகள், கைக்குழந்தைகளுக்கும் மருத்துவ ஆலோசனை தேவை.'},
+  {group:'KidoShake',groupTa:'KidoShake',
+    products_en:'Anyone with a medical condition should consult a doctor. This is NOT a substitute for a varied diet.',
+    products_ta:'நோய் உள்ளவர்கள் மருத்துவரிடம் கேட்கவும். இது சாதாரண உணவுக்கு மாற்று அல்ல.'},
+  {group:'Ayurvedic Formulations',groupTa:'ஆயுர்வேத formulations',
+    products_en:'Gluco Health, Procard, Liverhealth, Kidneyhealth, Prostate Care, Toxclean, Respocare, Vital Complex — best taken with physician or Ayurvedic expert advice.',
+    products_ta:'Gluco Health, Procard, Liverhealth, Kidneyhealth, Prostate Care, Toxclean, Respocare, Vital Complex — மருத்துவர் அல்லது ஆயுர்வேத நிபுணர் ஆலோசனையுடன் எடுப்பது நல்லது.'}
+];
+
+/* C. General catalogue notes (paragraphs) */
+var SF_GENERAL = [
+  {h_en:'Not Medicines',h_ta:'மருந்துகள் அல்ல',
+    b_en:'These products are NOT medicines that cure disease. The catalogue states "Not for medicinal use." They are health supplements / nutraceuticals / ayurvedic proprietary medicines for nutritional support.',
+    b_ta:'இவை நோயைக் குணப்படுத்தும் மருந்துகள் அல்ல. "Not for medicinal use" என்று கேட்டலாகில் உள்ளது. இவை ஊட்டச்சத்து ஆதரவுக்கான health supplements / nutraceuticals / ayurvedic proprietary medicines.'},
+  {h_en:'Do Not Stop Existing Medicines',h_ta:'ஏற்கனவே சாப்பிடும் மருந்துகளை நிறுத்த வேண்டாம்',
+    b_en:'Do not stop the medicines you already take (sugar, BP, heart, etc.). Consult your health practitioner before using these products and do not stop the intake of any medicines.',
+    b_ta:'நீங்கள் ஏற்கனவே சாப்பிடும் மருந்துகளை (சர்க்கரை, BP, இதயம் போன்றவை) நிறுத்தக் கூடாது. மருத்துவ ஆலோசனையுடன் மட்டுமே பயன்படுத்தவும்.'},
+  {h_en:'Ayurvedic Formulations',h_ta:'ஆயுர்வேத formulations',
+    b_en:'Gluco Health, Procard, Liverhealth, Kidneyhealth, Prostate Care, Toxclean, Respocare, Vital Complex — best taken with physician or Ayurvedic expert advice, especially if you already take allopathic medicines.',
+    b_ta:'Gluco Health, Procard, Liverhealth, Kidneyhealth, Prostate Care, Toxclean, Respocare, Vital Complex — மருத்துவர் அல்லது ஆயுர்வேத நிபுணர் ஆலோசனையுடன் எடுப்பது நல்லது, குறிப்பாக ஏற்கனவே ஆங்கில மருந்து சாப்பிடுபவர்கள்.'}
+];
+
+/* D. Why age limits — product + catalogue rule + reason */
+var SF_AGE = [
+  {prod:'Invigo Nutritional Protein Powder',cat:'health',rule_en:'Adults and children above 7 years only.',rule_ta:'7 வயதுக்கு மேல் மட்டும்.',
+    why_en:'Concentrated protein load (milk + whey + DHA + vitamins) is too high per kg for a small child. Developing kidneys must excrete excess protein — linked to the "avoid in liver/kidney disease" warning. A glass of protein milk can crowd out normal food (rice, dal, vegetables). Milk/whey allergy is common in young children. The "2 servings daily" dose is calibrated only for 7+ years.',
+    why_ta:'செறிவூட்டப்பட்ட புரதம் (பால் + whey + DHA + வைட்டமின்கள்) சிறிய குழந்தையின் ஒரு kg எடைக்கு அதிகமானது. வளரும் சிறுநீரகம் அதிகப் புரதத்தை வெளியேற்ற வேண்டும் — "கல்லீரல்/சிறுநீரக நோய் உள்ளவர்கள் தவிர்க்கவும்" என்ற எச்சரிக்கையுடன் தொடர்புடையது. ஒரு glass புரதப் பால் சாதாரண உணவை (சோறு, பருப்பு, காய்கறி) குறைக்கலாம். பால்/whey ஒவ்வாமை சிறு குழந்தைகளில் பொதுவானது. "2 servings daily" அளவு 7 வயதுக்கு மேல் மட்டுமே வரையறுக்கப்பட்டது.'},
+  {prod:'Multi Vita+Min Gummies',cat:'prime',rule_en:'Adults: 2 gummies/day. Kids (5+): 1 gummy/day.',rule_ta:'பெரியவர்: 2 கம்மி/நாள். குழந்தைகள் (5+): 1 கம்மி/நாள்.',
+    why_en:'Young children cannot chew and swallow a gummy safely — choking hazard. Vitamin doses are also calibrated for a 5+ child body weight; younger children would get too much Vitamin A/D per kg.',
+    why_ta:'சிறிய குழந்தைகளுக்கு கம்மியை நன்றாக மென்று விழுங்கத் தெரியாது — தொண்டையில் சிக்கும் அபாயம். வைட்டமின் அளவும் 5+ குழந்தையின் எடைக்கு ஏற்றது; சிறிய குழந்தைகளுக்கு ஒரு kg வைட்டமின் A/D அதிகமாகும்.'},
+  {prod:'Spirulina (iron-containing)',cat:'health',rule_en:'Fatal poisoning risk in children under 6 if accidentally overdosed.',rule_ta:'6 வயதுக்கு உட்பட்ட குழந்தைகளுக்கு தவறுதலாக அதிகம் கொடுத்தால் உயிருக்கு ஆபத்து.',
+    why_en:'Iron is the leading cause of fatal poisoning in children under 6. Catalogue explicitly warns: accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under 6 years.',
+    why_ta:'இரும்பு 6 வயதுக்கு உட்பட்ட குழந்தைகளுக்கு உயிருக்கு ஆபத்தான நச்சு. கேட்டலாக் தெளிவாக எச்சரிக்கிறது: 6 வயதுக்கு உட்பட்ட குழந்தைகளுக்கு இரும்பு உள்ள பொருட்களை தவறுதலாக அதிகம் கொடுப்பது உயிருக்கு ஆபத்தான நச்சு.'},
+  {prod:'Folic & Iron Plus',cat:'health',rule_en:'13 years and above only.',rule_ta:'13 வயது மற்றும் அதற்கு மேல் மட்டும்.',
+    why_en:'Iron and zinc doses are calibrated for adults/teens. Younger children would get too much iron per kg — same poisoning risk as Spirulina.',
+    why_ta:'இரும்பு மற்றும் zinc அளவு பெரியவர்கள்/வளரிளம் பருவத்தினருக்கு ஏற்றது. சிறிய குழந்தைகளுக்கு ஒரு kg இரும்பு அதிகமாகும் — Spirulina போன்ற நச்சு ஆபத்து.'},
+  {prod:'Veslim range (Shake, Cell-U-Lean, Cell Power)',cat:'health',rule_en:'Adolescents should not use.',rule_ta:'வளரிளம் பருவத்தினர் பயன்படுத்தக் கூடாது.',
+    why_en:'Weight-management actives reduce appetite and calories — nutrients needed for growth, bone density, and hormonal maturation during adolescence can fall short. Growing bodies are not suited to weight-loss products.',
+    why_ta:'எடை குறைப்பு பொருட்கள் பசியையும் கலோரியையும் குறைக்கும் — வளரிளம் பருவத்தில் வளர்ச்சி, எலும்பு அடர்த்தி, இயக்குநீர் முதிர்ச்சிக்குத் தேவையான சத்துக்கள் குறையலாம். வளரும் உடலுக்கு எடை குறைப்பு பொருட்கள் ஏற்றதல்ல.'},
+  {prod:'Absorvit Sprays (all)',cat:'prime',rule_en:'Children, infants — needs healthcare professional advice.',rule_ta:'குழந்தைகள், கைக்குழந்தைகளுக்கு மருத்துவ ஆலோசனை தேவை.',
+    why_en:'Fat-soluble vitamins (A, D) build up in the body — excess can be toxic in small children. Sublingual spray dosing for a 5 kg infant is not on the label; only a doctor can decide a safe dose.',
+    why_ta:'கொழுப்பில் கரையும் வைட்டமின்கள் (A, D) உடலில் தேங்கும் — அதிகமானால் சிறு குழந்தைகளுக்குத் தீங்கு. 5 kg குழந்தைக்கான sublingual ஸ்ப்ரே அளவு லேபிளில் இல்லை; பாதுகாப்பான அளவை மருத்துவர் மட்டுமே தீர்மானிக்க முடியும்.'},
+  {prod:'Health Drops Panch Tulsi Ark',cat:'health',rule_en:'Infants — needs doctor advice.',rule_ta:'கைக்குழந்தைகளுக்கு மருத்துவரிடம் கேட்க வேண்டும்.',
+    why_en:'Herbal concentrate; dosing is not clearly defined for infants. Even 1-2 drops in a baby may be a high dose per kg.',
+    why_ta:'மூலிகை செறிவூட்டல்; கைக்குழந்தைகளுக்கான அளவு தெளிவாக வரையறுக்கப்படவில்லை. ஒரு குழந்தைக்கு 1-2 துளிகூட ஒரு kg அதிக அளவாகும்.'},
+  {prod:'KidoShake',cat:'health',rule_en:'No explicit age limit in catalogue; check pack label. Anyone with a medical condition must consult a doctor.',rule_ta:'கேட்டலாகில் வயது வரம்பு இல்லை; பேக் லேபிளில் பாருங்கள். நோய் உள்ளவர்கள் மருத்துவரிடம் கேட்கவும்.',
+    why_en:'Catalogue does not state an age range. The label says "not to be used as a substitute for a varied diet" — meaning it complements food, not replaces it.',
+    why_ta:'கேட்டலாகில் வயது வரம்பு இல்லை. லேபிள் "சாதாரண உணவுக்கு மாற்று அல்ல" என்கிறது — உணவை மாற்றாமல் கூடுதல் ஊட்டமாக அளிக்கவும்.'}
+];
+
+/* General notes for age section + buyer guide (compiled) */
+var SF_AGE_NOTE_EN = "<b>What happens if you give below the age limit?</b> It is not that something dangerous happens instantly — but possible problems include: stomach upset or allergy; reduced appetite for normal food; unnecessary extra protein load on kidneys; and overdose of fat-soluble vitamins in small children. Always follow the label.";
+var SF_AGE_NOTE_TA = "<b>வயது வரம்புக்கு கீழே கொடுத்தால் என்ன ஆகும்?</b> உடனே ஏதோ ஆபத்து என்று சொல்ல முடியாது. சாத்தியமான பிரச்சனைகள்: வயிற்றுப் பிரச்சனை அல்லது ஒவ்வாமை; சாப்பாடு குறைவது; சிறுநீரகத்தில் தேவையில்லாத கூடுதல் புரதச் சுமை; சிறு குழந்தைகளுக்கு கொழுப்பில் கரையும் வைட்டமின் அதிகமாவது. எப்போதும் லேபிளைப் பின்பற்றவும்.";
+
+var SF_BUYER = [
+  {h_en:'Follow Label Age & Dose',h_ta:'லேபிளில் உள்ள வயதையும் அளவையும் மீறாதீர்கள்',
+    b_en:'Never exceed the age or dose printed on the pack. The label is the final authority.',
+    b_ta:'பேக்கில் அச்சிடப்பட்ட வயது அல்லது அளவை ஒருபோதும் மீறாதீர்கள். லேபிளே இறுதி அதிகாரம்.'},
+  {h_en:'Ask Doctor for Children',h_ta:'குழந்தைக்கு மருத்துவரிடம் கேட்கவும்',
+    b_en:'If your child has allergy, kidney/liver issues, or is on regular medication, ask a pediatrician before giving any supplement.',
+    b_ta:'குழந்தைக்கு ஒவ்வாமை, சிறுநீரக/கல்லீரல் பிரச்சனை, அல்லது தொடர்ந்து மருந்து இருந்தால் குழந்தை மருத்துவரிடம் கேட்டுவிட்டுக் கொடுங்கள்.'},
+  {h_en:'Supplement Is Not Food Replacement',h_ta:'Supplement உணவுக்கு மாற்று அல்ல',
+    b_en:'Supplements complement food — they do not replace a balanced meal. Real food is the foundation of nutrition.',
+    b_ta:'Supplement உணவுக்கு கூடுதலானது — சமச்சீர் உணவை மாற்றாது. இயல்பான உணவே ஊட்டச்சத்தின் அடிப்படை.'},
+  {h_en:'Keep Iron-Containing Products Away from Children',h_ta:'இரும்புச் சத்து உள்ள பொருட்களை குழந்தைகளுக்கு எட்டாத இடத்தில் வையுங்கள்',
+    b_en:'Spirulina, Folic & Iron Plus, and any iron-containing product must be stored where children cannot reach. Iron overdose is a leading cause of fatal poisoning in under-6 children.',
+    b_ta:'Spirulina, Folic & Iron Plus மற்றும் இரும்பு உள்ள அனைத்துப் பொருட்களையும் குழந்தைகள் எட்டாத இடத்தில் வையுங்கள். இரும்பு அதிகம் 6 வயதுக்கு உட்பட்ட குழந்தைகளுக்கு உயிருக்கு ஆபத்தான நச்சு.'},
+  {h_en:'Blood Thinners & Sugar Medicines',h_ta:'இரத்தம் மெலிதாக்கும் & சர்க்கரை மருந்துகள்',
+    b_en:'If you take blood thinners (warfarin, aspirin), ask before Krill Oil, Flax Oil, Curcumin. If you take sugar medicines, Gluco Health or Neem may lower sugar further — your doctor may need to adjust the dose.',
+    b_ta:'இரத்தம் மெலிதாக்கும் மருந்து (warfarin, aspirin) சாப்பிடுபவர்கள் Krill Oil, Flax Oil, Curcumin எடுக்கும் முன் கேளுங்கள். சர்க்கரை மருந்து சாப்பிடுபவர்கள் Gluco Health அல்லது Neem எடுத்தால் சர்க்கரை இன்னும் குறையலாம் — மருத்துவர் அளவை சரிசெய்யலாம்.'},
+  {h_en:'Before Surgery',h_ta:'அறுவை சிகிச்சைக்கு முன்',
+    b_en:'Tell your surgeon about any herbal supplements you take — stop them 1-2 weeks before elective surgery as directed.',
+    b_ta:'நீங்கள் எடுக்கும் மூலிகை supplements பற்றி அறுவை மருத்துவரிடம் சொல்லுங்கள் — அறுவைக்கு 1-2 வாரம் முன் அவர்கள் சொல்லும்படி நிறுத்தவும்.'},
+  {h_en:'Check Pack Label & Customer Care',h_ta:'பேக் லேபிள் & கஸ்டமர் கேர்',
+    b_en:'For products or warnings not in the catalogue, read the pack label and call Vestige Customer Care 1800 102 3424.',
+    b_ta:'கேட்டலாகில் இல்லாத பொருட்கள் மற்றும் முழுமையான எச்சரிக்கைகளுக்கு, பேக்கில் உள்ள லேபிளையும் Vestige customer care (1800 102 3424) எண்ணையும் பார்க்கவும்.'}
+];
+
 /* ═══════════════════════════════════════════
    STATE
    ═══════════════════════════════════════════ */
@@ -719,7 +858,15 @@ function setL(l) {
     dfTi: {en:'Nutritional Deficiency Symptoms', ta:'ஊட்டச்சத்து குறைபாடு அறிகுறிகள்'},
     dfSu: {en:'Body region \u2192 Symptoms \u2192 Possible deficiency.', ta:'உடல் பகுதி → அறிகுறிகள் → சாத்தியமான குறைபாடு.'},
     btTi: {en:'Beauty & Skincare Guide', ta:'அழகு & ஸ்கின்கேர் வழிகாட்டி'},
-    btSu: {en:'Skin Formula 9, Mistral of Milan & Vellino — with detailed how-to-use instructions.', ta:'ஸ்கின் ஃபார்முலா 9, மிஸ்ட்ரால் & வெல்லினோ — விரிவான பயன்பாட்டு வழிமுறைகளுடன்.'}
+    btSu: {en:'Skin Formula 9, Mistral of Milan & Vellino — with detailed how-to-use instructions.', ta:'ஸ்கின் ஃபார்முலா 9, மிஸ்ட்ரால் & வெல்லினோ — விரிவான பயன்பாட்டு வழிமுறைகளுடன்.'},
+    sfTi: {en:'Safety & Cautions', ta:'பாதுகாப்பு & எச்சரிக்கைகள்'},
+    sfSu: {en:'Who should avoid each product, who needs a doctor\'s advice, and why age limits exist.', ta:'எந்தப் பொருட்களை யார் தவிர்க்க வேண்டும், யாருக்கு மருத்துவர் ஆலோசனை தேவை, மற்றும் வயது வரம்புக்கான காரணங்கள்.'},
+    sfAh: {en:'A. Who Should Avoid', ta:'A. யார் தவிர்க்க வேண்டும்'},
+    sfBh: {en:"B. Use Only After Doctor's Advice", ta:'B. மருத்துவரிடம் கேட்ட பிறகே பயன்படுத்தவும்'},
+    sfCh: {en:'C. General Catalogue Notes', ta:'C. எல்லா supplements-க்கும் பொதுவான குறிப்பு'},
+    sfDh: {en:'D. Why Age Limits?', ta:'D. வயது வரம்புக்கான காரணங்கள்'},
+    sfEh: {en:"E. Buyer's Quick Guide", ta:'E. வாங்குபவர்களுக்கு எளிய வழிகாட்டி'},
+    bn6: {en:'Safety', ta:'பாதுகாப்பு'}
   };
 
   for (var id in T) {
@@ -754,6 +901,7 @@ function setL(l) {
   renderDef();
   renderBeauty();
   renderBtFilter();
+  renderSafety();
   if (aCond) renderPanel(aCond);
   updateWelcomeHeader();
 }
@@ -1103,6 +1251,110 @@ function clrBT() {
   var btn = document.getElementById('btCB');
   if (btn) btn.classList.remove('show');
   renderBeauty();
+}
+
+/* ═════════════════════════════════════════
+   SAFETY & CAUTIONS (Tab 6)
+   ════════════════════════════════════════ */
+function renderSafety() {
+  var catL = {
+    prime: lang === 'en' ? 'Prime' : 'பிரைம்',
+    health: lang === 'en' ? 'Health Care' : 'ஆரோக்கியம்',
+    ayur: lang === 'en' ? 'Ayurvedic' : 'ஆயுர்வேது'
+  };
+  var avoidL = lang === 'en' ? 'Who should avoid' : 'யார் தவிர்க்க வேண்டும்';
+  var whyL = lang === 'en' ? 'Reason' : 'காரணம்';
+  var prodL = lang === 'en' ? 'Products' : 'பொருட்கள்';
+  var ruleL = lang === 'en' ? 'Catalogue rule' : 'கேட்டலாக் விதி';
+  var whyAgeL = lang === 'en' ? 'Why this age limit?' : 'ஏன் இந்த வயது வரம்பு?';
+
+  /* A. Who Should Avoid */
+  var a = document.getElementById('sfAvoid');
+  if (a) {
+    var h = '';
+    for (var i = 0; i < SF_AVOID.length; i++) {
+      var s = SF_AVOID[i];
+      var nm = s.prod;
+      var wl = lang === 'en' ? s.w_en : s.w_ta;
+      var rl = lang === 'en' ? s.r_en : s.r_ta;
+      var cl = s.cat || 'health';
+      h += '<div class="sfcard">' +
+        '<div class="sfc-prod">' + nm + ' <span class="sfc-cat ' + cl + '">' + (catL[cl] || '') + '</span></div>' +
+        '<div class="sfc-w"><b>' + avoidL + ':</b> ' + wl + '</div>' +
+        '<div class="sfc-wt"><b>' + whyL + ':</b> ' + rl + '</div>' +
+        '</div>';
+    }
+    a.innerHTML = h;
+  }
+
+  /* B. Use After Doctor's Advice */
+  var b = document.getElementById('sfConsult');
+  if (b) {
+    var hb = '';
+    for (var j = 0; j < SF_CONSULT.length; j++) {
+      var c = SF_CONSULT[j];
+      var gnm = lang === 'en' ? c.group : c.groupTa;
+      var plist = lang === 'en' ? c.products_en : c.products_ta;
+      hb += '<div class="sfcard consult">' +
+        '<div class="sfc-prod">' + gnm + '</div>' +
+        '<div class="sfc-wt"><b>' + prodL + ':</b> ' + plist + '</div>' +
+        '</div>';
+    }
+    b.innerHTML = hb;
+  }
+
+  /* C. General Catalogue Notes */
+  var gc = document.getElementById('sfGeneral');
+  if (gc) {
+    var hg = '';
+    for (var k = 0; k < SF_GENERAL.length; k++) {
+      var g = SF_GENERAL[k];
+      var gh = lang === 'en' ? g.h_en : g.h_ta;
+      var gb = lang === 'en' ? g.b_en : g.b_ta;
+      hg += '<div class="sfnote-h"><i class="fas fa-exclamation-triangle"></i> ' + gh + '</div>' +
+        '<p style="margin-bottom:12px">' + gb + '</p>';
+    }
+    gc.innerHTML = hg;
+  }
+
+  /* D. Why Age Limits */
+  var d = document.getElementById('sfAge');
+  if (d) {
+    var hd = '';
+    for (var m = 0; m < SF_AGE.length; m++) {
+      var ag = SF_AGE[m];
+      var anm = ag.prod;
+      var arule = lang === 'en' ? ag.rule_en : ag.rule_ta;
+      var awhy = lang === 'en' ? ag.why_en : ag.why_ta;
+      var acl = ag.cat || 'health';
+      hd += '<div class="sfcard age">' +
+        '<div class="sfc-prod">' + anm + ' <span class="sfc-cat ' + acl + '">' + (catL[acl] || '') + '</span></div>' +
+        '<div class="sfc-w"><b>' + ruleL + ':</b> ' + arule + '</div>' +
+        '<div class="sfc-wt"><b>' + whyAgeL + ':</b> ' + awhy + '</div>' +
+        '</div>';
+    }
+    d.innerHTML = hd;
+  }
+  var ageNote = document.getElementById('sfAgeNote');
+  if (ageNote) {
+    ageNote.innerHTML = '<div class="sfnote-h"><i class="fas fa-info-circle"></i> ' +
+      (lang === 'en' ? 'If given below the age limit' : 'வயது வரம்புக்கு கீழ் கொடுத்தால்') +
+      '</div>' + (lang === 'en' ? SF_AGE_NOTE_EN : SF_AGE_NOTE_TA);
+  }
+
+  /* E. Buyer's Quick Guide */
+  var e = document.getElementById('sfBuyer');
+  if (e) {
+    var he = '';
+    for (var n = 0; n < SF_BUYER.length; n++) {
+      var bp = SF_BUYER[n];
+      var bh = lang === 'en' ? bp.h_en : bp.h_ta;
+      var bb = lang === 'en' ? bp.b_en : bp.b_ta;
+      he += '<div class="sfnote-h"><i class="fas fa-check-circle"></i> ' + bh + '</div>' +
+        '<p style="margin-bottom:10px">' + bb + '</p>';
+    }
+    e.innerHTML = he;
+  }
 }
 
 /* ═════════════════════════════════════════
