@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover">
-<title>NFVT Team — Vestige Health Guide (Nov 2026)</title>
+<title>NFVT Team — Vestige Health Guide (Dec 2026)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -51,25 +51,49 @@
   </div>
 </div>
 
-<!-- APP HEADER -->
-<div class="ahdr" id="ahdr">
-  <div class="ahdr-l">
-    <img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="">
-    <div class="ahdr-wc">
-      <span class="ahdr-w" id="hdrW">Welcome</span>
-      <span class="ahdr-u" id="hdrU">User</span>
+<!-- TOP LANGUAGE BAR — VISIBLE ON ALL PAGES -->
+<div class="langbar" id="langbar">
+  <div class="langbar-inner">
+    <div class="langbar-brand">
+      <img src="https://i.postimg.cc/HkpQdq37/vestige.png" alt="Vestige">
+      <div class="langbar-wc">
+        <span class="langbar-w" id="hdrW">Welcome</span>
+        <span class="langbar-u" id="hdrU">User</span>
+      </div>
     </div>
+    <div class="langbar-mid">
+      <span class="langbar-lbl" id="langLbl">Language:</span>
+      <div class="lang-pills" id="langPills">
+        <button class="lang-pill act" data-lang="en" onclick="setL('en')">English</button>
+        <button class="lang-pill" data-lang="ta" onclick="setL('ta')">தமிழ்</button>
+        <button class="lang-pill" data-lang="ml" onclick="setL('ml')">മലയാളം</button>
+        <button class="lang-pill" data-lang="kn" onclick="setL('kn')">ಕನ್ನಡ</button>
+        <button class="lang-pill" data-lang="te" onclick="setL('te')">తెలుగు</button>
+        <button class="lang-pill" data-lang="hi" onclick="setL('hi')">हिन्दी</button>
+      </div>
+    </div>
+    <button class="langbar-out" onclick="doOut()">
+      <i class="fas fa-sign-out-alt"></i> <span id="logoutLbl">Logout</span>
+    </button>
   </div>
-  <button class="ahout" onclick="doOut()">
-    <i class="fas fa-sign-out-alt"></i> <span>Logout</span>
-  </button>
 </div>
 
 <!-- BG -->
 <div class="bgs"><div class="bgorb"></div><div class="bgorb"></div></div>
 
 <!-- RIBBON -->
-<div class="ribbon"><b>Not medical advice.</b> Reference only — consult a qualified physician before starting any supplement or diet change.</div>
+<div class="ribbon"><b id="ribbonTxt"><b>Not medical advice.</b> Reference only — consult a qualified physician before starting any supplement or diet change.</b></div>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track" id="marqueeTrack">
+    <span><i class="fas fa-pills"></i> <span id="mq1">Vestige Health Guide — Dec 2026 Catalogue</span></span>
+    <span><i class="fas fa-globe"></i> <span id="mq2">6 Languages: English | தமிழ் | മലയാളം | ಕನ್ನಡ | తెలుగు | हिन्दी</span></span>
+    <span><i class="fab fa-whatsapp"></i> <span id="mq3">Share supplement plans via WhatsApp in your language</span></span>
+    <span><i class="fas fa-shield-heart"></i> <span id="mq4">Always consult a doctor before starting any supplement</span></span>
+    <span><i class="fas fa-book-medical"></i> <span id="mq5">Thyroid: Hypo &amp; Hyper separated | BP: Low &amp; High separated | Weight: Loss &amp; Gain separated</span></span>
+  </div>
+</div>
 
 <!-- TAB 1: SUPPLEMENTS -->
 <div class="tc act" id="t1">
@@ -86,17 +110,10 @@
       <div class="eyebrow" id="eyT">Vestige Supplement Quick Reference</div>
       <h1 id="tiT">The Wellness <span class="fw">Cabinet</span></h1>
       <p class="sub" id="suT">Look up a condition, see what's suggested, and how it's timed. Share via WhatsApp.</p>
-      <div class="attr" id="atT">Compiled from Dr. Makarand &amp; Aditee Desai's guide and Vestige Catalogue November 2026</div>
+      <div class="attr" id="atT">Compiled from Dr. Makarand &amp; Aditee Desai's guide and Vestige Catalogue December 2026</div>
       <div class="sbadges">
         <span class="sbadge d"><i class="fas fa-file-medical"></i> <span id="bD">Desai Chart</span></span>
-        <span class="sbadge v"><i class="fas fa-book-medical"></i> <span id="bV">Vestige Nov 2026</span></span>
-      </div>
-      <div class="ltw">
-        <div class="lt" id="ltog">
-          <div class="ind"></div>
-          <button class="act" onclick="setL('en')">English</button>
-          <button onclick="setL('ta')">தமிழ்</button>
-        </div>
+        <span class="sbadge v"><i class="fas fa-book-medical"></i> <span id="bV">Vestige Dec 2026</span></span>
       </div>
     </div>
   </div>
@@ -143,6 +160,10 @@
   <div class="rsec">
     <h2 id="rTi">Quick Reference</h2>
     <div class="rgrid" id="rGr"></div>
+  </div>
+  <div class="rsec">
+    <h2 id="resTi">Resources &amp; Product Knowledge</h2>
+    <div class="resgrid" id="resGr"></div>
   </div>
 </div>
 
@@ -241,35 +262,47 @@
     </div>
   </div>
 
-  <!-- Section A: Who Should Avoid -->
   <div class="sfsec">
     <h3><i class="fas fa-ban"></i> <span id="sfAh">A. Who Should Avoid</span></h3>
     <div class="sflist" id="sfAvoid"></div>
   </div>
 
-  <!-- Section B: Use After Doctor's Advice -->
   <div class="sfsec">
     <h3><i class="fas fa-user-md"></i> <span id="sfBh">B. Use Only After Doctor's Advice</span></h3>
     <div class="sflist" id="sfConsult"></div>
   </div>
 
-  <!-- Section C: General Catalogue Notes -->
   <div class="sfsec">
     <h3><i class="fas fa-info-circle"></i> <span id="sfCh">C. General Catalogue Notes</span></h3>
     <div class="sfnote" id="sfGeneral"></div>
   </div>
 
-  <!-- Section D: Age Limit Explanations -->
   <div class="sfsec">
     <h3><i class="fas fa-child-reaching"></i> <span id="sfDh">D. Why Age Limits?</span></h3>
     <div class="sflist" id="sfAge"></div>
     <div class="sfnote sfnote-blue" id="sfAgeNote"></div>
   </div>
 
-  <!-- Section E: Buyer's Quick Guide -->
   <div class="sfsec">
     <h3><i class="fas fa-shield-heart"></i> <span id="sfEh">E. Buyer's Quick Guide</span></h3>
     <div class="sfnote sfnote-green" id="sfBuyer"></div>
+  </div>
+</div>
+
+<!-- TAB 7: RESOURCES & LINKS -->
+<div class="tc" id="t7">
+  <div class="fgh">
+    <div class="fgh-bg">
+      <img src="https://images.unsplash.com/photo-1456513080510-7bf638fcf2b8?w=1600&q=80" alt="" onerror="this.style.display='none'">
+      <div class="fgh-ov teal"></div>
+    </div>
+    <div class="fgh-c">
+      <h2 id="resTiTab">Resources &amp; Product Knowledge</h2>
+      <p class="fsub" id="resSubTab">Official Vestige digital guides, prospectus, and product knowledge — open in new tab.</p>
+    </div>
+  </div>
+  <div class="ressec">
+    <div class="resgrid-tab" id="resGrTab"></div>
   </div>
 </div>
 
@@ -293,9 +326,12 @@
   <button class="bnav-b" onclick="swTab(6)" aria-label="Safety">
     <i class="fas fa-triangle-exclamation"></i><span id="bn6">Safety</span>
   </button>
+  <button class="bnav-b" onclick="swTab(7)" aria-label="Resources">
+    <i class="fas fa-link"></i><span id="bn7">Links</span>
+  </button>
 </nav>
 
-<footer id="ftT">Dosage format: Morning — Afternoon — Evening — Night. Timing from Vestige Catalogue November 2026. Admin: NFVT Team.</footer>
+<footer id="ftT">Dosage format: Morning — Afternoon — Evening — Night. Timing from Vestige Catalogue December 2026. Admin: NFVT Team.</footer>
 
 <div class="toast" id="toast">
   <i class="fas fa-check-circle"></i><span id="toT"></span>
