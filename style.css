@@ -3,43 +3,43 @@
    Multi-language: EN / TA / ML / KN / TE / HI
    ═══════════════════════════════════════════════ */
 :root {
-    --bg: #f0f7f0;
-    --bg2: #e3eee3;
+    --bg: #f5f9f5;
+    --bg2: #e8f0e8;
     --card: #ffffff;
     --card2: #f4f9f4;
-    --fg: #06140d;
-    --fgm: #143020;
-    --fgd: #3d6650;
+    --fg: #0a1f12;
+    --fgm: #1a4028;
+    --fgd: #4a7560;
     --acc: #0d7a3a;
-    --acc2: #16a34a;
-    --acg: rgba(13,122,58,.14);
-    --acg2: rgba(13,122,58,.24);
-    --acd: #055f2d;
-    --gold: #c8901c;
-    --gold2: #eab308;
-    --goldg: rgba(200,144,28,.12);
-    --goldg2: rgba(200,144,28,.22);
-    --red: #dc2626;
+    --acc2: #22c55e;
+    --acg: rgba(13,122,58,.15);
+    --acg2: rgba(13,122,58,.25);
+    --acd: #047a35;
+    --gold: #b8800c;
+    --gold2: #f59e0b;
+    --goldg: rgba(184,128,12,.14);
+    --goldg2: rgba(184,128,12,.24);
+    --red: #c41e3a;
     --red2: #ef4444;
-    --redg: rgba(220,38,38,.10);
+    --redg: rgba(196,30,58,.12);
     --yellow: #ca8a04;
     --yellow2: #facc15;
     --yellowg: rgba(202,138,4,.12);
-    --blue: #2563eb;
+    --blue: #1d4ed8;
     --blue2: #3b82f6;
-    --blueg: rgba(37,99,235,.12);
-    --rose: #db2777;
+    --blueg: rgba(29,78,216,.14);
+    --rose: #be185d;
     --rose2: #ec4899;
-    --roseg: rgba(219,39,119,.12);
-    --purple: #9333ea;
+    --roseg: rgba(190,24,93,.14);
+    --purple: #7c3aed;
     --purple2: #a855f7;
-    --purpleg: rgba(147,51,234,.12);
-    --orange: #ea580c;
+    --purpleg: rgba(124,58,237,.14);
+    --orange: #d9480f;
     --orange2: #f97316;
-    --orangeg: rgba(234,88,12,.12);
-    --teal: #0d9488;
+    --orangeg: rgba(217,72,15,.14);
+    --teal: #0f766e;
     --teal2: #14b8a6;
-    --tealg: rgba(13,148,136,.12);
+    --tealg: rgba(15,118,110,.14);
     --bdr: #e8ece8;
     --bds: #c5d3c5;
     --bda: rgba(45,163,92,.30);
@@ -546,7 +546,7 @@ body {
     inset: 0;
     z-index: -1;
     overflow: hidden;
-    background: linear-gradient(135deg,#e8f5e9 0%,#f0f7f0 40%,#fffde7 70%,#f3e5f5 100%)
+    background: linear-gradient(135deg,#e6f5e6 0%,#f0f7f0 30%,#fff9e6 60%,#f0e6f5 90%,#e6f0f5 100%)
 }
 
 .bgorb {
@@ -1444,9 +1444,33 @@ main {
 }
 
 .ptp.hd {
-    color: var(--acc);
-    border-color: var(--bda);
-    background: var(--acg)
+    color: #b8800c;
+    border-color: rgba(184,128,12,.35);
+    background: rgba(184,128,12,.12)
+}
+
+.ptp.hd:nth-child(1) {
+    color: #b8800c;
+    border-color: rgba(184,128,12,.35);
+    background: rgba(184,128,12,.12)
+}
+
+.ptp.hd:nth-child(2) {
+    color: #d9480f;
+    border-color: rgba(217,72,15,.35);
+    background: rgba(217,72,15,.12)
+}
+
+.ptp.hd:nth-child(3) {
+    color: #1d4ed8;
+    border-color: rgba(29,78,216,.35);
+    background: rgba(29,78,216,.12)
+}
+
+.ptp.hd:nth-child(4) {
+    color: #7c3aed;
+    border-color: rgba(124,58,237,.35);
+    background: rgba(124,58,237,.12)
 }
 
 .ptp i {
@@ -2589,24 +2613,59 @@ body.lang-hi .hdr h1,body.lang-hi .ph,body.lang-hi .tcard h3,body.lang-hi .csec 
 
 @media(max-width: 859px) {
     .langbar-inner {
-        padding: 6px 10px
+        padding: 5px 8px;
+        gap: 4px
+    }
+
+    .langbar-brand img {
+        width: 28px;
+        height: 28px
+    }
+
+    .langbar-w {
+        font-size: 8px
+    }
+
+    .langbar-u {
+        font-size: 12px
     }
 
     .langbar-mid {
         order: 3;
         flex: 1 1 100%;
-        justify-content: flex-start;
-        margin-top: 4px
+        justify-content: center;
+        margin-top: 3px;
+        gap: 3px
     }
 
     .langbar-lbl {
         display: none
     }
 
+    .lang-pills {
+        gap: 3px;
+        justify-content: center;
+        flex-wrap: wrap
+    }
+
     .lang-pill {
-        font-size: 11px;
-        padding: 5px 10px;
-        font-weight: 700
+        font-size: 10px;
+        padding: 4px 8px;
+        font-weight: 700;
+        flex: 0 1 auto
+    }
+
+    .langbar-out {
+        font-size: 10px;
+        padding: 5px 8px
+    }
+
+    .langbar-out span {
+        display: none
+    }
+
+    main {
+        flex-direction:column
     }
 
     main {
